@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".6" stop-color="#101418"/><stop offset="1" stop-color="#05040b"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".35"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<g stroke="#2a3530" stroke-width="3" opacity=".6"><path d="M0 240 H1080"/><path d="M0 300 H1080"/><path d="M0 360 H1080"/><path d="M0 420 H1080"/><path d="M0 480 H1080"/><path d="M0 540 H1080"/><path d="M0 600 H1080"/><path d="M0 660 H1080"/><path d="M0 720 H1080"/><path d="M0 780 H1080"/><path d="M0 840 H1080"/><path d="M0 900 H1080"/><path d="M0 960 H1080"/></g>
+<rect x="170" y="330" width="740" height="110" rx="12" fill="#0b0910"/>
+<text x="540" y="412" text-anchor="middle" font-family="Bebas Neue" font-size="78" fill="#d9ffe9" letter-spacing="10">INFORMATION</text>
+<rect x="170" y="440" width="740" height="900" fill="#1d2622" stroke="#0b0910" stroke-width="14"/>
+<rect x="210" y="480" width="660" height="520" fill="#a8ffd0" opacity=".12"/>
+<g transform="translate(540,780)">
+<path d="M-170 240 L-150 40 C-140 0 -80 -10 0 -10 C80 -10 140 0 150 40 L170 240Z" fill="#c76a2a"/>
+<path d="M-40 -10 L0 60 L40 -10Z" fill="#1b1430"/>
+<ellipse cx="0" cy="-90" rx="70" ry="80" fill="#c9b8a6"/>
+<path d="M-76 -80 C-90 -200 90 -200 76 -80 L70 -110 C30 -140 -30 -140 -70 -110Z" fill="#14100c"/>
+<path d="M-38 -100 h24 M14 -112 h24" stroke="#050807" stroke-width="7"/>
+<path d="M-24 -40 q24 -12 48 0" stroke="#7a3f35" stroke-width="6" fill="none"/>
+</g>
+<rect x="210" y="480" width="660" height="520" fill="none" stroke="#d9ffe9" stroke-width="4" opacity=".4"/>
+<path d="M260 520 L380 640 M300 520 L420 640" stroke="#d9ffe9" stroke-width="6" opacity=".25"/>
+<rect x="170" y="1000" width="740" height="180" fill="#0b0910"/>
+<text x="540" y="1130" text-anchor="middle" font-family="Bebas Neue" font-size="76" fill="#f4ff9a">"NO CONDUCTORS"</text>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>

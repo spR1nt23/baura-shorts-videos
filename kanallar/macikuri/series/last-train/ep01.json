@@ -1,0 +1,56 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 1 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep01-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I wash dishes at a diner until midnight, so I always catch the last train. Line seven. Ashby Street. Twelve forty."
+  },
+  {
+   "svg_file": "ep01-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Car four is always empty, except for an old man in a yellow raincoat. He never talks. He just stares at an old paper ticket."
+  },
+  {
+   "svg_file": "ep01-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Between stations, the lights went OUT. Total darkness. The train kept rolling, faster than it should."
+  },
+  {
+   "svg_file": "ep01-s4.svg",
+   "move": "left",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "Right above me, a voice whispered: Tickets, please. Something COLD touched my hand. Then, a sharp click."
+  },
+  {
+   "svg_file": "ep01-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The lights came back. Nobody was there. But my transit card had a perfect round HOLE punched through it."
+  },
+  {
+   "svg_file": "ep01-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "The old man leaned over and whispered: You opened your eyes, didn't you?"
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 1,
+ "total": 12,
+ "next": "TONIGHT"
+}

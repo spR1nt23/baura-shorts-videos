@@ -1,0 +1,55 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 2 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep01-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night, something punched a hole in my train card. In the dark."
+  },
+  {
+   "svg_file": "ep02-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "The next day, the gate rejected my card. The little screen said: INVALID. SEE CONDUCTOR."
+  },
+  {
+   "svg_file": "ep02-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I asked the woman in the booth. She frowned. We don't have conductors. The trains have had no drivers since ninety eight."
+  },
+  {
+   "svg_file": "ep02-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "That night, the raincoat man was in car four again. He handed me a paper ticket. On the back, scratched in: LIGHTS OUT. EYES SHUT."
+  },
+  {
+   "svg_file": "ep02-s5.svg",
+   "move": "up",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "The lights died. I squeezed my eyes shut as hard as I could. Then I heard slow footsteps, and I PEEKED. Just once."
+  },
+  {
+   "svg_file": "ep02-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "Click. When the lights came back, my card had TWO holes. His had twelve."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 2,
+ "total": 12
+}

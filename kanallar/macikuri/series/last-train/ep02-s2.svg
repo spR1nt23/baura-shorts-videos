@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".6" stop-color="#101418"/><stop offset="1" stop-color="#05040b"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".35"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<g stroke="#2a3530" stroke-width="3" opacity=".6"><path d="M0 240 H1080"/><path d="M0 300 H1080"/><path d="M0 360 H1080"/><path d="M0 420 H1080"/><path d="M0 480 H1080"/><path d="M0 540 H1080"/><path d="M0 600 H1080"/><path d="M0 660 H1080"/><path d="M0 720 H1080"/><path d="M0 780 H1080"/><path d="M0 840 H1080"/><path d="M0 900 H1080"/><path d="M0 960 H1080"/></g>
+<rect x="0" y="1000" width="1080" height="920" fill="#14181a"/>
+<g fill="#3a4044" stroke="#1d2224" stroke-width="10">
+<rect x="160" y="700" width="200" height="560" rx="16"/><rect x="720" y="700" width="200" height="560" rx="16"/></g>
+<path d="M360 900 L540 860 M720 900 L540 860" stroke="#ff3b3b" stroke-width="30" stroke-linecap="round"/>
+<rect x="330" y="420" width="420" height="250" rx="18" fill="#0b0910" stroke="#3a4044" stroke-width="12"/>
+<rect x="350" y="440" width="380" height="210" rx="10" fill="#ff3b3b" opacity=".85"/>
+<text x="540" y="535" text-anchor="middle" font-family="Bebas Neue" font-size="92" fill="#05040b">INVALID</text>
+<text x="540" y="615" text-anchor="middle" font-family="Bebas Neue" font-size="54" fill="#05040b" letter-spacing="4">SEE CONDUCTOR</text>
+<circle cx="540" cy="545" r="300" fill="url(#redg)"/>
+<g transform="translate(300,1180) rotate(-20) scale(1.0)">
+<path d="M-60 0 C-70 -60 -40 -110 0 -110 L140 -110 C170 -110 170 -80 140 -76 L60 -70 L170 -60 C200 -56 200 -24 170 -22 L70 -18 L160 -6 C188 -2 186 28 160 28 L70 26 L140 44 C164 50 158 78 134 74 L0 60 C-40 56 -58 36 -60 0Z" fill="#c9b8a6"/>
+<path d="M-60 -120 L-260 -150 L-280 90 L-60 70Z" fill="#2f4a3a"/>
+</g>
+<g transform="translate(240,1000) rotate(-20) scale(0.55)">
+<rect x="0" y="0" width="520" height="320" rx="26" fill="#2b6f7a"/>
+<rect x="0" y="0" width="520" height="90" rx="26" fill="#1f525b"/><rect x="0" y="60" width="520" height="30" fill="#1f525b"/>
+<text x="34" y="66" font-family="Bebas Neue" font-size="56" fill="#d9ffe9">LINE 7 TRANSIT</text>
+<circle cx="440" cy="48" r="26" fill="none" stroke="#d9ffe9" stroke-width="6"/><text x="440" y="64" text-anchor="middle" font-family="Bebas Neue" font-size="44" fill="#d9ffe9">7</text>
+<rect x="34" y="250" width="200" height="22" rx="6" fill="#1f525b"/>
+<circle cx="60" cy="200" r="13" fill="#05040b"/>
+<circle cx='60' cy='200' r='42' fill='none' stroke='#f4ff9a' stroke-width='7'/>
+</g>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>
