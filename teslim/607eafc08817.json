@@ -1,0 +1,67 @@
+{
+  "jobId": "607eafc08817",
+  "status": "ready",
+  "videos": [
+    {
+      "path": "videos/2026-11-30/SS_2026-11-30_1900_Short_FischAdvent.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-11-30/SS_2026-11-30_1900_Short_FischAdvent.mp4",
+      "title": "Fisch Advent Calendar Is Coming! 🎁 #roblox #shorts",
+      "description": "Fisch's Nov 28 update started the Advent Calendar countdown (the calendar opens Dec 1), added new masteries for the Black Fairy and Record Breaker rods, and lets you pin your best rods to the top of your bag. Times are in Eastern Time and can change.\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxnews #shorts",
+      "tags": [],
+      "publishAt": "2026-11-30T19:00:00+03:00",
+      "format": "short",
+      "extra": {}
+    },
+    {
+      "path": "videos/2026-11-30/SS_2026-11-30_2300_Long_NewsToday.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-11-30/SS_2026-11-30_2300_Long_NewsToday.mp4",
+      "title": "Roblox News Today: Fisch Advent Calendar, Bloxburg Winter & 4 New Codes 🚨 #roblox",
+      "description": "Today's Roblox news: Fisch's Nov 28 update started the Advent Calendar countdown (the calendar opens Dec 1) and added Black Fairy and Record Breaker masteries plus rod pinning, Welcome to Bloxburg's Winter season is live until Jan 11 with the new Skating Spotlight minigame and extra snow plowing cash during snow storms, and creators got two new friends APIs (GetFriendsInServerAsync and GetFriendsInUniverseAsync). Plus 3 games have 4 new codes.\n\nChapters:\n0:00 Intro\n0:11 Fisch Advent Calendar + New Masteries\n0:34 Bloxburg Winter Season\n0:53 New Friends APIs for Creators\n1:08 Overflow, Racket Rivals + Survive Your Ideas Codes\n1:34 Coming Up + Outro\n\nCodes in this video:\nOverflow: THEUNDERTOW (50 Rolls + 25 Race Rerolls + 2x Mastery boost)\nRacket Rivals: TOYS (750 Yen), TURKEY (750 Yen)\nSurvive Your Ideas: CHRISTMASSOON (5 Lucky Spins)\n\nCodes may expire at any time, so redeem them fast! Event times are in Eastern Time and can change.\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxnews #robloxcodes #robloxupdate #robloxstudio",
+      "tags": [
+        "roblox",
+        "roblox news",
+        "roblox update",
+        "roblox codes",
+        "roblox studio",
+        "secret spawn",
+        "roblox news today",
+        "fisch",
+        "fisch advent calendar",
+        "fisch update",
+        "bloxburg",
+        "bloxburg winter update",
+        "roblox friends api",
+        "overflow codes",
+        "racket rivals codes",
+        "survive your ideas codes"
+      ],
+      "publishAt": "2026-11-30T23:00:00+03:00",
+      "format": "long",
+      "extra": {
+        "thumbnailUrl": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-11-30/SS_2026-11-30_2300_Long_NewsToday_thumb.png",
+        "language": "English",
+        "category": "Gaming"
+      }
+    },
+    {
+      "path": "videos/2026-11-30/SS_2026-12-01_0100_Short_CyberMondayCodes.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-11-30/SS_2026-12-01_0100_Short_CyberMondayCodes.mp4",
+      "title": "3 Free Roblox Codes for Cyber Monday 💻 #roblox #shorts",
+      "description": "3 Roblox codes:\nOverflow: THEUNDERTOW (50 Rolls + 25 Race Rerolls + 2x Mastery boost)\nRacket Rivals: TURKEY (750 Yen)\nSurvive Your Ideas: CHRISTMASSOON (5 Lucky Spins)\n\nCodes may expire at any time, so redeem them fast!\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxcodes #shorts",
+      "tags": [],
+      "publishAt": "2026-12-01T01:00:00+03:00",
+      "format": "short",
+      "extra": {}
+    },
+    {
+      "path": "videos/2026-11-30/SS_2026-12-01_0300_Short_BloxburgWinter.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-11-30/SS_2026-12-01_0300_Short_BloxburgWinter.mp4",
+      "title": "Bloxburg Winter Is Finally Here! ❄️ #roblox #shorts",
+      "description": "Welcome to Bloxburg's Winter season is live until Jan 11 (4 AM ET). Try the new Skating Spotlight ice skating minigame, and plow snow during snow storms for extra money. Classic winter items are back too. Times are in Eastern Time and can change.\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxnews #shorts",
+      "tags": [],
+      "publishAt": "2026-12-01T03:00:00+03:00",
+      "format": "short",
+      "extra": {}
+    }
+  ]
+}
