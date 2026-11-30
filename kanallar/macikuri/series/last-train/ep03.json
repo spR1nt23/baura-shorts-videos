@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 3 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep03-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night, I peeked in the dark. Now my train card has TWO holes."
+  },
+  {
+   "svg_file": "ep03-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Night three. Car four. The old man tapped his paper ticket and closed his eyes. So did I, the second the lights went OUT."
+  },
+  {
+   "svg_file": "ep03-s3.svg",
+   "move": "down",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "Footsteps came down the aisle. Slow. Heavy. Then they stopped, right in front of my seat."
+  },
+  {
+   "svg_file": "ep03-s4.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Cold breath moved my hair, from somewhere far ABOVE me. Then a voice said my name. Softly. Like it had always known it."
+  },
+  {
+   "svg_file": "ep03-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I didn't answer. I didn't breathe. When the lights came back, I checked my card. Still two holes."
+  },
+  {
+   "svg_file": "ep03-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "But the train was slowing down. Way too early. The doors opened at a station that isn't on the map."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 3,
+ "total": 12,
+ "next": "TONIGHT"
+}

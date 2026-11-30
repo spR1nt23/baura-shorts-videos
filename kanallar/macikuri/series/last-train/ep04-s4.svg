@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".6" stop-color="#101418"/><stop offset="1" stop-color="#05040b"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".35"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<rect x="0" y="260" width="1080" height="70" fill="#1d2622"/>
+<rect x="120" y="282" width="840" height="24" fill="#d9ffe9" opacity=".85"/>
+<rect x="60" y="250" width="960" height="260" fill="url(#glow)"/>
+<g fill="#05040b" stroke="#2a3530" stroke-width="12"><rect x="140" y="420" width="340" height="360" rx="30"/><rect x="600" y="420" width="340" height="360" rx="30"/></g>
+<g fill="#a8ffd0" opacity=".08"><rect x="160" y="440" width="300" height="60"/><rect x="620" y="440" width="300" height="60"/></g>
+<rect x="0" y="780" width="1080" height="90" fill="#1d2622"/>
+<rect x="80" y="860" width="920" height="200" rx="20" fill="#3d5a4a"/>
+<rect x="80" y="860" width="920" height="30" rx="10" fill="#4f7060"/>
+<rect x="0" y="1060" width="1080" height="860" fill="#0f1513"/>
+<g stroke="#8a9a92" stroke-width="16"><path d="M110 330 V1440 M970 330 V1440"/></g>
+<rect x="470" y="340" width="140" height="60" rx="8" fill="#0b0910"/>
+<text x="540" y="388" text-anchor="middle" font-family="Bebas Neue" font-size="52" fill="#f4ff9a">CAR 4</text>
+<rect width="1080" height="1920" fill="#05040b" opacity=".55"/>
+<g transform="translate(330,1180) rotate(-6) scale(1.5)">
+<path d="M-60 0 C-70 -60 -40 -110 0 -110 L140 -110 C170 -110 170 -80 140 -76 L60 -70 L170 -60 C200 -56 200 -24 170 -22 L70 -18 L160 -6 C188 -2 186 28 160 28 L70 26 L140 44 C164 50 158 78 134 74 L0 60 C-40 56 -58 36 -60 0Z" fill="#c9b8a6"/>
+<path d="M-60 -120 L-260 -150 L-280 90 L-60 70Z" fill="#2f4a3a"/>
+</g>
+<g transform="translate(170,560) rotate(-4) scale(1.55)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<text x="240" y="85" text-anchor="middle" font-family="Creepster" font-size="50" fill="#3a1418">NEVER GET OFF</text><text x="240" y="150" text-anchor="middle" font-family="Creepster" font-size="50" fill="#3a1418">AT HOLLOW LANE</text><path d="M120 185 H360" stroke="#3a1418" stroke-width="3"/><text x="240" y="265" text-anchor="middle" font-family="Creepster" font-size="74" fill="#7a1418" letter-spacing="6">ELLIS</text>
+</g>
+<text x="540" y="470" text-anchor="middle" font-family="Bebas Neue" font-size="90" fill="#f4ff9a" letter-spacing="8">TICKET 2</text>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>

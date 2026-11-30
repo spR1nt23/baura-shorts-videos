@@ -1,0 +1,54 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 4 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep04-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The train stopped at a station that isn't on any map. Hollow Lane. Cracked white tiles. A red sign. No clock. No sound."
+  },
+  {
+   "svg_file": "ep04-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I stood up. I don't know why. My feet just walked me toward the open doors."
+  },
+  {
+   "svg_file": "ep04-s3.svg",
+   "move": "left",
+   "fx": [
+    "shake"
+   ],
+   "vo": "A hand grabbed my wrist. The old man. His grip was like ICE. Don't get off, he said."
+  },
+  {
+   "svg_file": "ep04-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "He pushed a second ticket into my palm. Never get off at Hollow Lane. And under it, carved with a nail, a name. ELLIS."
+  },
+  {
+   "svg_file": "ep04-s5.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Out on the platform, people were standing perfectly still. Faces to the wall. Dozens of them."
+  },
+  {
+   "svg_file": "ep04-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "The doors began to close, and I saw their hands. Every one of them was holding a card with THIRTEEN holes."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 4,
+ "total": 12
+}
