@@ -1,0 +1,55 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 11 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep11-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night, I got off at Hollow Lane on purpose. Every grey face on the platform turned to me."
+  },
+  {
+   "svg_file": "ep11-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "The crowd stepped aside. There stood ELLIS, in his yellow raincoat, and a conductor's cap."
+  },
+  {
+   "svg_file": "ep11-s3.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "He just pointed at a narrow staircase. Above it, a green sign buzzed. EXIT."
+  },
+  {
+   "svg_file": "ep11-s4.svg",
+   "move": "up",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I climbed. Behind me, the punch kept going. Click. Click. Click. I did NOT look back."
+  },
+  {
+   "svg_file": "ep11-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "At the top, daylight. Ashby Street. My phone finally said TUESDAY. I was out."
+  },
+  {
+   "svg_file": "ep11-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "I almost cried. Then I checked my pocket. My card had THIRTEEN holes."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 11,
+ "total": 12,
+ "next": "TONIGHT"
+}

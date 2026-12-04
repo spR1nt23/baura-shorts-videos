@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".6" stop-color="#101418"/><stop offset="1" stop-color="#05040b"/></linearGradient>
+<linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa3a8"/><stop offset=".7" stop-color="#4c5a60"/><stop offset="1" stop-color="#1b2226"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".35"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4ff9a" stop-opacity=".55"/><stop offset="1" stop-color="#f4ff9a" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<g stroke="#2a3530" stroke-width="3" opacity=".7"><path d="M0 240 H1080"/><path d="M0 300 H1080"/><path d="M0 360 H1080"/><path d="M0 420 H1080"/><path d="M0 480 H1080"/><path d="M0 540 H1080"/><path d="M0 600 H1080"/><path d="M0 660 H1080"/><path d="M0 720 H1080"/><path d="M0 780 H1080"/><path d="M0 840 H1080"/><path d="M0 900 H1080"/><path d="M0 240 V900"/><path d="M90 240 V900"/><path d="M180 240 V900"/><path d="M270 240 V900"/><path d="M360 240 V900"/><path d="M450 240 V900"/><path d="M540 240 V900"/><path d="M630 240 V900"/><path d="M720 240 V900"/><path d="M810 240 V900"/><path d="M900 240 V900"/><path d="M990 240 V900"/><path d="M1080 240 V900"/></g>
+<rect x="240" y="300" width="600" height="190" rx="14" fill="#0b0910" stroke="#2a3530" stroke-width="8"/><text x="540" y="380" text-anchor="middle" font-family="Bebas Neue" font-size="62" fill="#d9ffe9" letter-spacing="6">LINE 7 · ASHBY ST</text><text x="540" y="465" text-anchor="middle" font-family="Bebas Neue" font-size="80" fill="#f4ff9a" letter-spacing="10">00:40</text>
+<rect x="0" y="900" width="1080" height="140" fill="#05040b"/><rect x="0" y="1040" width="1080" height="34" fill="#f4ff9a" opacity=".8"/><rect x="0" y="1074" width="1080" height="846" fill="#14181a"/>
+<g opacity="1.0"><g transform="translate(540,820) scale(0.95)">
+<path d="M-115 260 L-105 40 C-100 -5 -60 -15 0 -15 C60 -15 100 -5 105 40 L115 260 Z" fill="#2f4a3a"/>
+<path d="M-115 250 L-125 360 L125 360 L115 250Z" fill="#14141a"/>
+<path d="M-125 360 L-120 470 L-80 470 L-70 360 M70 360 L80 470 L120 470 L125 360Z" fill="#14141a"/>
+<ellipse cx="0" cy="-70" rx="58" ry="66" fill="#2a1d16"/>
+<path d="M-62 -85 C-62 -170 62 -170 62 -85 L62 -78 L-62 -78Z" fill="#1a1a1f"/>
+<rect x="-66" y="-96" width="132" height="22" rx="8" fill="#101015"/>
+
+
+</g></g>
+<g fill="#2f4a3a" opacity=".25"><ellipse cx="470" cy="1260" rx="24" ry="40"/><ellipse cx="610" cy="1200" rx="24" ry="40"/><ellipse cx="480" cy="1140" rx="24" ry="40"/></g>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>

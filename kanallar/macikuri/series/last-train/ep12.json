@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — FINAL 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep12-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Yesterday, I climbed out of Hollow Lane with thirteen holes in my card. That night, I couldn't sleep."
+  },
+  {
+   "svg_file": "ep12-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "There was one more ticket in my pocket. My handwriting again. Rule four. Thirteen holes, and you work for HIM."
+  },
+  {
+   "svg_file": "ep12-s3.svg",
+   "move": "down",
+   "fx": [],
+   "vo": "At midnight, my feet carried me back to Ashby Street. I didn't tell them to. The clock said twelve forty."
+  },
+  {
+   "svg_file": "ep12-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "In the dark train window, I saw my reflection. A conductor's cap. A brass badge. And I was so, so TALL."
+  },
+  {
+   "svg_file": "ep12-s5.svg",
+   "move": "left",
+   "fx": [
+    "static"
+   ],
+   "vo": "Car four. A young guy sat alone, headphones on, tired eyes. The lights went out. And he kept his eyes OPEN."
+  },
+  {
+   "svg_file": "ep12-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "I leaned down over him. I raised the punch. Tickets, please."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 12,
+ "total": 12
+}

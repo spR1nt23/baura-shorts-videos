@@ -30,3 +30,5 @@ Not: Talimat "12 bölüm Pzt–Cmt" der; final 12. bölüm (Cmt 23:00, render so
 ## Üretim durumu
 - 11-30: Part 1 + Part 2 → macikuri/2026-11-30/ep01.mp4, ep02.mp4
 - 12-01: Part 3 + Part 4 → macikuri/2026-12-01/ep03.mp4, ep04.mp4
+- 12-02 – 12-04: Part 5–10 henüz üretilmedi (eksik; Pazar Full Story öncesi tamamlanmalı)
+- 12-05: Part 11 + Part 12 FINAL → macikuri/2026-12-05/ep11.mp4, ep12.mp4

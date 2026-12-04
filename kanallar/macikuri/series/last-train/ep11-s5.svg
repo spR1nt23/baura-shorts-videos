@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".6" stop-color="#101418"/><stop offset="1" stop-color="#05040b"/></linearGradient>
+<linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa3a8"/><stop offset=".7" stop-color="#4c5a60"/><stop offset="1" stop-color="#1b2226"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".35"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4ff9a" stop-opacity=".55"/><stop offset="1" stop-color="#f4ff9a" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#day)"/>
+<circle cx="540" cy="300" r="320" fill="url(#sun)"/>
+<g fill="#2a3236"><rect x="0" y="420" width="220" height="780"/><rect x="230" y="520" width="160" height="680"/><rect x="690" y="380" width="200" height="820"/><rect x="900" y="480" width="180" height="720"/></g><g fill="#f4ff9a" opacity=".35"><rect x="40" y="760" width="30" height="40"/><rect x="110" y="560" width="30" height="40"/><rect x="110" y="760" width="30" height="40"/><rect x="110" y="860" width="30" height="40"/><rect x="160" y="660" width="30" height="40"/><rect x="160" y="860" width="30" height="40"/><rect x="720" y="560" width="30" height="40"/><rect x="720" y="760" width="30" height="40"/><rect x="790" y="560" width="30" height="40"/><rect x="790" y="660" width="30" height="40"/><rect x="790" y="760" width="30" height="40"/><rect x="840" y="760" width="30" height="40"/><rect x="840" y="860" width="30" height="40"/><rect x="930" y="660" width="30" height="40"/><rect x="930" y="760" width="30" height="40"/><rect x="930" y="860" width="30" height="40"/><rect x="1010" y="860" width="30" height="40"/></g><rect x="0" y="1200" width="1080" height="720" fill="#1b2226"/>
+<rect x="340" y="1040" width="400" height="90" rx="10" fill="#0b0910"/><text x="540" y="1108" text-anchor="middle" font-family="Bebas Neue" font-size="64" fill="#d9ffe9" letter-spacing="6">ASHBY ST</text>
+<g opacity="1.0"><g transform="translate(220,1060) scale(0.7)">
+<path d="M-115 260 L-105 40 C-100 -5 -60 -15 0 -15 C60 -15 100 -5 105 40 L115 260 Z" fill="#2f4a3a"/>
+<path d="M-115 250 L-125 360 L125 360 L115 250Z" fill="#14141a"/>
+<path d="M-125 360 L-120 470 L-80 470 L-70 360 M70 360 L80 470 L120 470 L125 360Z" fill="#14141a"/>
+<ellipse cx="0" cy="-70" rx="58" ry="66" fill="#c9b8a6"/>
+<path d="M-62 -85 C-62 -170 62 -170 62 -85 L62 -78 L-62 -78Z" fill="#1a1a1f"/>
+<rect x="-66" y="-96" width="132" height="22" rx="8" fill="#101015"/>
+<circle cx="-22" cy="-70" r="7" fill="#050807"/><circle cx="22" cy="-70" r="7" fill="#050807"/>
+<path d="M-14 -30 q14 6 28 0" stroke="#7a5f55" stroke-width="4" fill="none"/>
+</g></g>
+<g transform="translate(540,760) rotate(-6)">
+<rect x="-150" y="-260" width="300" height="520" rx="36" fill="#0b0b10"/>
+<rect x="-130" y="-230" width="260" height="460" rx="18" fill="#d9ffe9" opacity=".9"/>
+<text x="0" y="-120" text-anchor="middle" font-family="Bebas Neue" font-size="56" fill="#1b1430">TUESDAY</text>
+<text x="0" y="0" text-anchor="middle" font-family="Bebas Neue" font-size="120" fill="#1b1430">07:12</text>
+<text x="0" y="80" text-anchor="middle" font-family="Bebas Neue" font-size="40" fill="#2f4a3a">DECEMBER 1</text>
+</g>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>
