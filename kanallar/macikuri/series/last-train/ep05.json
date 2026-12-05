@@ -1,0 +1,53 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 5 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep05-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night at Hollow Lane, every still passenger on that platform held a card with THIRTEEN holes. Nobody moved. Nobody breathed."
+  },
+  {
+   "svg_file": "ep05-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The doors closed. The train rolled on. I turned to the old man and asked what happens at thirteen."
+  },
+  {
+   "svg_file": "ep05-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Ellis didn't blink. At thirteen, he said, you stop being a passenger. You start working for HIM."
+  },
+  {
+   "svg_file": "ep05-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "He held up his own card. TWELVE holes. His hands were shaking. One more, he said, and the man you're talking to is gone."
+  },
+  {
+   "svg_file": "ep05-s5.svg",
+   "move": "left",
+   "fx": [],
+   "vo": "I asked him how long he'd been riding this train. He stared at the black window for a long time."
+  },
+  {
+   "svg_file": "ep05-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "He said, Since Monday. He looked about SEVENTY."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 5,
+ "total": 12,
+ "next": "TONIGHT"
+}

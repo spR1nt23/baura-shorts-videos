@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".6" stop-color="#101418"/><stop offset="1" stop-color="#05040b"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".35"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+<radialGradient id="torch" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4ff9a" stop-opacity=".45"/><stop offset="1" stop-color="#f4ff9a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="#05040b"/><g transform="translate(80,520) rotate(-2) scale(1.9)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<text x="240" y="86.0" text-anchor="middle" font-family="Creepster" font-size="46" fill="#3a1418">RULE 3 IS A LIE.</text><text x="240" y="138.0" text-anchor="middle" font-family="Creepster" font-size="38" fill="#3a1418">I WROTE IT SO I'D STAY.</text><text x="240" y="194.0" text-anchor="middle" font-family="Creepster" font-size="42" fill="#3a1418">THE WAY OUT IS</text><text x="240" y="262.0" text-anchor="middle" font-family="Creepster" font-size="54" fill="#8a1418">HOLLOW LANE</text>
+</g>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>

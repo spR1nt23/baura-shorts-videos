@@ -1,0 +1,55 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 8 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep08-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night, deep in the tunnel, I found a ticket with my name on it. Twelve holes."
+  },
+  {
+   "svg_file": "ep08-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I ran. My lungs burned. There was a light at the end of the tunnel. It was a door. CAR 4. And Ellis, in his seat, like I had never left."
+  },
+  {
+   "svg_file": "ep08-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I checked my card. Twelve holes. Every Monday, I'd forgotten. Every Monday, I'd LOOKED."
+  },
+  {
+   "svg_file": "ep08-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "The lights went out. Something sat down beside me. The cold punch touched my card."
+  },
+  {
+   "svg_file": "ep08-s5.svg",
+   "move": "right",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Then Ellis spoke. Over here, he said. And I knew. He'd opened his eyes. On PURPOSE."
+  },
+  {
+   "svg_file": "ep08-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "When the lights came back, Ellis's seat was empty. On it sat a conductor's cap."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 8,
+ "total": 12
+}

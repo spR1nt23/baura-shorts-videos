@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".6" stop-color="#101418"/><stop offset="1" stop-color="#05040b"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".35"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".5"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+<radialGradient id="torch" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4ff9a" stop-opacity=".45"/><stop offset="1" stop-color="#f4ff9a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="#06070a"/><g transform="translate(584,987) rotate(-2) scale(0.24671344216059105)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">MARTA</text>
+</g>
+<g transform="translate(802,366) rotate(-4) scale(0.27027820800522084)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">THEO</text>
+</g>
+<g transform="translate(192,702) rotate(10) scale(0.3136385867123679)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">SAUL</text>
+</g>
+<g transform="translate(151,1105) rotate(-1) scale(0.23694142051300435)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">ABEL</text>
+</g>
+<g transform="translate(542,520) rotate(-15) scale(0.2438012202466533)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">DEV</text>
+</g>
+<g transform="translate(245,878) rotate(12) scale(0.22633275715575327)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">SAUL</text>
+</g>
+<g transform="translate(502,1168) rotate(22) scale(0.30872639618938374)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">JUNE</text>
+</g>
+<g transform="translate(319,1050) rotate(-11) scale(0.2925706352241305)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">KAY</text>
+</g>
+<g transform="translate(199,1151) rotate(-8) scale(0.31113792792699496)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">KAY</text>
+</g>
+<g transform="translate(397,709) rotate(-23) scale(0.23994832210898454)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">ROSA</text>
+</g>
+<g transform="translate(531,416) rotate(-1) scale(0.30458064682164177)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">MARTA</text>
+</g>
+<g transform="translate(134,602) rotate(2) scale(0.29362335987866717)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">CAL</text>
+</g>
+<g transform="translate(224,971) rotate(-25) scale(0.23212324408021803)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">THEO</text>
+</g>
+<g transform="translate(312,1276) rotate(-13) scale(0.25302166984100083)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">DEV</text>
+</g>
+<g transform="translate(246,912) rotate(-24) scale(0.27008033892872674)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">THEO</text>
+</g>
+<g transform="translate(618,910) rotate(-13) scale(0.2620107424771936)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">KAY</text>
+</g>
+<g transform="translate(306,1014) rotate(23) scale(0.22934177987340662)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">THEO</text>
+</g>
+<g transform="translate(258,536) rotate(13) scale(0.2919635262774869)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">ROSA</text>
+</g>
+<g transform="translate(165,636) rotate(10) scale(0.28832249805806637)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">CAL</text>
+</g>
+<g transform="translate(262,1123) rotate(-8) scale(0.29368824183559705)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">THEO</text>
+</g>
+<g transform="translate(145,484) rotate(20) scale(0.2602367598942837)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">OWEN</text>
+</g>
+<g transform="translate(275,985) rotate(7) scale(0.22430307443141617)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">PIETRO</text>
+</g>
+<g transform="translate(800,894) rotate(12) scale(0.2765231440772302)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">SAUL</text>
+</g>
+<g transform="translate(198,1248) rotate(-3) scale(0.23099659119847124)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">THEO</text>
+</g>
+<g transform="translate(484,822) rotate(-12) scale(0.26021703019646714)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">THEO</text>
+</g>
+<g transform="translate(128,748) rotate(13) scale(0.25287121504591026)">
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="#e2d6b4"/>
+<path d="M0 0 H480 V90 a20 20 0 0 0 0 40 V300 H0 V130 a20 20 0 0 0 0 -40Z" fill="none" stroke="#8a7a5a" stroke-width="6"/>
+<circle cx="40" cy="40" r="11" fill="#05040b"/><circle cx="76" cy="40" r="11" fill="#05040b"/><circle cx="112" cy="40" r="11" fill="#05040b"/><circle cx="148" cy="40" r="11" fill="#05040b"/><circle cx="184" cy="40" r="11" fill="#05040b"/><circle cx="220" cy="40" r="11" fill="#05040b"/><circle cx="256" cy="40" r="11" fill="#05040b"/><circle cx="292" cy="40" r="11" fill="#05040b"/><circle cx="328" cy="40" r="11" fill="#05040b"/><circle cx="364" cy="40" r="11" fill="#05040b"/><circle cx="400" cy="40" r="11" fill="#05040b"/><circle cx="436" cy="40" r="11" fill="#05040b"/><circle cx="472" cy="40" r="11" fill="#05040b"/><text x="240" y="218.0" text-anchor="middle" font-family="Special Elite" font-size="90" fill="#3a2a20">KAY</text>
+</g>
+<circle cx="540" cy="860" r="480" fill="url(#torch)"/><rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>

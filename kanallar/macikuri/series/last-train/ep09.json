@@ -1,0 +1,55 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 9 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep09-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night, Ellis took the hole meant for me. All he left behind was a cap."
+  },
+  {
+   "svg_file": "ep09-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "His yellow raincoat was still folded on the seat, warm. I picked it up. Something in the pocket crinkled. Paper. A lot of paper."
+  },
+  {
+   "svg_file": "ep09-s3.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "A whole deck of paper tickets. The rules. Lights out, eyes shut. Don't answer. Never get off at Hollow Lane."
+  },
+  {
+   "svg_file": "ep09-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "In my apron pocket, I still had an order slip from the diner. Table fourteen. Fries, no onions. Written in my own hand."
+  },
+  {
+   "svg_file": "ep09-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I held them side by side. Same crooked R. Same slanted L. Same tiny loop on every E."
+  },
+  {
+   "svg_file": "ep09-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "Every rule was written in my handwriting."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 9,
+ "total": 12,
+ "next": "TONIGHT"
+}

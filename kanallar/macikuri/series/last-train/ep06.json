@@ -1,0 +1,56 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 6 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep06-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night, Ellis told me he'd been riding since Monday. He looked seventy."
+  },
+  {
+   "svg_file": "ep06-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "On the seat beside me lay a folded newspaper. I'd seen it before. Same headline. Same coffee stain. Same date. Every single night this week."
+  },
+  {
+   "svg_file": "ep06-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "My hands went cold. I pulled out my phone. Monday, November thirtieth. Twelve fifty two."
+  },
+  {
+   "svg_file": "ep06-s4.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I tried to remember the diner. My bed. Any morning at all. But every memory I had was THIS ride."
+  },
+  {
+   "svg_file": "ep06-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Ellis watched me the whole time. Then he said it gently, like a doctor. There are no mornings, son. You never got off on Monday."
+  },
+  {
+   "svg_file": "ep06-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "My phone said Monday. It had said Monday all WEEK."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 6,
+ "total": 12
+}

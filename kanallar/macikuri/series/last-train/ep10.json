@@ -1,0 +1,54 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Last Train — Part 10 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep10-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Last night, I found the rules in Ellis's raincoat. Every one of them in my own handwriting."
+  },
+  {
+   "svg_file": "ep10-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "At the bottom of the deck was one last ticket. The ink was still wet."
+  },
+  {
+   "svg_file": "ep10-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Rule three is a lie. I wrote it so I'd stay. The way out is Hollow Lane."
+  },
+  {
+   "svg_file": "ep10-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I read it three times. I don't remember writing that. I don't remember any of it. But deep down, I knew it was TRUE."
+  },
+  {
+   "svg_file": "ep10-s5.svg",
+   "move": "right",
+   "fx": [
+    "shake"
+   ],
+   "vo": "The train slowed. Red sign. Cracked tiles. Hollow Lane. This time, I stood up and stepped OFF."
+  },
+  {
+   "svg_file": "ep10-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "The doors closed behind me, and every face on the platform turned to me at once."
+  }
+ ],
+ "series": "The Last Train",
+ "episode": 10,
+ "total": 12
+}
