@@ -28,3 +28,4 @@ Kurallar (June'un seyir defteri):
 Not: Talimat "12 bölüm Pzt–Cmt" der; final 12. bölüm (Cmt 23:00, render sonu "THE END"). Pazar 12-13 12:00'de ayrı final bölümü YOK; Pazar 20:00 sadece "Whiteout (Full Story)" (ep01–ep12 birleşik, yatay). Her günün 19:00 bölümünde `"next": "TONIGHT"`.
 
 ## Üretim durumu
+- 12-07: Part 1 + Part 2 → macikuri/2026-12-07/ep01.mp4, ep02.mp4

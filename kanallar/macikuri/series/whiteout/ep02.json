@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 2 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep02-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Last night, something tall left footprints at my window. On the radio, Maddox just laughed. Elk, he said."
+  },
+  {
+   "svg_file": "ep02-s2.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "Elk don't walk on two legs. And elk don't leave prints that only point TOWARD the cabin."
+  },
+  {
+   "svg_file": "ep02-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "In the desk drawer, I found a logbook from the last caretaker. Her name was JUNE. She had written rules."
+  },
+  {
+   "svg_file": "ep02-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Rule one: keep the stove burning until dawn. Rule two: in a whiteout, NEVER answer a voice from outside. Rule three: count the footprints every morning."
+  },
+  {
+   "svg_file": "ep02-s5.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Her entries stopped four months ago, in a storm. Nobody told me what happened to June."
+  },
+  {
+   "svg_file": "ep02-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "I turned to the last page. The handwriting was shaking. Her last entry said: He's on the RADIO now."
+  }
+ ],
+ "series": "Whiteout",
+ "episode": 2,
+ "total": 12,
+ "next": "TOMORROW"
+}

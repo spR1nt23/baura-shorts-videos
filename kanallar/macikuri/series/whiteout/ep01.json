@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 1 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep01-s1.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I took a winter job as caretaker at Larkspur Ridge. One cabin, one stove, one radio. The road is closed until spring."
+  },
+  {
+   "svg_file": "ep01-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Every night at eight, a ranger named Maddox checks in on the radio. Keep that stove burning, he says. Goodnight."
+  },
+  {
+   "svg_file": "ep01-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "On my first night, a WHITEOUT hit. I couldn't even see the trees."
+  },
+  {
+   "svg_file": "ep01-s4.svg",
+   "move": "up",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "But through the window, I could see something. Something as TALL as the pines, standing perfectly still. Watching the cabin."
+  },
+  {
+   "svg_file": "ep01-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I kept the fire high and didn't sleep. By dawn, the storm was gone. And so was it."
+  },
+  {
+   "svg_file": "ep01-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "But in the snow, there were footprints. HUGE ones. The footprints came all the way to my window. Not one of them led away."
+  }
+ ],
+ "series": "Whiteout",
+ "episode": 1,
+ "total": 12,
+ "next": "TONIGHT"
+}
