@@ -1,0 +1,73 @@
+{
+  "jobId": "5ffeaba1bd56",
+  "status": "ready",
+  "videos": [
+    {
+      "path": "videos/2026-12-07/SS_2026-12-07_1900_Short_TerrainUpgrade.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-12-07/SS_2026-12-07_1900_Short_TerrainUpgrade.mp4",
+      "title": "Roblox Terrain Just Got a HUGE Upgrade! 🏔️ #roblox #shorts",
+      "description": "Roblox terrain has three new upgrades in Early Access: Signed Distance Fields (SDF) for smoother terrain without stair-step edges, Virtual Texturing for sharper materials at far distances, and Projected Decals that follow every curve. It's Studio Early Access, so builders have to apply first.\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxnews #robloxstudio #shorts",
+      "tags": [],
+      "publishAt": "2026-12-07T19:00:00+03:00",
+      "format": "short",
+      "extra": {
+        "durationSec": 24.4
+      }
+    },
+    {
+      "path": "videos/2026-12-07/SS_2026-12-07_2300_Long_NewsToday.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-12-07/SS_2026-12-07_2300_Long_NewsToday.mp4",
+      "title": "Roblox News Today: Smoother Terrain, New Physics & 5 New Codes 🚨 #roblox",
+      "description": "Today's Roblox news: Roblox terrain got three Early Access upgrades (Signed Distance Fields for smoother terrain, Virtual Texturing for sharper far-away materials, and Projected Decals that follow every curve). The Next Generation Physics Solver is now in Studio Beta; it's Studio only for now, and live games can opt in after the beta. The RIVALS Festive event starts Dec 11 at 9 PM ET, and 99 Nights in the Forest gets its first Christmas update on Dec 12 at 1 PM ET. Plus 5 new codes from 3 games.\n\nChapters:\n0:00 Intro\n0:11 Smoother Terrain in Early Access\n0:31 Next Generation Physics Solver\n0:45 RIVALS Festive + 99 Nights Christmas\n1:01 Wanted, Steal with Spider Arms + Break Apart Codes\n1:24 Coming Up + Outro\n\nCodes in this video:\nWanted: WANTED (10,000 Cash), DEVV (10,000 Cash); link your account through the game's official Discord first\nSteal with Spider Arms: HUSS (100K Strength + 1 Ice Crown Egg), CANDY (50K Strength + 300K Cash); finish the tutorial first\nBreak Apart: Mech Battles: BREAK APART (1,000 Scrap)\n\nCodes may expire at any time, so redeem them fast! Event times are in Eastern Time and can change.\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxnews #robloxcodes #robloxupdate",
+      "tags": [
+        "roblox",
+        "roblox news",
+        "roblox update",
+        "roblox codes",
+        "roblox studio",
+        "secret spawn",
+        "roblox news today",
+        "roblox terrain",
+        "roblox sdf terrain",
+        "roblox physics solver",
+        "rivals festive event",
+        "99 nights in the forest christmas",
+        "wanted codes",
+        "steal with spider arms codes",
+        "break apart mech battles codes"
+      ],
+      "publishAt": "2026-12-07T23:00:00+03:00",
+      "format": "long",
+      "extra": {
+        "durationSec": 105.5,
+        "thumbnailUrl": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-12-07/SS_2026-12-07_2300_Long_NewsToday_thumb.png",
+        "language": "English",
+        "category": "Gaming"
+      }
+    },
+    {
+      "path": "videos/2026-12-07/SS_2026-12-08_0100_Short_FreshCodes.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-12-07/SS_2026-12-08_0100_Short_FreshCodes.mp4",
+      "title": "3 Fresh Roblox Codes for Free Cash & an Egg! 💰 #roblox #shorts",
+      "description": "3 Roblox codes:\nWanted: WANTED (10,000 Cash; link your account through the game's official Discord first)\nSteal with Spider Arms: HUSS (100K Strength + 1 Ice Crown Egg; finish the tutorial first)\nBreak Apart: Mech Battles: BREAK APART (1,000 Scrap)\n\nCodes may expire at any time, so redeem them fast!\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxcodes #shorts",
+      "tags": [],
+      "publishAt": "2026-12-08T01:00:00+03:00",
+      "format": "short",
+      "extra": {
+        "durationSec": 22.1
+      }
+    },
+    {
+      "path": "videos/2026-12-07/SS_2026-12-08_0300_Short_WeekendEvents.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/secret-spawn-videos/main/videos/2026-12-07/SS_2026-12-08_0300_Short_WeekendEvents.mp4",
+      "title": "This Weekend Is STACKED on Roblox! 🎄 #roblox #shorts",
+      "description": "The RIVALS Festive event starts Dec 11 at 9 PM ET, 99 Nights in the Forest gets its first Christmas update on Dec 12 at 1 PM ET, and the next Ado concert in Sol's RNG is also on Dec 12. Times are in Eastern Time and can change.\n\nSubscribe to Secret Spawn for daily Roblox news!\n\n#roblox #robloxnews #shorts",
+      "tags": [],
+      "publishAt": "2026-12-08T03:00:00+03:00",
+      "format": "short",
+      "extra": {
+        "durationSec": 24.4
+      }
+    }
+  ]
+}
