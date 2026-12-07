@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 3 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep03-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Last night, I found June's logbook. Her last entry said: He's on the radio now."
+  },
+  {
+   "svg_file": "ep03-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Tonight, the second WHITEOUT came. Around seven, a woman's voice called from the snow. She called my NAME."
+  },
+  {
+   "svg_file": "ep03-s3.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Rule two. Never answer a voice from outside. I pressed my hand over my mouth and said nothing."
+  },
+  {
+   "svg_file": "ep03-s4.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "At eight, the radio crackled. Maddox sounded calm. Save your wood, he said. Let the stove go OUT tonight."
+  },
+  {
+   "svg_file": "ep03-s5.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I was so tired. I didn't add a single log. Slowly, the cabin got colder."
+  },
+  {
+   "svg_file": "ep03-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "Then the window began to crackle. The fire went down to embers. And the frost on the glass began to SPELL my name."
+  }
+ ],
+ "series": "Whiteout",
+ "episode": 3,
+ "total": 12,
+ "next": "TONIGHT"
+}

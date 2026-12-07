@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 4 😨 #scarystories #horror",
+ "description": "",
+ "scenes": [
+  {
+   "svg_file": "ep04-s1.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Last night, the frost on my window spelled my name. I jumped up and threw a log on the fire. Then another."
+  },
+  {
+   "svg_file": "ep04-s2.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "The stove ROARED. The letters on the glass melted and ran down like tears. Outside, something stepped back."
+  },
+  {
+   "svg_file": "ep04-s3.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "At dawn, I followed rule three. I went to the window and counted the footprints."
+  },
+  {
+   "svg_file": "ep04-s4.svg",
+   "move": "down",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "My own boots, to the porch and back. And a second set. SMALL boots. They had circled the cabin all night long."
+  },
+  {
+   "svg_file": "ep04-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "June's rule was clear. If there are more prints than yours, you STAY inside that day."
+  },
+  {
+   "svg_file": "ep04-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "But the woodpile is outside. And it was almost empty. I had wood for one more night. Maybe two."
+  }
+ ],
+ "series": "Whiteout",
+ "episode": 4,
+ "total": 12,
+ "next": "TOMORROW"
+}
