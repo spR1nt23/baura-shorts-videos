@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 6 😨 #scarystories #horror",
+ "description": "",
+ "series": "Whiteout",
+ "episode": 6,
+ "total": 12,
+ "next": "TOMORROW",
+ "scenes": [
+  {
+   "svg_file": "ep06-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Someone had been chopping my wood while I slept. I didn't sleep after that."
+  },
+  {
+   "svg_file": "ep06-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "For days the radio had hissed under every word Maddox said. Tonight, I decided to fix it."
+  },
+  {
+   "svg_file": "ep06-s3.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I opened the back. No battery. Just DUST. The antenna cable was cut clean through. Years ago."
+  },
+  {
+   "svg_file": "ep06-s4.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "A dead radio. But every night at eight, it talked to me. The clock said seven fifty-nine."
+  },
+  {
+   "svg_file": "ep06-s5.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Then the little light came on by itself. Channel nineteen glowed GREEN. The speaker crackled."
+  },
+  {
+   "svg_file": "ep06-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "The radio had been dead for years. Then Maddox said, Why did you OPEN me?"
+  }
+ ]
+}
