@@ -1,0 +1,38 @@
+{
+  "jobId": "2c906e95d572",
+  "status": "ready",
+  "videos": [
+    {
+      "path": "videos/2026-12-10/vidNEW7_sstaxcap2027.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/millioner-videos/main/videos/2026-12-10/vidNEW7_sstaxcap2027.mp4",
+      "title": "Social Security Tax Stops at $192,300 in 2027",
+      "description": "In 2027, the 6.2% Social Security tax applies only to the first $192,300 of wages (up from $184,500 in 2026). The maximum a worker pays rises from $11,439 to $11,922.60, up $483.60. Wages above the cap still pay the 1.45% Medicare tax. Educational only, not financial advice. #socialsecurity #personalfinance #shorts ",
+      "tags": [
+        "social security",
+        "2027 wage base",
+        "payroll tax",
+        "social security tax cap",
+        "personal finance"
+      ],
+      "publishAt": "2026-12-10T20:00:00+03:00",
+      "format": "short",
+      "extra": {}
+    },
+    {
+      "path": "videos/2026-12-10/vidNEW7_bubblewrap1957.mp4",
+      "url": "https://raw.githubusercontent.com/spR1nt23/millioner-videos/main/videos/2026-12-10/vidNEW7_bubblewrap1957.mp4",
+      "title": "Bubble Wrap Was Meant to Be Wallpaper",
+      "description": "In 1957, engineers Alfred Fielding and Marc Chavannes trapped air bubbles in plastic to make textured wallpaper. It flopped, and so did greenhouse insulation. Then IBM used it to ship its new 1401 computer, and Sealed Air took off. #bubblewrap #entrepreneur #shorts ",
+      "tags": [
+        "bubble wrap",
+        "sealed air",
+        "ibm",
+        "invention story",
+        "entrepreneur"
+      ],
+      "publishAt": "2026-12-11T01:00:00+03:00",
+      "format": "short",
+      "extra": {}
+    }
+  ]
+}
