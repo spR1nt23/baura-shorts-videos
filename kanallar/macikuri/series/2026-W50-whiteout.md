@@ -31,3 +31,4 @@ Not: Talimat "12 bölüm Pzt–Cmt" der; final 12. bölüm (Cmt 23:00, render so
 - 12-07: Part 1 + Part 2 → macikuri/2026-12-07/ep01.mp4, ep02.mp4
 - 12-08: Part 3 + Part 4 → macikuri/2026-12-08/ep03.mp4, ep04.mp4
 - 12-09: Part 5 + Part 6 → macikuri/2026-12-09/ep05.mp4, ep06.mp4 (ep05-s1 = ep04 son karesi tekrarı; ep06-s1 = ep05 dolu odunluk tekrarı)
+- 12-10: Part 7 + Part 8 → macikuri/2026-12-10/ep07.mp4, ep08.mp4 (ep07-s1 = ep06 son karesi tekrarı; ep08-s1 = ep07 son karesi tekrarı — veranda lambası sönük, Walker bir adım yakın)

@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 8 😨 #scarystories #horror",
+ "description": "",
+ "series": "Whiteout",
+ "episode": 8,
+ "total": 12,
+ "next": "TOMORROW",
+ "scenes": [
+  {
+   "svg_file": "ep08-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "The porch light went out. And it took one step closer."
+  },
+  {
+   "svg_file": "ep08-s2.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I fed the stove until the iron glowed RED. Log after log. My hands were shaking so hard I dropped half of them."
+  },
+  {
+   "svg_file": "ep08-s3.svg",
+   "move": "out",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "The light spilled across the snow like a fence. And the tall thing stepped BACK. Slowly. Into the white."
+  },
+  {
+   "svg_file": "ep08-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I must have fallen asleep in the chair. At three AM, a sound woke me. Chock. Chock. An AXE. Right outside my door."
+  },
+  {
+   "svg_file": "ep08-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Through the frost I saw a small figure in a blue coat, chopping my wood and stacking it by the door. The tall one stood right behind her. It never touched her."
+  },
+  {
+   "svg_file": "ep08-s6.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Then she stopped. She turned to the window. It was JUNE. And she put a finger to her lips."
+  }
+ ]
+}

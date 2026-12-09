@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 7 😨 #scarystories #horror",
+ "description": "",
+ "series": "Whiteout",
+ "episode": 7,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep07-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "The dead radio asked me, why did you open me?"
+  },
+  {
+   "svg_file": "ep07-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Then the voice changed. Slower. Softer. Like someone smiling in the dark. Let the fire go out, it said. It's WARMER out here."
+  },
+  {
+   "svg_file": "ep07-s3.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Outside, the whiteout came back. The trees disappeared. The whole world turned WHITE. I stared at the window and didn't blink."
+  },
+  {
+   "svg_file": "ep07-s4.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "And through the snow, I saw it. Taller than the pines. Arms down to its knees. Standing EXACTLY where my firelight ended."
+  },
+  {
+   "svg_file": "ep07-s5.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "It didn't come closer. It couldn't. June's first rule. Keep the stove burning. It can only come as far as the COLD reaches."
+  },
+  {
+   "svg_file": "ep07-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "I threw another log in. Then the porch light went OUT. And it took one step CLOSER."
+  }
+ ]
+}
