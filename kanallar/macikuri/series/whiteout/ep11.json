@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 11 😨 #scarystories #horror",
+ "description": "",
+ "series": "Whiteout",
+ "episode": 11,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep11-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "The radio spoke in June's voice. Close the door. That isn't ME."
+  },
+  {
+   "svg_file": "ep11-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I didn't close it. The radio always talks. June never does. I trusted the SILENT one."
+  },
+  {
+   "svg_file": "ep11-s3.svg",
+   "move": "out",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "That night, the last storm hit. At three AM, my last log went in the stove. The wood box was EMPTY."
+  },
+  {
+   "svg_file": "ep11-s4.svg",
+   "move": "up",
+   "fx": [
+    "shake"
+   ],
+   "vo": "The pile was twenty steps away. Five steps into the white, the cabin was GONE."
+  },
+  {
+   "svg_file": "ep11-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Maddox called from the trees. It's warmer out here. My feet started walking. Then an ICE-COLD hand grabbed mine."
+  },
+  {
+   "svg_file": "ep11-s6.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "June pulled me back into the firelight. The fire LIVED."
+  },
+  {
+   "svg_file": "ep11-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "In the morning I counted the footprints. June's. The tall one's. Not a single one of MINE."
+  }
+ ]
+}

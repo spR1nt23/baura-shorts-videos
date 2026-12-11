@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 12 FINAL 😨 #scarystories #horror",
+ "description": "",
+ "series": "Whiteout",
+ "episode": 12,
+ "total": 12,
+ "scenes": [
+  {
+   "svg_file": "ep12-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Not one footprint was MINE."
+  },
+  {
+   "svg_file": "ep12-s2.svg",
+   "move": "left",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "At noon, a snowplow cleared the road. A new caretaker climbed out. I waved. She walked right PAST me."
+  },
+  {
+   "svg_file": "ep12-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "The logbook's last page finished rule four. Someone always keeps the fire. The last one keeps the WOOD."
+  },
+  {
+   "svg_file": "ep12-s4.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "June smiled at me. Then she walked into the trees without leaving a TRACK."
+  },
+  {
+   "svg_file": "ep12-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "At three AM, I picked up the axe. Chock. Chock. The tall one stood behind me. It never TOUCHED me."
+  },
+  {
+   "svg_file": "ep12-s6.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Inside, the radio crackled. Ranger Maddox here. Let the stove go out TONIGHT."
+  },
+  {
+   "svg_file": "ep12-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The new caretaker looked up. She saw me through the frost. And I put a finger to my LIPS."
+  }
+ ]
+}
