@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 9 😨 #scarystories #horror",
+ "description": "",
+ "series": "Whiteout",
+ "episode": 9,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep09-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "June put a finger to her lips. Then the white swallowed her WHOLE."
+  },
+  {
+   "svg_file": "ep09-s2.svg",
+   "move": "out",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "At dawn, fresh wood was stacked by my door again. Every night. So I opened June's logbook and read it one more time."
+  },
+  {
+   "svg_file": "ep09-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Under the back cover, someone had taped a LIST. Every winter caretaker of Cabin 6. Names and years, going back to the sixties."
+  },
+  {
+   "svg_file": "ep09-s4.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "At eight PM, the dead radio crackled. Maddox, checking in. So I asked him. Which ranger station are you calling from?"
+  },
+  {
+   "svg_file": "ep09-s5.svg",
+   "move": "out",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "Static. Then a long, cold laugh. And the fire in my stove sank, like something had BREATHED on it."
+  },
+  {
+   "svg_file": "ep09-s6.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "I looked back at the list. The caretaker before June was named R. MADDOX. He let his fire go out in 1979."
+  }
+ ]
+}

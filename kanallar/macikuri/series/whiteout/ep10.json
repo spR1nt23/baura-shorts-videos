@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Whiteout — Part 10 😨 #scarystories #horror",
+ "description": "",
+ "series": "Whiteout",
+ "episode": 10,
+ "total": 12,
+ "next": "TOMORROW",
+ "scenes": [
+  {
+   "svg_file": "ep10-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "R. Maddox. He let his fire go out in 1979."
+  },
+  {
+   "svg_file": "ep10-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "At three AM, the axe started again. Chock. Chock. This time I didn't hide. I opened the door a CRACK."
+  },
+  {
+   "svg_file": "ep10-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "June stood in the snow, her scarf frozen stiff. I whispered her name. She didn't answer. Rule two is about VOICES. June has none left."
+  },
+  {
+   "svg_file": "ep10-s4.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "She pressed a torn page into my hand. Her fingers were colder than the SNOW."
+  },
+  {
+   "svg_file": "ep10-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "In her handwriting. Rule four. Someone always keeps the fire. The last one... The rest was TORN away."
+  },
+  {
+   "svg_file": "ep10-s6.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "red"
+   ],
+   "vo": "Behind me, the radio crackled. In June's voice, it said: Close the door. That isn't ME."
+  }
+ ]
+}
