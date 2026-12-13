@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 1 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 1,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep01-s1.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "At three AM, the baby monitor started to HUM."
+  },
+  {
+   "svg_file": "ep01-s2.svg",
+   "move": "down",
+   "fx": [],
+   "vo": "I took a job as a night nanny at Wren House. The Hales work nights. They leave at nine. They come back at six."
+  },
+  {
+   "svg_file": "ep01-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Mrs. Hale handed me the monitor. Pip sleeps through the night, she said. You never need to go up. Just watch the SCREEN."
+  },
+  {
+   "svg_file": "ep01-s4.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "flicker"
+   ],
+   "vo": "So I watched. At three, a lullaby came through the speaker. A woman's voice, humming. And on the screen, someone very TALL was bending over the crib."
+  },
+  {
+   "svg_file": "ep01-s5.svg",
+   "move": "up",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I didn't think. I grabbed the monitor and ran up the stairs. I threw the nursery door OPEN."
+  },
+  {
+   "svg_file": "ep01-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "Pip was asleep. Alone. Nobody was there. But the rocking chair was still ROCKING."
+  }
+ ]
+}

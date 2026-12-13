@@ -1,0 +1,55 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 2 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 2,
+ "total": 12,
+ "scenes": [
+  {
+   "svg_file": "ep02-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The rocking chair was still ROCKING."
+  },
+  {
+   "svg_file": "ep02-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "At six, Mrs. Hale came home. She didn't ask about Pip. She only asked one thing. Did you go UP?"
+  },
+  {
+   "svg_file": "ep02-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I lied and said no. Later, when I changed the monitor's batteries, a folded card fell out. For the next nanny. Signed, AGNES."
+  },
+  {
+   "svg_file": "ep02-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Rule one. At three AM, the monitor will hum. Do NOT go up. Rule two. Never press talk. Never answer what talks BACK."
+  },
+  {
+   "svg_file": "ep02-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Rule three. If the rocking chair moves on the screen, turn the monitor face down. Never switch it OFF."
+  },
+  {
+   "svg_file": "ep02-s6.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "At the bottom, in shaky letters, Agnes wrote one more line. I went up once. Now she knows my FACE."
+  }
+ ]
+}
