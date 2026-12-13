@@ -75,6 +75,15 @@ def hit(n_sec=1.2):
     return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3.2) * 0.5).astype(np.float32)
 
 
+def whoosh(n_sec=0.45):
+    """Soft transition swish for clean (non-horror) videos."""
+    rng = np.random.default_rng(5); n = int(n_sec * SR)
+    a = rng.standard_normal(n).astype(np.float32)
+    k = int(SR * 0.002); a = np.convolve(a, np.ones(k) / k, mode='same')
+    env = np.sin(np.linspace(0, np.pi, n)) ** 2
+    return (a * env * 0.12).astype(np.float32)
+
+
 def static_burst(n_sec):
     rng = np.random.default_rng(3)
     a = rng.standard_normal(int(n_sec * SR)).astype(np.float32) * 0.18
@@ -82,6 +91,9 @@ def static_burst(n_sec):
 
 
 # ---------------- captions ----------------
+ACCENT = '9AFFF4'  # BGR
+
+
 def ass_file(path, chunks, W, H):
     size = 112 if H > W else 76
     y = int(H * (0.70 if H > W else 0.86))
@@ -102,7 +114,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         return f"{h}:{m:02d}:{s:05.2f}"
     lines = []
     for a, b, txt, hot in chunks:
-        col = '{\\c&H9AFFF4&}' if hot else ''
+        col = ('{\\c&H' + ACCENT + '&}') if hot else ''
         lines.append(f"Dialogue: 0,{ts(a)},{ts(b)},C,,0,0,0,,{{\\pos({W // 2},{y})}}{col}{txt.upper()}")
     open(path, 'w').write(head + '\n'.join(lines) + '\n')
 
@@ -119,6 +131,9 @@ def chunk_words(words, end, per=3):
 
 
 # ---------------- video ----------------
+CLEAN = False
+
+
 def scene_clip(png, dur, move, fx, W, H, out):
     # png is 1.25x the frame; scale between 0.8..1.0 of it and crop
     D = max(dur, 0.5)
@@ -138,7 +153,7 @@ def scene_clip(png, dur, move, fx, W, H, out):
         vf.append("colorchannelmixer=rr=1.15:gg=0.75:bb=0.75")
     if 'flicker' in fx:
         vf.append("eq=brightness='-0.05*gt(sin(t*13)+sin(t*7.3),1.4)':eval=frame")
-    vf += ['vignette=PI/4.2', 'noise=alls=4:allf=t', f'fps={FPS}', 'format=yuv420p']
+    vf += ([] if CLEAN else ['vignette=PI/4.2', 'noise=alls=4:allf=t']) + [f'fps={FPS}', 'format=yuv420p']
     sh(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', str(FPS), '-i', png, '-t', f'{D:.3f}',
         '-vf', ','.join(vf), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-an', out])
 
@@ -177,9 +192,16 @@ def main(spec_path, out_mp4):
     scenes = spec['scenes']
     aud = tts_scenes(scenes, spec.get('voice', 'bm_george'), float(spec.get('speed', 0.92)))
 
+    global CLEAN, ACCENT
+    CLEAN = spec.get('style') == 'clean'
+    if spec.get('accent'):  # "#RRGGBB" -> ASS BGR
+        h = spec['accent'].lstrip('#'); ACCENT = (h[4:6] + h[2:4] + h[0:2]).upper()
     clips = [os.path.join(tmp, 'c0.mp4')]
     label = f"{spec['series']} · PART {spec['episode']}" if spec.get('series') and spec.get('episode') else ''
-    intro_a = intro_clip(W, H, tmp, clips[0], label)
+    if CLEAN:
+        clips = []; intro_a = np.zeros(1, np.float32)
+    else:
+        intro_a = intro_clip(W, H, tmp, clips[0], label)
     t0 = len(intro_a) / SR
     voice = [np.zeros(len(intro_a), np.float32)]
     fxa = [intro_a]
@@ -193,7 +215,7 @@ def main(spec_path, out_mp4):
         scene_clip(png, a['dur'], sc.get('move', 'in'), sc.get('fx', []), W, H, c)
         clips.append(c)
         voice.append(a['audio'])
-        b = hit() if i and 'static' not in sc.get('fx', []) else np.zeros(1, np.float32)
+        b = (whoosh() if CLEAN else hit()) if i and 'static' not in sc.get('fx', []) else np.zeros(1, np.float32)
         if 'static' in sc.get('fx', []): b = static_burst(0.35)
         pad = np.zeros(len(a['audio']), np.float32); pad[:min(len(b), len(pad))] += b[:len(pad)] * 0.8
         fxa.append(pad)
@@ -215,7 +237,7 @@ def main(spec_path, out_mp4):
 
     # audio mix
     v = np.concatenate(voice); f = np.concatenate(fxa)
-    d = drone(len(v) / SR + 0.1)[:len(v)]
+    d = np.zeros(len(v), np.float32) if CLEAN else drone(len(v) / SR + 0.1)[:len(v)]
     mix = v * 0.95 + f + d
     mix = mix / max(1e-6, np.abs(mix).max()) * 0.92
     wav = os.path.join(tmp, 'mix.wav'); sf.write(wav, mix, SR)
