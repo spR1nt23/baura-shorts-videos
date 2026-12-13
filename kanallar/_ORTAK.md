@@ -18,6 +18,6 @@ Ses: `am_michael` (hız 1.0) — her kanal kendi dosyasındakini kullanır. Vurg
 - Kullandığın konuları kanalın `TOPICS.md` dosyasına tarihle yaz; 30 gün içinde aynı konuyu tekrar etme.
 
 ## Dosya ve yayın
-- Videoyu `baura-shorts-videos` main dalında `<kanal-id>/<targetDate>/short<N>.mp4` (uzunsa `long.mp4`) olarak pushla.
+- Videoyu `baura-shorts-videos` main dalında `<klasör>/<targetDate>/short<N>.mp4` (klasör: signed, scale-atlas, sealed-archive) (uzunsa `long.mp4`) olarak pushla.
 - Yükleme ayarları: dil English, "çocuklara özel değil", yapay/sentetik içerik: **Evet** (yapay ses), açıklamanın sonunda kanalın sabit hashtag satırı.
 - publishAt saatleri kanal dosyasında (Türkiye saati, +03:00). Hedef kitle ABD/İngiltere: saatler buna göre seçildi, değiştirme.
