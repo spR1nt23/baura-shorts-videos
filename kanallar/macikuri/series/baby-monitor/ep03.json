@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 3 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 3,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep03-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Agnes wrote it at the bottom of the card. Now she knows my FACE."
+  },
+  {
+   "svg_file": "ep03-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The second night, I stayed in the kitchen with the monitor on the table. At three AM, the humming started again. Rule one. I did NOT go up."
+  },
+  {
+   "svg_file": "ep03-s3.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "flicker"
+   ],
+   "vo": "Then the little TALK light turned red. By itself. I never touched it."
+  },
+  {
+   "svg_file": "ep03-s4.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "shake"
+   ],
+   "vo": "A voice came through. Mrs. Hale's voice. Pip is crying, dear. Come UP."
+  },
+  {
+   "svg_file": "ep03-s5.svg",
+   "move": "left",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "But the Hales were at work, across town. Rule two. Never answer what talks BACK. I covered my mouth and said nothing."
+  },
+  {
+   "svg_file": "ep03-s6.svg",
+   "move": "up",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "Then the monitor answered for me. In MY voice. I'm coming up. And footsteps went up the STAIRS."
+  }
+ ]
+}

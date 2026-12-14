@@ -258,4 +258,107 @@ write('ep02-s5.svg', '<rect width="1080" height="1920" fill="#120e0a"/><circle c
 write('ep02-s6.svg', '<rect width="1080" height="1920" fill="#120e0a"/><circle cx="540" cy="1100" r="600" fill="url(#redg)"/>' +
       '<g transform="translate(540,1700) scale(.8)">' + hush(0, 0, 1.0, bend=False) + '</g>' +
       card(['I went up once.'], sig='', extra='Now she knows my face.', rot=2, y=330))
-print('ok')
+# ---------------- EP03 / EP04 yardımcıları ----------------
+def nanny_shirt(x, y, s=1.0, **kw):
+    """Hırkasız anlatıcı (EP04: hırkası kayboldu) — gri tişört."""
+    return nanny(x, y, s, **kw).replace('#2f5d5a', '#5a5e68').replace('#1f403e', '#5a5e68')
+
+
+def talk_lit(cx=540, cy=820):
+    """monitor_big üstüne: kendi kendine yanan TALK düğmesi."""
+    y0 = cy - 380
+    return (f'<circle cx="{cx - 150}" cy="{y0 + 870}" r="120" fill="url(#redg)"/>'
+            f'<circle cx="{cx - 150}" cy="{y0 + 870}" r="46" fill="#ff3b3b"/>'
+            f'<text x="{cx - 150}" y="{y0 + 882}" text-anchor="middle" font-family="Bebas Neue" font-size="32" fill="#2a0808">TALK</text>')
+
+
+def monitor_on_table(face_down=False):
+    """Mutfak masasında monitör (yukarıdan yakın)."""
+    if face_down:
+        return ('<g transform="translate(470,1040) rotate(6)"><rect x="-90" y="-40" width="180" height="80" rx="20" fill="#d8d8d0"/>'
+                '<rect x="-96" y="34" width="192" height="12" fill="#a8ffd0" opacity=".55"/><ellipse cx="0" cy="44" rx="160" ry="26" fill="url(#glow)"/></g>')
+    return ('<g transform="translate(470,1010) rotate(-4)"><rect x="-55" y="-90" width="110" height="160" rx="16" fill="#d8d8d0"/>'
+            '<rect x="-40" y="-76" width="80" height="70" rx="5" fill="#a8ffd0"/><circle cx="0" cy="40" r="11" fill="#9a9a92"/><circle cx="0" cy="-40" r="110" fill="url(#glow)"/></g>')
+
+
+def cardigan_thing(x, y, s=1.0, sitting=False, g='#a8ffd0'):
+    """Ekranda: benim teal hırkamı giymiş, tavana sığmayan uzun ince şey (arkadan, at kuyruğu)."""
+    if sitting:
+        legs = ('<path d="M-20 -60 L120 -90 L150 60 M10 -50 L140 -60 L180 70" stroke="#000" stroke-width="16" fill="none" stroke-linecap="round"/>')
+        body = '<path d="M-60 -380 Q0 -400 50 -380 L40 -60 L-50 -60Z" fill="#2f5d5a"/><path d="M-60 -380 Q0 -400 50 -380 L40 -60 L-50 -60Z" fill="none" stroke="' + g + '" stroke-width="4" opacity=".8"/>'
+        neck = '<path d="M-5 -390 Q0 -470 70 -500" stroke="#000" stroke-width="18" fill="none"/>'
+        head = '<g transform="translate(86,-504) rotate(40)">'
+    else:
+        legs = '<path d="M-20 -260 V0 M20 -260 V0" stroke="#000" stroke-width="16"/>'
+        body = '<path d="M-50 -560 Q0 -580 50 -560 L60 -250 L-60 -250Z" fill="#2f5d5a"/><path d="M-50 -560 Q0 -580 50 -560 L60 -250 L-60 -250Z" fill="none" stroke="' + g + '" stroke-width="4" opacity=".8"/>'
+        neck = '<path d="M0 -570 Q0 -650 -60 -690" stroke="#000" stroke-width="18" fill="none"/>'
+        head = '<g transform="translate(-74,-700) rotate(-40)">'
+    arms = ('<path d="M-50 -540 Q-90 -400 -80 -230" stroke="#2f5d5a" stroke-width="22" fill="none" stroke-linecap="round"/>'
+            '<path d="M-80 -230 l-12 40 M-80 -230 l2 44 M-80 -230 l14 38" stroke="#000" stroke-width="6" stroke-linecap="round"/>') if not sitting else \
+           ('<path d="M-50 -360 Q-80 -200 -40 -110" stroke="#2f5d5a" stroke-width="22" fill="none" stroke-linecap="round"/>')
+    head += ('<ellipse cx="0" cy="0" rx="38" ry="50" fill="#2a1a12"/><ellipse cx="0" cy="0" rx="38" ry="50" fill="none" stroke="' + g + '" stroke-width="3" opacity=".6"/>'
+             '<path d="M30 -20 Q80 0 62 70 Q54 30 28 0Z" fill="#2a1a12"/></g>')
+    return f'<g transform="translate({x},{y}) scale({s})">' + legs + body + arms + neck + head + '</g>'
+
+
+def nv_door(open_=True, g='#5fd39a'):
+    """Ekranda çocuk odası kapısı (sağda), aralık."""
+    return (f'<rect x="440" y="250" width="140" height="380" fill="#041008" stroke="{g}" stroke-width="5" opacity=".9"/>'
+            + (f'<path d="M440 250 L500 270 V610 L440 630Z" fill="{g}" opacity=".35"/>' if open_ else ''))
+
+
+def footprints():
+    """Merdivende yukarı çıkan, kimsenin bırakmadığı ayak izleri (soluk yeşil)."""
+    out = ''
+    for i in range(8):
+        x = 500 + (40 if i % 2 else -40) - i * 2
+        y = 1550 - i * 110
+        sc = 1 - i * .07
+        out += (f'<g transform="translate({x},{y}) scale({sc})" opacity="{.9 - i * .07:.2f}"><ellipse cx="0" cy="0" rx="22" ry="40" fill="#a8ffd0"/>'
+                f'<ellipse cx="0" cy="-58" rx="18" ry="14" fill="#a8ffd0"/></g>')
+    return out
+
+
+# ---------------- EP03 ----------------
+EP02_LAST = ('<rect width="1080" height="1920" fill="#120e0a"/><circle cx="540" cy="1100" r="600" fill="url(#redg)"/>' +
+             '<g transform="translate(540,1700) scale(.8)">' + hush(0, 0, 1.0, bend=False) + '</g>' +
+             card(['I went up once.'], sig='', extra='Now she knows my face.', rot=2, y=330))
+write('ep03-s1.svg', EP02_LAST)  # hatırlatma: ep02 son karesi (Agnes'in kartı)
+write('ep03-s2.svg', kitchen() + '<rect width="1080" height="1920" fill="#000" opacity=".35"/>' + monitor_on_table() +
+      nanny(780, 1330, 1.15, monitor=False) +
+      '<g font-family="Creepster" font-size="80" fill="#a8ffd0" opacity=".85"><text x="360" y="860">♪</text><text x="520" y="780">♫</text><text x="430" y="700">♪</text></g>'
+      '<text x="540" y="560" text-anchor="middle" font-family="Bebas Neue" font-size="70" fill="#f4ff9a" opacity=".9">RULE 1: DO NOT GO UP</text>')
+write('ep03-s3.svg', '<rect width="1080" height="1920" fill="#06050a"/>' + monitor_big(nv_nursery(hush_on=False)) + talk_lit())
+write('ep03-s4.svg', '<rect width="1080" height="1920" fill="#06050a"/>' + monitor_big(nv_nursery(hush_on=True)) + talk_lit() +
+      '<rect x="230" y="205" width="620" height="145" rx="20" fill="#06050a" opacity=".85"/><text x="540" y="262" text-anchor="middle" font-family="Bebas Neue" font-size="62" fill="#f4ff9a">"PIP IS CRYING, DEAR.</text><text x="540" y="330" text-anchor="middle" font-family="Bebas Neue" font-size="62" fill="#f4ff9a">COME UP."</text>')
+write('ep03-s5.svg', kitchen() + '<rect width="1080" height="1920" fill="#000" opacity=".5"/>' +
+      '<g transform="translate(820,520)"><circle r="90" fill="#e2d9c9"/><circle r="90" fill="none" stroke="#3a2a1e" stroke-width="10"/>'
+      '<path d="M0 0 V-62 M0 0 L8 -14" stroke="#1a1010" stroke-width="8" stroke-linecap="round"/><circle r="8" fill="#1a1010"/></g>'
+      + nanny(470, 1360, 1.35, monitor=False) +
+      '<g transform="translate(470,1360) scale(1.35)"><path d="M-40 -298 Q0 -270 40 -298 L36 -270 Q0 -250 -36 -270Z" fill="#c9b8a6"/>'
+      '<path d="M-60 -150 Q-60 -240 -40 -290 M60 -150 Q60 -240 40 -290" stroke="#2f5d5a" stroke-width="30" fill="none" stroke-linecap="round"/></g>'
+      '<text x="540" y="340" text-anchor="middle" font-family="Bebas Neue" font-size="56" fill="#f4ff9a" opacity=".9">THE HALES WERE AT WORK.</text>')
+STAIRS_UP = (stairs() + footprints() + '<rect x="440" y="180" width="200" height="300" fill="#a8ffd0" opacity=".12"/>'
+             '<rect width="1080" height="1920" fill="#ff3b3b" opacity=".1"/>'
+             '<text x="540" y="1000" text-anchor="middle" font-family="Creepster" font-size="88" fill="#ff3b3b" stroke="#000" stroke-width="3">"I\'M COMING UP."</text>')
+write('ep03-s6.svg', STAIRS_UP)
+
+# ---------------- EP04 ----------------
+write('ep04-s1.svg', STAIRS_UP)  # hatırlatma: ep03 son karesi (yukarı çıkan ayak izleri)
+write('ep04-s2.svg', kitchen() + '<rect width="1080" height="1920" fill="#000" opacity=".45"/>' + monitor_on_table() +
+      nanny_shirt(540, 1360, 1.3, monitor=False) +
+      '<text x="540" y="480" text-anchor="middle" font-family="Bebas Neue" font-size="58" fill="#f4ff9a" opacity=".9">I NEVER LEFT THE KITCHEN.</text>')
+write('ep04-s3.svg', '<rect width="1080" height="1920" fill="#06050a"/>' +
+      monitor_big(nv_nursery(hush_on=False) + nv_door() + cardigan_thing(470, 720, .82)))
+write('ep04-s4.svg', '<rect width="1080" height="1920" fill="#06050a"/>' +
+      monitor_big(nv_nursery(hush_on=False, rocking=True) + nv_door() + cardigan_thing(95, 700, .8, sitting=True) +
+                  '<g font-family="Creepster" font-size="54" fill="#d9ffe9" opacity=".8"><text x="250" y="300">♪</text><text x="300" y="230">♫</text></g>'))
+write('ep04-s5.svg', kitchen(dawn=True) + '<rect width="1080" height="1920" fill="#000" opacity=".3"/>' + monitor_on_table(face_down=True) +
+      '<g transform="translate(560,1000)"><ellipse cx="0" cy="0" rx="70" ry="40" fill="#c9b8a6"/><rect x="-26" y="10" width="52" height="140" fill="#c9b8a6"/></g>'
+      '<g font-family="Creepster" font-size="60" fill="#a8ffd0" opacity=".6"><text x="330" y="930">♪</text><text x="620" y="880">♫</text></g>'
+      '<text x="540" y="560" text-anchor="middle" font-family="Bebas Neue" font-size="70" fill="#f4ff9a" opacity=".9">RULE 3: FACE DOWN</text>')
+write('ep04-s6.svg', nursery_room(red=True) + '<rect width="1080" height="1920" fill="#a8b8d8" opacity=".06"/>' + mobile(720, 820) + crib(740, 1300, .75) +
+      rocker(370, 1400, 1.15, cardigan=True) +
+      '<path d="M300 1090 Q330 1060 360 1090 M380 1080 Q410 1050 440 1080" stroke="#f4ff9a" stroke-width="5" fill="none" opacity=".5"/>'
+      '<rect x="0" y="0" width="120" height="1920" fill="#0a0810"/><rect x="960" y="0" width="120" height="1920" fill="#0a0810"/>')
+print('ok34')

@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 4 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 4,
+ "total": 12,
+ "scenes": [
+  {
+   "svg_file": "ep04-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Footsteps went up the STAIRS."
+  },
+  {
+   "svg_file": "ep04-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "But I never left the kitchen. I was still sitting right there. And my cardigan was GONE."
+  },
+  {
+   "svg_file": "ep04-s3.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "On the screen, the nursery door opened. Something walked in, so tall its head bent against the ceiling. It was wearing my teal CARDIGAN."
+  },
+  {
+   "svg_file": "ep04-s4.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "flicker"
+   ],
+   "vo": "It folded itself into the rocking chair. And it started to ROCK. Slowly. Humming."
+  },
+  {
+   "svg_file": "ep04-s5.svg",
+   "move": "down",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Rule three. I turned the monitor FACE DOWN. Under my hand, the humming went on until the sky turned grey."
+  },
+  {
+   "svg_file": "ep04-s6.svg",
+   "move": "out",
+   "fx": [
+    "red"
+   ],
+   "vo": "At six, I went up. Pip was asleep. The rocking chair was still WARM. And my cardigan was hanging on it."
+  }
+ ]
+}

@@ -31,3 +31,4 @@ Viral kuralları (panel): her bölüm cliffhanger ile biter; sonraki bölümün 
 
 ## Üretim durumu
 - 12-14: Part 1 + Part 2 → macikuri/2026-12-14/ep01.mp4, ep02.mp4 (ep01-s1 = soğuk açılış: ekranda Hush; ep02-s1 = ep01 son karesi tekrarı — sallanan sandalye)
+- 12-15: Part 3 + Part 4 → macikuri/2026-12-15/ep03.mp4, ep04.mp4 (ep03-s1 = ep02 son karesi: Agnes'in kartı + Hush; ep04-s1 = ep03 son karesi: kimsenin bırakmadığı ayak izleri, "I'm coming up"). EP04'ten itibaren anlatıcı hırkasız (gri tişört, `nanny_shirt`) — hırka sandalyede; ekrandaki hırkalı uzun şey `cardigan_thing`.
