@@ -1,0 +1,62 @@
+{
+  "jobId": "918e55ba642b",
+  "status": "ready",
+  "videos": [
+    {
+      "path": "scale-atlas/2026-12-15/short1.mp4",
+      "title": "Longest Ships Ever Built, Compared 🚢 #comparison",
+      "description": "Five giant ships drawn to real scale, from Titanic (269 m) to USS Gerald R. Ford (337 m), Icon of the Seas (365 m), Ever Given (400 m) and the supertanker Seawise Giant (458.45 m), the longest self-propelled ship ever built. Did you guess right?\n\nSources:\n- Guinness World Records, Longest ship ever: https://www.guinnessworldrecords.com/world-records/517826-longest-ship-ever\n- Wikipedia: Seawise Giant, RMS Titanic, Icon of the Seas, Ever Given, USS Gerald R. Ford\n- U.S. Navy, USS Gerald R. Ford (CVN 78): https://www.airlant.usff.navy.mil/Organization/Aircraft-Carriers/USS-Gerald-R-Ford-CVN-78/Command-History/\n- Encyclopedia Titanica (Titanic 882 ft 9 in / 269.1 m)\n- Baird Maritime, Icon of the Seas vessel review (364.75 m)\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+      "tags": [
+        "comparison",
+        "size comparison",
+        "scale comparison",
+        "facts",
+        "data is beautiful",
+        "ships",
+        "biggest ships",
+        "longest ship",
+        "seawise giant",
+        "titanic",
+        "ever given",
+        "icon of the seas",
+        "aircraft carrier"
+      ],
+      "publishAt": "2026-12-15T19:00:00+03:00",
+      "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-15/short1.mp4",
+      "format": "short",
+      "extra": {
+        "language": "en",
+        "madeForKids": false,
+        "syntheticContent": true
+      }
+    },
+    {
+      "path": "scale-atlas/2026-12-15/short2.mp4",
+      "title": "How Deep Does It Go? Deepest Places, Compared 🌊 #comparison",
+      "description": "Depths drawn to real scale: Lake Baikal (1,642 m), the Titanic wreck (~3,800 m), Mount Everest flipped upside down (8,849 m), Challenger Deep (~10,935 m) and the Kola Superdeep Borehole (12,262 m), the deepest point humans ever reached. Which one surprised you most?\n\nSources:\n- NOAA, Challenger Deep depth estimate (Greenaway et al. 2021, 10,935 ± 6 m): https://repository.library.noaa.gov/view/noaa/33477\n- NOAA, Titanic wreck (~12,500 ft / 3,800 m): https://oceantoday.noaa.gov/protectingtitanic/\n- UNESCO World Heritage Centre, Lake Baikal: https://whc.unesco.org/en/list/754/\n- Kathmandu Post / AP, Everest official height 8,848.86 m (2020)\n- Scientific American, the deepest hole in the world (Kola SG-3, 12,262 m)\n- Wikipedia: Kola Superdeep Borehole, Lake Baikal, Challenger Deep\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+      "tags": [
+        "comparison",
+        "size comparison",
+        "scale comparison",
+        "facts",
+        "data is beautiful",
+        "deepest places",
+        "mariana trench",
+        "challenger deep",
+        "kola superdeep borehole",
+        "titanic",
+        "everest",
+        "lake baikal",
+        "ocean depth"
+      ],
+      "publishAt": "2026-12-15T23:00:00+03:00",
+      "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-15/short2.mp4",
+      "format": "short",
+      "extra": {
+        "language": "en",
+        "madeForKids": false,
+        "syntheticContent": true
+      }
+    }
+  ]
+}
