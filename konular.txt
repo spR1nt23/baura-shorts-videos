@@ -34,3 +34,7 @@
 2026-12-14 | otobüs muavini: kolonya = ilaçlama, kırıntılı kek
 2026-12-14 | komşudan şeker: şekerin içinde akrabaların yaşıyor
 2026-12-14 | kargo kurye: kutunun köşesi yenmiş, içinde bisküvi vardı
+2026-12-15 | tesisatçı: gider tıkanmamış dayıgil yerleşmiş, kira kontratı var
+2026-12-15 | acil servis: terlik yedim, kırk dört numara, iki boyutlusun
+2026-12-15 | noter vasiyet: iki yüz çocuk, miras değil kırıntı paylaştırması
+2026-12-15 | apartman yöneticisi: duvarın içindeyim, duvar ortak alan aidat
