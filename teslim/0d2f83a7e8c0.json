@@ -1,0 +1,77 @@
+{
+ "jobId": "0d2f83a7e8c0",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "scale-atlas/2026-12-19/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-19/short1.mp4",
+   "title": "World's Tallest Buildings, Stacked to Scale 🏙️ #comparison",
+   "description": "Six famous towers drawn to the same scale, from the Eiffel Tower to Burj Khalifa. Did you guess how small Paris would look?\n\nHeights (architectural / to tip as noted): Eiffel Tower 330 m (with antennas), Empire State Building 381 m (roof), One World Trade Center 541 m (1,776 ft), Shanghai Tower 632 m, Merdeka 118 679 m, Burj Khalifa 828 m. Silhouettes are simplified drawings; heights are to scale.\n\nSources:\n- CTBUH Skyscraper Center (skyscrapercenter.com) – building heights\n- Wikipedia: List of tallest buildings; Eiffel Tower; Empire State Building\n- HowStuffWorks: What's the World's Tallest Building?\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "tallest buildings",
+    "size comparison",
+    "burj khalifa",
+    "eiffel tower",
+    "merdeka 118",
+    "shanghai tower",
+    "one world trade center",
+    "empire state building",
+    "skyscrapers",
+    "comparison",
+    "scale",
+    "facts"
+   ],
+   "publishAt": "2026-12-19T19:00:00+03:00",
+   "format": "short",
+   "extra": {}
+  },
+  {
+   "path": "scale-atlas/2026-12-19/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-19/short2.mp4",
+   "title": "Widest Wingspans Ever Flown, Compared ✈️ #comparison",
+   "description": "Six aircraft drawn from above at one common scale: Cessna 172, Boeing 737-800, Airbus A380, Antonov An-225 Mriya, Hughes H-4 Hercules and Stratolaunch.\n\nWingspans: Cessna 172 11 m, Boeing 737-800 35.8 m, Airbus A380 79.8 m, Antonov An-225 88.4 m, Hughes H-4 Hercules 97.5 m, Stratolaunch 117 m. Shapes are simplified top views; wingspans are to scale.\n\nSources:\n- Wikipedia: List of large aircraft; Scaled Composites Stratolaunch; Antonov An-225 Mriya\n- Flying Magazine: Comparing the World's Largest Airplanes\n- Fortune (2017): Stratolaunch, the world's biggest plane\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "wingspan comparison",
+    "biggest planes",
+    "stratolaunch",
+    "antonov an-225",
+    "airbus a380",
+    "spruce goose",
+    "boeing 737",
+    "cessna 172",
+    "aviation",
+    "size comparison",
+    "comparison",
+    "facts"
+   ],
+   "publishAt": "2026-12-19T23:00:00+03:00",
+   "format": "short",
+   "extra": {}
+  },
+  {
+   "path": "scale-atlas/2026-12-19/long.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-19/long.mp4",
+   "title": "Moons, Planets & Stars Size Comparison: Ceres to VY CMa 🌌",
+   "description": "21 objects, smallest to largest, each drawn to scale against the one before it: from dwarf planet Ceres (939 km) to the red hypergiant VY Canis Majoris (about 2 billion km across).\n\nOrder: Ceres, Pluto, the Moon, Mercury, Ganymede, Mars, Venus, Earth, Neptune, Uranus, Saturn, Jupiter, Proxima Centauri, the Sun, Sirius A, Arcturus, Aldebaran, Rigel, Antares, Betelgeuse, VY Canis Majoris.\n\nPlanet diameters are NASA equatorial values. Star sizes are estimates in solar radii (Proxima ~0.15, Sirius A ~1.7, Arcturus ~25, Aldebaran ~45, Rigel ~79, Antares ~680, Betelgeuse ~760, VY CMa ~1,420) and vary between studies.\n\nSources:\n- NASA NSSDCA Planetary Fact Sheets (nssdc.gsfc.nasa.gov)\n- NASA Science solar system pages (science.nasa.gov)\n- Wikipedia: List of largest stars; Solar radius; individual star articles\n- HyperPhysics (Georgia State University): Red supergiants\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "size comparison",
+    "universe size comparison",
+    "planets size comparison",
+    "star size comparison",
+    "vy canis majoris",
+    "betelgeuse",
+    "sun",
+    "jupiter",
+    "solar system",
+    "space",
+    "comparison",
+    "facts"
+   ],
+   "publishAt": "2026-12-19T22:00:00+03:00",
+   "format": "long",
+   "extra": {
+    "thumbnailUrl": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-19/long_thumbnail.jpg"
+   }
+  }
+ ]
+}
