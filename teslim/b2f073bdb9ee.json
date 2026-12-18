@@ -1,0 +1,48 @@
+{
+ "jobId": "b2f073bdb9ee",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "sealed-archive/2026-12-19/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-19/short1.mp4",
+   "title": "The Space Signal That Never Came Back 📡 #unsolved #mystery",
+   "description": "On 15 August 1977, Ohio State University's Big Ear radio telescope recorded an intense narrowband radio signal from the direction of Sagittarius. It lasted the full 72 seconds the fixed telescope could watch one patch of sky, and it sat almost exactly on 1420 MHz, the hydrogen line. Astronomer Jerry Ehman circled the code 6EQUJ5 on the printout and wrote \"Wow!\" beside it. Many follow-up searches have never detected it again. One 2024 theory (Méndez et al., Arecibo Wow!) says a transient flare may have briefly brightened a cold hydrogen cloud - but it is unproven and the signal still has no confirmed explanation. Nature, or a message? What do you think?\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- Wikipedia, \"Wow! signal\": https://en.wikipedia.org/wiki/Wow!_signal\n- Ohio State University, Arts and Sciences: https://artsandsciences.osu.edu/news/did-ohio-state-really-detect-alien-signal-0\n- National Geographic: https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery\n- Méndez, Ortiz Ceballos & Zuluaga (2024), arXiv:2408.08513: https://arxiv.org/abs/2408.08513\n- Scientific American: https://www.scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved/\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "wow signal",
+    "6EQUJ5",
+    "big ear",
+    "seti",
+    "space mystery",
+    "unsolved mystery",
+    "1977",
+    "radio signal",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-19T20:00:00+03:00",
+   "format": "short",
+   "extra": {}
+  },
+  {
+   "path": "sealed-archive/2026-12-19/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-19/short2.mp4",
+   "title": "The Island Only Scientists May Visit 🌋 #unsolved #mystery",
+   "description": "Surtsey did not exist before November 1963, when an undersea eruption off Iceland's south coast broke the surface. The eruption ended in June 1967, leaving an island of about 2.7 km². Iceland protected it as a nature reserve in 1965, while it was still erupting: only researchers with a permit may go ashore, and they must not bring in seeds or other organisms, so scientists can watch life colonise brand-new land on its own. Sea erosion has since cut it to roughly half its 1967 size, and UNESCO listed it as a World Heritage Site in 2008. Would you want to be one of the few allowed on?\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- Wikipedia, \"Surtsey\": https://en.wikipedia.org/wiki/Surtsey\n- UNESCO World Heritage nomination file (Surtsey, 1267): https://whc.unesco.org/en/list/1267\n- Environment Agency of Iceland, Surtsey brochure: https://www.ust.is/library/Skrar/utgefid-efni/Baeklingar/B%C3%A6klingur%20Surtsey%20vef%C3%BAtg%C3%A1fa%20EN.pdf\n- NASA Earth Observatory, \"The Infant Island of Surtsey\": https://earthobservatory.nasa.gov/images/4499/the-infant-island-of-surtsey-iceland\n- USGS, \"Geological monitoring of Surtsey, Iceland, 1967-1998\": https://www.usgs.gov/publications/geological-monitoring-surtsey-iceland-1967-1998\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "surtsey",
+    "iceland",
+    "forbidden island",
+    "volcanic island",
+    "forbidden places",
+    "nature reserve",
+    "unesco",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-19T23:45:00+03:00",
+   "format": "short",
+   "extra": {}
+  }
+ ]
+}
