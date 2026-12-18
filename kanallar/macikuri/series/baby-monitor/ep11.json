@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 11 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 11,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep11-s1.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "red"
+   ],
+   "vo": "And the humming was right BEHIND me."
+  },
+  {
+   "svg_file": "ep11-s2.svg",
+   "move": "up",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I didn't turn around. I broke rule one. I ran UP the stairs to get Pip."
+  },
+  {
+   "svg_file": "ep11-s3.svg",
+   "move": "down",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "The nursery ceiling split open like a mouth. The Hush unfolded out of it, upside down, her neck bending toward the CRIB."
+  },
+  {
+   "svg_file": "ep11-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Behind the crib, the wallpaper had peeled away. Agnes had written one more line underneath. She can't take a nanny who is HOLDING him."
+  },
+  {
+   "svg_file": "ep11-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake",
+    "red"
+   ],
+   "vo": "So I lifted Pip and held him tight. All night, her long fingers hovered over my hair. She never TOUCHED me."
+  },
+  {
+   "svg_file": "ep11-s6.svg",
+   "move": "out",
+   "fx": [],
+   "vo": "At six, the window turned grey. She folded back into the ceiling, and the humming STOPPED."
+  },
+  {
+   "svg_file": "ep11-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "At dawn, Pip opened his eyes. And he started to HUM."
+  }
+ ]
+}
