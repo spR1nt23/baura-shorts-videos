@@ -1,0 +1,61 @@
+{
+ "jobId": "9953c46ba45a",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "scale-atlas/2026-12-20/short1.mp4",
+   "title": "Everest Isn't the Tallest Mountain 🏔️ #comparison",
+   "description": "Everest is the highest peak above sea level, but is it the tallest mountain? Kilimanjaro (5,895 m), Denali (6,190 m), Everest (8,848.86 m), Mauna Kea (about 10,211 m from its base on the ocean floor) and Olympus Mons on Mars (about 26 km above the surrounding plains), all drawn to scale.\n\nWhich one would you climb?\n\nSources:\n- USGS: How big are Hawaiian volcanoes? (usgs.gov/faqs/how-big-are-hawaiian-volcanoes)\n- Guinness World Records: Tallest mountain / Highest mountain\n- NASA / JPL: Olympus Mons (jpl.nasa.gov, science.nasa.gov)\n- Wikipedia: Mount Kilimanjaro, Denali, Mount Everest, Mauna Kea, Olympus Mons\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "comparison",
+    "size comparison",
+    "tallest mountain",
+    "Mount Everest",
+    "Mauna Kea",
+    "Olympus Mons",
+    "Kilimanjaro",
+    "Denali",
+    "mountains to scale",
+    "Mars",
+    "geography",
+    "facts",
+    "scale atlas"
+   ],
+   "publishAt": "2026-12-20T19:00:00+03:00",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-20/short1.mp4",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  },
+  {
+   "path": "scale-atlas/2026-12-20/short2.mp4",
+   "title": "Ocean Giants by Length, Compared to You 🐋 #comparison",
+   "description": "How big are the ocean's giants next to a human? You (1.8 m), the largest confirmed great white shark (about 6.1 m), orca (up to 9.8 m), whale shark (up to about 18.8 m) and the blue whale (about 30 m), the largest animal that has ever lived. All lengths drawn to scale.\n\nWhich one would you swim with?\n\nSources:\n- McClain et al. (2015), Sizing ocean giants, PeerJ 3:e715 (peerj.com/articles/715)\n- Smithsonian Ocean: What is the biggest shark? (ocean.si.edu)\n- Encyclopaedia Britannica: Blue whale; NOAA Fisheries species pages\n- Wikipedia: Blue whale, Whale shark, Orca, Great white shark\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "comparison",
+    "size comparison",
+    "ocean giants",
+    "blue whale",
+    "whale shark",
+    "orca",
+    "great white shark",
+    "animal size comparison",
+    "sea creatures",
+    "marine life",
+    "facts",
+    "scale atlas"
+   ],
+   "publishAt": "2026-12-20T23:00:00+03:00",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-20/short2.mp4",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  }
+ ]
+}
