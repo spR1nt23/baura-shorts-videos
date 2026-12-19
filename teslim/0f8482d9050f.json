@@ -1,0 +1,48 @@
+{
+ "jobId": "0f8482d9050f",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "sealed-archive/2026-12-20/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-20/short1.mp4",
+   "title": "A 600-Year-Old Book No One Can Read 📜 #unsolved #mystery",
+   "description": "The Voynich manuscript is a hand-written book of roughly 240 pages in a script that appears nowhere else. In 2009 the University of Arizona radiocarbon dated four samples of its parchment to between 1404 and 1438 (that dates the parchment, not necessarily the ink). It is filled with drawings of plants no botanist has firmly identified, astronomical and zodiac-style diagrams, and small figures bathing in pools linked by pipes. Book dealer Wilfrid Voynich bought it in 1912; since 1969 it has been held at Yale's Beinecke Rare Book & Manuscript Library as MS 408, where its language is still catalogued as undetermined. Some researchers think it hides a real cipher or lost language, others think it may be an elaborate hoax - none of the proposed translations is accepted. Code or hoax? One word in the comments.\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- Wikipedia, \"Voynich manuscript\": https://en.wikipedia.org/wiki/Voynich_manuscript\n- Yale Beinecke Library, Voynich Manuscript: https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript\n- Yale News, \"Deciphering a mysterious manuscript\" (2025): https://news.yale.edu/2025/02/21/deciphering-mysterious-manuscript\n- ScienceDaily / University of Arizona, radiocarbon dating (2011): https://www.sciencedaily.com/releases/2011/02/110210153016.htm\n- History.com, Voynich manuscript: https://www.history.com/articles/voynich-manuscript-mystery\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "voynich manuscript",
+    "unsolved mystery",
+    "undeciphered",
+    "yale beinecke",
+    "ms 408",
+    "medieval mystery",
+    "codebreaking",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-20T20:00:00+03:00",
+   "format": "short",
+   "extra": {}
+  },
+  {
+   "path": "sealed-archive/2026-12-20/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-20/short2.mp4",
+   "title": "The Island You Can't Legally Visit 🏝️ #forbiddenplaces",
+   "description": "North Sentinel Island lies in the Bay of Bengal, part of India's Andaman and Nicobar Islands. Its inhabitants, the Sentinelese, have refused nearly all contact with outsiders. Under the Andaman and Nicobar Islands (Protection of Aboriginal Tribes) Regulation, 1956, travel to the island is prohibited and approaching within about 5 nautical miles is restricted - in part to protect the islanders from outside infectious diseases they may have no immunity to. After the December 2004 Indian Ocean tsunami, an Indian government helicopter flew over to check on them; an islander was photographed aiming arrows at it, which observers took as a sign the community had survived. Their population and language remain unknown to outsiders. Should the world leave them alone forever? Yes or no?\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- Wikipedia, \"North Sentinel Island\": https://en.wikipedia.org/wiki/North_Sentinel_Island\n- Mongabay India, \"Sentinelese in shadows: a lesson in letting live\" (2018): https://india.mongabay.com/2018/11/sentinelese-in-shadows-a-lesson-in-letting-live/\n- Survival International / Conservation Watch, \"The Sentinelese must be left alone\": https://medium.com/conservationwatch/india-the-sentinelese-must-be-left-alone-f4d07414f7bf\n- Business Standard (2025), arrest under tribal protection laws: https://www.business-standard.com/india-news/us-citizen-arrested-north-sentinel-island-andaman-mykhailo-polyakov-125040300772_1.html\n- EBSCO Research Starters, \"Sentinelese\": https://www.ebsco.com/research-starters/social-sciences-and-humanities/sentinelese\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "north sentinel island",
+    "sentinelese",
+    "forbidden places",
+    "andaman islands",
+    "uncontacted tribe",
+    "forbidden island",
+    "india",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-20T23:45:00+03:00",
+   "format": "short",
+   "extra": {}
+  }
+ ]
+}
