@@ -5,3 +5,6 @@
 - 2026-12-19 short1: Jurriën Timber Arsenal yeni uzun vadeli sözleşme (resmî 16 Ara 2026; 2031'e kadar ESPN/Sky raporu)
 - 2026-12-19 short2: Nuggets-Clippers takası (Aaron Gordon + Zeke Nnaji + 2031 1. tur + 2032 2. tur ↔ Hachimura + Derrick Jones Jr. + Kris Dunn, 16 Ara)
 - 2026-12-19 short3: Brad Stevens Celtics başkan uzatması (17 Ara 2026, şartlar açıklanmadı; NBA Cup Hinkle Fieldhouse)
+- 2026-12-20 short1: JJ Gabriel Man United'dan ayrılıyor, Real Madrid'e (raporlara göre 7 haneli bedel + sell-on, Ocak'ta; resmî değil)
+- 2026-12-20 short2: Embiid takas söylentisini reddetti + Anthony Davis–Wizards uzatma görüşmesi yok; Warriors/Hawks/Raptors talipler (deadline 11 Şub 2027)
+- 2026-12-20 long: "How Dirk Nowitzki Went From Soft to Legend" (efsane hikâyesi; 1998 draft, 2006/2007, 2011 şampiyonluk, emeklilik, Hall of Fame)
