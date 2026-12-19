@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 6 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 6,
+ "total": 12,
+ "scenes": [
+  {
+   "svg_file": "ep06-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The baby monitor started to RING."
+  },
+  {
+   "svg_file": "ep06-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "I picked it up. No voice. Just a LULLABY, hummed slowly, the way you hum to a sleeping baby. Then the line went dead."
+  },
+  {
+   "svg_file": "ep06-s3.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "In daylight, I went up to check the nursery camera. On the shelf where it should be, there was only a dusty old DOLL. No camera. No wires. Nothing."
+  },
+  {
+   "svg_file": "ep06-s4.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "But my screen was still on. Live. Showing the nursery."
+  },
+  {
+   "svg_file": "ep06-s5.svg",
+   "move": "down",
+   "fx": [
+    "static",
+    "flicker"
+   ],
+   "vo": "And on the screen, I could see myself, looking up. The picture came from the CEILING corner. Right above my head."
+  },
+  {
+   "svg_file": "ep06-s6.svg",
+   "move": "out",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "There was no camera in the nursery. The picture on my screen came from where SHE stands."
+  }
+ ]
+}

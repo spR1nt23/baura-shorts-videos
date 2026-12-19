@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040b"/><stop offset=".55" stop-color="#101418"/><stop offset="1" stop-color="#1b1430"/></linearGradient>
+<radialGradient id="warm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4ff9a" stop-opacity=".45"/><stop offset="1" stop-color="#f4ff9a" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8ffd0" stop-opacity=".45"/><stop offset="1" stop-color="#a8ffd0" stop-opacity="0"/></radialGradient>
+<radialGradient id="redg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b3b" stop-opacity=".6"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".45" r=".7"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<linearGradient id="nv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2a1c"/><stop offset="1" stop-color="#05140d"/></linearGradient>
+<pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="3" fill="#000" opacity=".35"/></pattern>
+<clipPath id="scr"><rect x="0" y="0" width="600" height="760" rx="18"/></clipPath>
+</defs><rect width="1080" height="1920" fill="#0e0b09"/><circle cx="540" cy="820" r="560" fill="url(#warm)" opacity=".7"/><g transform="translate(540,820) rotate(-3)"><rect x="-380" y="-300" width="760" height="600" fill="#e6dcc4"/><rect x="-380" y="-300" width="760" height="600" fill="none" stroke="#b8a888" stroke-width="10"/><text x="0" y="-40" text-anchor="middle" font-family="Special Elite" font-size="72" fill="#2a1a12">Nanny H. &amp; Pip</text><text x="0" y="90" text-anchor="middle" font-family="Special Elite" font-size="96" fill="#8b1a1a">1961</text></g><rect width="1080" height="1920" fill="url(#vig)"/></svg>

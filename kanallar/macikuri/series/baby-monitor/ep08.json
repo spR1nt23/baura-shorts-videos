@@ -1,0 +1,57 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 8 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 8,
+ "total": 12,
+ "scenes": [
+  {
+   "svg_file": "ep08-s1.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "static"
+   ],
+   "vo": "A long hand reached for my shoulder. I didn't turn AROUND."
+  },
+  {
+   "svg_file": "ep08-s2.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I didn't move. I didn't breathe. On the screen, the fingers stopped one inch from my neck. And they STAYED there."
+  },
+  {
+   "svg_file": "ep08-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Then the humming started. Not from the monitor. Right next to my EAR. The same lullaby. Over and over, all night."
+  },
+  {
+   "svg_file": "ep08-s4.svg",
+   "move": "out",
+   "fx": [],
+   "vo": "At five fifty eight, the window turned grey. The humming stopped. The cold went away."
+  },
+  {
+   "svg_file": "ep08-s5.svg",
+   "move": "left",
+   "fx": [],
+   "vo": "At six, the Hales came home. Mrs. Hale only asked, quiet night? I said YES."
+  },
+  {
+   "svg_file": "ep08-s6.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Mrs. Hale hummed the lullaby while she made coffee. She knew every NOTE."
+  }
+ ]
+}

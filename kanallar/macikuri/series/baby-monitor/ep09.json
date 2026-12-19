@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 9 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 9,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep09-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "She knew every NOTE."
+  },
+  {
+   "svg_file": "ep09-s2.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "While the Hales slept, I climbed into the ATTIC. If this house had secrets, they were up there."
+  },
+  {
+   "svg_file": "ep09-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Under the dust, inside an old box, there was a single PHOTO."
+  },
+  {
+   "svg_file": "ep09-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Wren House. The nursery. The same round window. The same blue blanket. The same baby. And a young nanny holding him, with a grey BUN."
+  },
+  {
+   "svg_file": "ep09-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "On the back, in neat handwriting. Nanny H. and Pip. Nineteen sixty ONE."
+  },
+  {
+   "svg_file": "ep09-s6.svg",
+   "move": "out",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "Pip has been six months old since nineteen sixty one. And the nanny in the photo was Mrs. HALE."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 10 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 10,
+ "total": 12,
+ "scenes": [
+  {
+   "svg_file": "ep10-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The nanny in the photo was Mrs. HALE."
+  },
+  {
+   "svg_file": "ep10-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "That night, at nine, she didn't go to work. She just sat at the kitchen table and said, you found the PHOTO."
+  },
+  {
+   "svg_file": "ep10-s3.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "She told me about Agnes. Agnes went up at three. Just ONCE. Now, on the screen, someone in a lilac shawl rocks the chair."
+  },
+  {
+   "svg_file": "ep10-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "A nanny who goes up, she said, becomes HERS. And I had already gone up. On my very first night."
+  },
+  {
+   "svg_file": "ep10-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Then Mrs. Hale left. At three, the monitor started to HUM."
+  },
+  {
+   "svg_file": "ep10-s6.svg",
+   "move": "out",
+   "fx": [
+    "red",
+    "static"
+   ],
+   "vo": "On the screen, the tall one was gone. And the humming was right BEHIND me."
+  }
+ ]
+}

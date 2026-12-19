@@ -1,0 +1,58 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 5 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 5,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep05-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "And my cardigan was hanging on IT."
+  },
+  {
+   "svg_file": "ep05-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The next afternoon, while the Hales slept, I searched Wren House. Quietly. Room by room."
+  },
+  {
+   "svg_file": "ep05-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "In the hallway closet, behind the winter coats, I found a lilac SHAWL. Agnes wore it in every photo the agency showed me."
+  },
+  {
+   "svg_file": "ep05-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I turned her card over. On the back, in faded ink. If you need me, CALL."
+  },
+  {
+   "svg_file": "ep05-s5.svg",
+   "move": "left",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I dialed the number on the old kitchen phone. It rang once. Twice. Then I heard a second ring. Inside the house."
+  },
+  {
+   "svg_file": "ep05-s6.svg",
+   "move": "out",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "I called Agnes's number. And the baby monitor on the table started to RING."
+  }
+ ]
+}

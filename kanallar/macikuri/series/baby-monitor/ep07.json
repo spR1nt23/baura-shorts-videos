@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "The Baby Monitor — Part 7 😨 #scarystories #horror",
+ "description": "",
+ "series": "The Baby Monitor",
+ "episode": 7,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep07-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The picture came from where SHE stands."
+  },
+  {
+   "svg_file": "ep07-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "So the screen was not a camera. It was HER eyes. I watched it that night anyway. I couldn't stop."
+  },
+  {
+   "svg_file": "ep07-s3.svg",
+   "move": "down",
+   "fx": [
+    "static",
+    "shake"
+   ],
+   "vo": "At three, the picture started to MOVE. Out of the nursery. Down the stairs. One slow step at a time."
+  },
+  {
+   "svg_file": "ep07-s4.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Into the kitchen. And there, on the screen, was a woman at the table. Grey shirt. Ponytail. It was ME. From behind."
+  },
+  {
+   "svg_file": "ep07-s5.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "The kitchen was silent. But I could feel the air behind me getting COLD."
+  },
+  {
+   "svg_file": "ep07-s6.svg",
+   "move": "out",
+   "fx": [
+    "red",
+    "static"
+   ],
+   "vo": "On the screen, a long hand reached for my shoulder. I didn't turn AROUND."
+  }
+ ]
+}
