@@ -8,3 +8,6 @@
 - 2026-12-20 short1: JJ Gabriel Man United'dan ayrılıyor, Real Madrid'e (raporlara göre 7 haneli bedel + sell-on, Ocak'ta; resmî değil)
 - 2026-12-20 short2: Embiid takas söylentisini reddetti + Anthony Davis–Wizards uzatma görüşmesi yok; Warriors/Hawks/Raptors talipler (deadline 11 Şub 2027)
 - 2026-12-20 long: "How Dirk Nowitzki Went From Soft to Legend" (efsane hikâyesi; 1998 draft, 2006/2007, 2011 şampiyonluk, emeklilik, Hall of Fame)
+- 2026-12-21 short1: Waldemar Anton Dortmund sözleşme uzatma (2028 → 2030, resmî 18 Ara 2026; Ricken "leader" sözü; BVB Bundesliga lideri)
+- 2026-12-21 short2: Arsenal–Antonio Nusa ilke anlaşması (Sky Germany/Plettenberg, kişisel şartlar) + Leipzig/Schäfer Ocak'ta satış yok, €100M+ raporu, sözleşme 2029
+- 2026-12-21 short3: Kobe Bryant 1996 draft-günü takası (Hornets #13 → Lakers, Vlade Divac; resmî 11 Tem 1996) — NBA'de sessiz gün, tarih/derleme
