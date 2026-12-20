@@ -1,0 +1,59 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 2 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 2,
+ "total": 12,
+ "scenes": [
+  {
+   "svg_file": "ep02-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Above me, the real ladder CREAKED."
+  },
+  {
+   "svg_file": "ep02-s2.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "shake"
+   ],
+   "vo": "I yanked the plug. The screen went black. And in the black glass, someone very TALL sat on the sofa behind me, holding the red controller."
+  },
+  {
+   "svg_file": "ep02-s3.svg",
+   "move": "left",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I turned around. The sofa was empty. The red controller lay on the cushion. Still WARM."
+  },
+  {
+   "svg_file": "ep02-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "At breakfast, Grandma saw the console. Her face went white. Did you turn it off while he was on screen?"
+  },
+  {
+   "svg_file": "ep02-s5.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "She opened the manual. On the back, in a kid's handwriting: One. After midnight, never put your controller down. Two. Never let him reach your room. Three. Never turn it OFF while he's on screen."
+  },
+  {
+   "svg_file": "ep02-s6.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Grandma whispered, Then he's not in the GAME anymore."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 1 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 1,
+ "total": 12,
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep01-s1.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "shake"
+   ],
+   "vo": "At MIDNIGHT, the second controller turned itself on."
+  },
+  {
+   "svg_file": "ep01-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I'm spending Christmas week at Grandma Nell's farmhouse. Snowed in. No Wi-Fi."
+  },
+  {
+   "svg_file": "ep01-s3.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "In the attic, I found a box. THEO. Don't play. Inside: an old console, a blue controller, and a RED one."
+  },
+  {
+   "svg_file": "ep01-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The game was a tiny pixel house. THIS house. Same tree. My blue sprite sat in front of a little TV."
+  },
+  {
+   "svg_file": "ep01-s5.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "At twelve, the red controller's light came ON. Nobody was holding it."
+  },
+  {
+   "svg_file": "ep01-s6.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "A red sprite stepped out of the pixel attic. Taller than mine. And it started to WALK."
+  },
+  {
+   "svg_file": "ep01-s7.svg",
+   "move": "up",
+   "fx": [
+    "shake",
+    "red"
+   ],
+   "vo": "In the game, Player Two climbed down the attic ladder. Then, above me, the REAL ladder creaked."
+  }
+ ]
+}
