@@ -1,0 +1,54 @@
+{
+ "jobId": "2df6e6525d02",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "macikuri/2026-12-21/ep01.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/macikuri/2026-12-21/ep01.mp4",
+   "title": "Player Two — Part 1 😨 #scarystories #horror",
+   "description": "Part 1 of Player Two. New part every day at 7PM & 11PM (Turkey) — full story on Sunday.\n\nAt midnight, the second controller turned itself on. Nobody was holding it.\n\nWould you have kept playing? 🎮\n\n📺 Macikuri TV — animated scary stories, new every day.\n🔔 Subscribe if you're brave enough.\nAll stories are original fiction.\n\n#scarystories #horrorstories #animatedhorror #creepy #shorts",
+   "tags": [
+    "scary stories",
+    "horror stories",
+    "animated horror",
+    "creepy stories",
+    "scary story animated",
+    "horror shorts",
+    "haunted video game",
+    "retro console horror",
+    "christmas horror story"
+   ],
+   "publishAt": "2026-12-21T19:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "series": "Player Two",
+    "episode": 1,
+    "total": 12
+   }
+  },
+  {
+   "path": "macikuri/2026-12-21/ep02.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/macikuri/2026-12-21/ep02.mp4",
+   "title": "Player Two — Part 2 😨 #scarystories #horror",
+   "description": "Part 2 of Player Two. New part every day at 7PM & 11PM (Turkey) — full story on Sunday.\n\nI pulled the plug. And in the black screen, someone very tall was sitting behind me.\n\nWould you turn around? 👀\n\n📺 Macikuri TV — animated scary stories, new every day.\n🔔 Subscribe if you're brave enough.\nAll stories are original fiction.\n\n#scarystories #horrorstories #animatedhorror #creepy #shorts",
+   "tags": [
+    "scary stories",
+    "horror stories",
+    "animated horror",
+    "creepy stories",
+    "scary story animated",
+    "horror shorts",
+    "haunted video game",
+    "creepy rules horror",
+    "christmas horror story"
+   ],
+   "publishAt": "2026-12-21T23:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "series": "Player Two",
+    "episode": 2,
+    "total": 12
+   }
+  }
+ ]
+}
