@@ -6,3 +6,5 @@
 - 2026-12-19 | short2 23:45 | Surtsey adası (İzlanda, 1963; sadece bilim insanları)
 - 2026-12-20 | short1 20:00 | Voynich el yazması (Yale Beinecke MS 408; parşömen 1404–1438)
 - 2026-12-20 | short2 23:45 | Kuzey Sentinel Adası (Andaman, 1956 koruma yönetmeliği, ~5 deniz mili yasak bölge)
+- 2026-12-21 | short1 20:00 | Roanoke kayıp kolonisi (1587–1590, CROATOAN yazısı, haç işareti yok)
+- 2026-12-21 | short2 23:45 | Ilha da Queimada Grande / Yılan Adası (Brezilya, altın mızrak başlı engerek; sadece Donanma + izinli bilim insanları)
