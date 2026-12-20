@@ -1,0 +1,56 @@
+{
+ "jobId": "5302df855149",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "sealed-archive/2026-12-21/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-21/short1.mp4",
+   "title": "100+ Colonists Vanished. One Word Remained 🌲 #unsolved",
+   "description": "In 1587, more than a hundred English settlers were left on Roanoke Island. When John White finally returned in August 1590 – delayed by the war with Spain – the houses had been taken down, one word was carved on a post: CROATOAN, and the agreed distress sign, a cross, was missing. One theory says the colonists joined the Croatoan people on Hatteras Island; nothing has been proven. What do you think happened?\n\nSources:\n- National Park Service, Fort Raleigh NHS – \"1590 Voyage\": https://www.nps.gov/fora/learn/historyculture/1590-voyage.htm\n- NPS – \"Major Theories of the Lost Colony\": https://www.nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm\n- NC Dept. of Natural and Cultural Resources – \"Origins of the Lost Colony Mystery\": https://www.dncr.nc.gov/blog/2016/08/18/origins-lost-colony-mystery\n- Wikipedia – Roanoke Colony: https://en.wikipedia.org/wiki/Roanoke_Colony\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "roanoke",
+    "lost colony",
+    "croatoan",
+    "unsolved mystery",
+    "john white",
+    "virginia dare",
+    "history",
+    "mystery",
+    "documentary",
+    "unsolved"
+   ],
+   "publishAt": "2026-12-21T20:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  },
+  {
+   "path": "sealed-archive/2026-12-21/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-21/short2.mp4",
+   "title": "The Island Brazil Won't Let You Visit 🐍 #forbiddenplaces",
+   "description": "Ilha da Queimada Grande, off the coast of São Paulo state, is known as Snake Island. Cut off from the mainland when sea levels rose after the last ice age, it is the only home of the critically endangered golden lancehead (Bothrops insularis), estimated at 2,000–4,000 snakes. Landing is restricted: only the Brazilian Navy, which maintains the automated lighthouse, and approved researchers may go ashore. Would you ever set foot here?\n\nSources:\n- Wikipedia – Ilha da Queimada Grande: https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande\n- Wikipedia – Golden lancehead: https://en.wikipedia.org/wiki/Golden_lancehead\n- Fox Weather – \"Only scientists and soldiers can visit this forbidden paradise\": https://www.foxweather.com/lifestyle/scientists-soldiers-visit-island-venomous-snakes\n- Discover Magazine – \"Is Snake Island in Brazil as Dangerous as It Sounds?\": https://discovermagazine.com/planet-earth/almost-4-000-snakes-rule-this-brazilian-island\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "snake island",
+    "ilha da queimada grande",
+    "golden lancehead",
+    "forbidden places",
+    "brazil",
+    "forbidden island",
+    "mystery",
+    "documentary",
+    "history",
+    "unsolved"
+   ],
+   "publishAt": "2026-12-21T23:45:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  }
+ ]
+}
