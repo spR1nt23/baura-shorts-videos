@@ -8,3 +8,5 @@
 - 2026-12-20 | short2 23:45 | Kuzey Sentinel Adası (Andaman, 1956 koruma yönetmeliği, ~5 deniz mili yasak bölge)
 - 2026-12-21 | short1 20:00 | Roanoke kayıp kolonisi (1587–1590, CROATOAN yazısı, haç işareti yok)
 - 2026-12-21 | short2 23:45 | Ilha da Queimada Grande / Yılan Adası (Brezilya, altın mızrak başlı engerek; sadece Donanma + izinli bilim insanları)
+- 2026-12-26 | short1 20:00 | D. B. Cooper (1971 uçak kaçırma; 1980 Tena Bar parası; 2020 diatom çalışması)
+- 2026-12-26 | short2 23:45 | Qin Shi Huang'ın açılmayan mezarı (Xi'an; cıva ölçümleri, 1974 Terracotta Ordusu)
