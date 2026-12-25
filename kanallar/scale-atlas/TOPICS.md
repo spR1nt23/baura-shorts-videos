@@ -8,3 +8,6 @@
 - 2026-12-20 short2: Okyanus devleri uzunluk (insan 1.8, büyük beyaz köpekbalığı 6.1, orka 9.8, balina köpekbalığı ~18.8, mavi balina ~30 m) — yandan görünüş ölçekli
 - 2026-12-21 short1: Stadyum kapasiteleri (Wembley 90,000, MCG 100,024, Michigan 107,601, Rungrado ~114,000, Narendra Modi 132,000) — 1 nokta = 1,000 koltuk, oransal çubuklar
 - 2026-12-21 short2: Hız karşılaştırması (Usain Bolt ~44, çita Sarah 98, gökdoğan dalışı 320+, Bugatti Chiron prototip 490, SR-71 3,530 km/h) — her sahnede çubuklar yeniden ölçekli, oransal
+- 2026-12-26 short1: $100'lük banknot yığını yüksekliği ($1M 1.09 m, $100M 109 m, $1B 1,092 m, $100B 109 km, $1T 1,092 km, ABD borcu $40.87T = 44,600 km, Dünya'yı sarar) — yükseklik ölçekli
+- 2026-12-26 short2: Roketler (V-2 14, Falcon 9 70, SLS 98, Saturn V 110.6, Starship V3 124.4 m) + Özgürlük Heykeli 93 m — tek ölçek
+- 2026-12-26 long: Ülkelerin gerçek boyutu, 27 ülke (Vatikan → Rusya) + Greenland/Afrika Mercator yanılgısı, kapanış Afrika ≥ Rusya+Çin+Hindistan — eşit alan projeksiyonu, gerçek sınır çizgileri
