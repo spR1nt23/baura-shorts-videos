@@ -32,3 +32,8 @@ Viral kuralları: her bölüm cliffhanger ile biter; sonraki bölümün ilk sahn
 
 ## Üretim durumu
 - 12-21: Part 1 + Part 2 → macikuri/2026-12-21/ep01.mp4, ep02.mp4 (sahneler `series/player-two/gen.py`; ep01-s1 = soğuk açılış: TV camında Player Two'nun yüzü; ep02-s1 = ep01 son karesi: tavandaki merdiven kapağı + yukarı bakan ben; ep01 `"next": "TONIGHT"`).
+- 12-26: Part 11 + Part 12 (FİNAL) → macikuri/2026-12-26/ep11.mp4, ep12.mp4 (sahneler `series/player-two/gen_ep11_12.py`; yeni bileşenler: `theo()`, `upstairs_hall(open_door)`, `zoom()`, `room_game()`, `scare()`). ep11-s1 = tablodaki Part 10 sonu (kucağa konan kırmızı kumanda + TV'de yeşil THEO). ep12-s7 = Part 1 soğuk açılışıyla aynı kadraj (döngü).
+- **EKSİK (Pazar 12-27 birleşik videosu için önce üretilmeli): Part 3, 4 (12-22), 5, 6 (12-23), 7, 8 (12-24), 9, 10 (12-25).** 12-26'da depoda yoktu; `macikuri/2026-12-22..25/ep03.mp4 … ep10.mp4` olarak tamamlanmadan "Player Two (Full Story)" derlenmesin.
+- Süreklilik notu (eksik bölümler için): anlatıcının adı ekranda **SAM** (Part 12'de "PLAYER 2: SAM"; Part 9'daki SAVE 3 de "SAM — 2026" olmalı, seslendirmede "my name"). Theo'nun kapısı üst kat koridorunda yırtık duvar kâğıdının arkasında (Part 6) = `upstairs_hall()`. Theo'nun piksel odası = `room_game()`. Part 10 sonunda Nell'in eli kırmızı kumandayı kucağa koyar (ep11-s1).
+- İlk karede korku yüzü: spec'e `"hook_svg"` yazılırsa render.py girişin ilk 0.5 sn'sinde parazitin içinde o yüzü + vuruş sesini gösterir (giriş süresi aynı, 1.7 sn).
+- ep11/ep12 render sonrası: süre 58 sn'nin altına insin diye 1.7 sn'lik girişten sonrası ffmpeg ile 1.05x hızlandırıldı (aynı spec'ten yeniden render ~59 sn verir).

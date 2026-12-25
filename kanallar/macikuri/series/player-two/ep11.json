@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 11 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 11,
+ "total": 12,
+ "hook_svg": "ep11-hook.svg",
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep11-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "From the TV, Theo begged. Please. I'm so TIRED."
+  },
+  {
+   "svg_file": "ep11-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I pushed the red controller away. Then I turned the cartridge over. One more line from Theo. He can't take a player who is still PLAYING."
+  },
+  {
+   "svg_file": "ep11-s3.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "So at midnight, I played BLUE. I walked to the hidden room, and Theo's little green sprite followed me out."
+  },
+  {
+   "svg_file": "ep11-s4.svg",
+   "move": "left",
+   "fx": [
+    "shake",
+    "red"
+   ],
+   "vo": "The red one came after us. Down the hallway. Through every door. My thumbs went numb. I didn't STOP."
+  },
+  {
+   "svg_file": "ep11-s5.svg",
+   "move": "in",
+   "fx": [
+    "flicker",
+    "shake"
+   ],
+   "vo": "In the dark glass, he leaned over my shoulder. Long fingers closed around my face. But they couldn't TOUCH me."
+  },
+  {
+   "svg_file": "ep11-s6.svg",
+   "move": "right",
+   "fx": [
+    "static"
+   ],
+   "vo": "Five fifty-nine. The attic. One little door, marked EXIT."
+  },
+  {
+   "svg_file": "ep11-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "At dawn, Theo's sprite stepped onto the exit. And someone small knocked from INSIDE the wall."
+  }
+ ]
+}
