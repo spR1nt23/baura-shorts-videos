@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 12 FINAL 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 12,
+ "total": 12,
+ "hook_svg": "ep12-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep12-s1.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "Someone small knocked from INSIDE the wall."
+  },
+  {
+   "svg_file": "ep12-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "The door opened. A boy stepped out, in a striped sweater. THEO. Still twelve years old."
+  },
+  {
+   "svg_file": "ep12-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Grandma held him and cried. Thirty-two years. But Theo only looked at me, and whispered, I'm SORRY."
+  },
+  {
+   "svg_file": "ep12-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Then I saw the manual. Rule four, the ink still wet. Red is never empty. When someone gets out, the one who let him out goes IN."
+  },
+  {
+   "svg_file": "ep12-s5.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "That night, I woke up in a hallway made of SQUARES. The red controller was in my hand. I couldn't let go."
+  },
+  {
+   "svg_file": "ep12-s6.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "flicker"
+   ],
+   "vo": "Through the glass, I saw our living room. I screamed. It only came out as a BEEP."
+  },
+  {
+   "svg_file": "ep12-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Downstairs, Theo pressed START. And on the screen, a red sprite with MY name started to walk."
+  }
+ ]
+}
