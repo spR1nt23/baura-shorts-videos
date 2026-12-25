@@ -158,7 +158,7 @@ def scene_clip(png, dur, move, fx, W, H, out):
         '-vf', ','.join(vf), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-an', out])
 
 
-def intro_clip(W, H, tmp, out, label=''):
+def intro_clip(W, H, tmp, out, label='', hook=None):
     """Entry: TV static, then Macikuri pops on screen (1.7 s)."""
     frag = open(os.path.join(HERE, 'creature.svgfrag')).read()
     scale = (W / 800) * (0.95 if H > W else 0.6)
@@ -173,6 +173,17 @@ def intro_clip(W, H, tmp, out, label=''):
               f'fill="#ffffff" letter-spacing="6">{label.upper()}</text>' if label else '') + '</svg>')
     p = os.path.join(tmp, 'intro.svg'); open(p, 'w').write(svg)
     png = os.path.join(tmp, 'intro.png'); sh(['rsvg-convert', p, '-o', png])
+    if hook:  # spec "hook_svg": ilk karede (parazitin içinde) korku yüzü; süre değişmez (0.5 + 1.2 sn)
+        hp = os.path.join(tmp, 'hook.png'); sh(['rsvg-convert', '-w', str(W), '-h', str(H), hook, '-o', hp])
+        sh(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-framerate', str(FPS), '-t', '0.5', '-i', hp,
+            '-loop', '1', '-framerate', str(FPS), '-t', '1.2', '-i', png, '-filter_complex',
+            f"[0:v]scale=w='trunc({W}*(1.02+0.3*t)/2)*2':h=-2:eval=frame,crop={W}:{H},setsar=1,noise=alls=55:allf=t,format=yuv420p[h];"
+            f"[1:v]scale={W}:{H},setsar=1,eq=brightness='-0.25*gt(random(0),0.8)':eval=frame,noise=alls=25:allf=t,format=yuv420p[m];"
+            f"[h][m]concat=n=2:v=1:a=0,fps={FPS},format=yuv420p[v]",
+            '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', out])
+        b = np.concatenate([hit(1.2) * 1.4, np.zeros(int(0.5 * SR), np.float32)])  # vuruş ilk karede
+        a = np.concatenate([static_burst(0.5), hit(1.2) * 1.4])
+        n = max(len(a), len(b)); return np.pad(a, (0, n - len(a))) + np.pad(b, (0, n - len(b)))
     sh(['ffmpeg', '-y', '-loglevel', 'error',
         '-f', 'lavfi', '-i', f'nullsrc=s={W}x{H}:r={FPS}:d=0.5,geq=random(1)*255:128:128,format=yuv420p',
         '-loop', '1', '-framerate', str(FPS), '-t', '1.2', '-i', png,
@@ -201,7 +212,8 @@ def main(spec_path, out_mp4):
     if CLEAN:
         clips = []; intro_a = np.zeros(1, np.float32)
     else:
-        intro_a = intro_clip(W, H, tmp, clips[0], label)
+        intro_a = intro_clip(W, H, tmp, clips[0], label,
+                             os.path.join(base, spec['hook_svg']) if spec.get('hook_svg') else None)
     t0 = len(intro_a) / SR
     voice = [np.zeros(len(intro_a), np.float32)]
     fxa = [intro_a]

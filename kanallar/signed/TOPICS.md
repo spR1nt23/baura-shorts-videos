@@ -11,3 +11,6 @@
 - 2026-12-21 short1: Waldemar Anton Dortmund sözleşme uzatma (2028 → 2030, resmî 18 Ara 2026; Ricken "leader" sözü; BVB Bundesliga lideri)
 - 2026-12-21 short2: Arsenal–Antonio Nusa ilke anlaşması (Sky Germany/Plettenberg, kişisel şartlar) + Leipzig/Schäfer Ocak'ta satış yok, €100M+ raporu, sözleşme 2029
 - 2026-12-21 short3: Kobe Bryant 1996 draft-günü takası (Hornets #13 → Lakers, Vlade Divac; resmî 11 Tem 1996) — NBA'de sessiz gün, tarih/derleme
+- 2026-12-26 short1: Richarlison Tottenham → Trabzonspor (resmî 24 Ara 2026, 1 Oca 2027'de katılıyor; KAP: €8M, 6 yılda 12 taksit + bonus; Salah ve Fabinho)
+- 2026-12-26 short2: Marc Bernal Barcelona uzatma anlaşması (2029 → 2031, 23 Ara 2026; €500M serbest kalma bedeli ESPN; 383 gün ACL sakatlığı)
+- 2026-12-26 short3: Karl-Anthony Towns Knicks uzatması (4 yıl $220M, 24 Ara 2026, menajeri → ESPN; maksimumdan ~$56M az)
