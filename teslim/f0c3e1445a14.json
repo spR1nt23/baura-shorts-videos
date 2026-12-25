@@ -1,0 +1,56 @@
+{
+ "jobId": "f0c3e1445a14",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "sealed-archive/2026-12-26/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-26/short1.mp4",
+   "title": "He Jumped From a Jet With $200,000 and Vanished 🪂 #unsolved",
+   "description": "On November 24, 1971, a man using the name Dan Cooper hijacked a flight from Portland to Seattle. He let all 36 passengers go in exchange for $200,000 and four parachutes, then went out the back of the plane somewhere between Seattle and Reno. In February 1980 a boy found $5,800 of the ransom on a Columbia River sandbar, and a 2020 study of tiny algae on the bills suggests they got wet in spring or summer – months after the November jump. The FBI stopped actively investigating in 2016, and the hijacker has never been identified. Do you think he survived?\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- FBI – A Byte Out of History: D.B. Cooper: https://www.fbi.gov/news/stories/2006/november/dbcooper_112406\n- FBI Seattle – 2016 update on the investigation: https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper\n- HistoryLink – ransom money found on February 10, 1980: https://www.historylink.org/file/23059\n- Kaye & Meltzer (2020), Scientific Reports – diatoms on the Cooper money: https://pmc.ncbi.nlm.nih.gov/articles/PMC7400570\n- Wikipedia – D. B. Cooper: https://en.wikipedia.org/wiki/D._B._Cooper\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "db cooper",
+    "dan cooper",
+    "unsolved mystery",
+    "1971 hijacking",
+    "fbi files",
+    "tena bar",
+    "ransom money",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-26T20:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  },
+  {
+   "path": "sealed-archive/2026-12-26/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-26/short2.mp4",
+   "title": "The Emperor's Tomb Nobody Will Open 🔒 #forbiddenplaces",
+   "description": "Near Xi'an, China, the burial mound of Qin Shi Huang – the First Emperor, who died in 210 BC – has never been excavated. In 1974 farmers digging a well about 1.5 km away found his Terracotta Army, estimated at around 8,000 figures. The historian Sima Qian, writing about a century after the emperor's death, described crossbow traps and rivers of mercury; how accurate he was is still debated, but a 2020 study measured elevated mercury above the mound. Archaeologists' bigger worry is damage: paint on the clay soldiers flaked within minutes of exposure to air. Would you open it?\n\nThe tomb door, traps and chamber shown are artistic illustrations.\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- UNESCO – Mausoleum of the First Qin Emperor: https://whc.unesco.org/en/list/441\n- Zhao et al. (2020), Scientific Reports – Mercury as a Geophysical Tracer Gas: https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949\n- Chemistry World – Flowing rivers of mercury: https://www.chemistryworld.com/features/flowing-rivers-of-mercury/8122.article\n- Discover Magazine – The Booby Traps of Qin Shi Huang's Tomb: https://www.discovermagazine.com/the-booby-traps-of-qin-shi-huangs-tomb-fact-fiction-or-something-even-better-44580\n- VnExpress – Why the tomb remains unopened: https://e.vnexpress.net/news/tech/why-the-tomb-of-china-s-first-emperor-qin-shi-huang-remains-unopened-after-2-200-years-5001152.html\n- Wikipedia – Terracotta Army: https://en.wikipedia.org/wiki/Terracotta_Army\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "qin shi huang",
+    "terracotta army",
+    "first emperor",
+    "sealed tomb",
+    "forbidden places",
+    "ancient china",
+    "mercury rivers",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-26T23:45:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  }
+ ]
+}
