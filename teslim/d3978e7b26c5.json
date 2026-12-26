@@ -1,0 +1,62 @@
+{
+ "jobId": "d3978e7b26c5",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "scale-atlas/2026-12-27/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-27/short1.mp4",
+   "title": "Tallest Tsunami Ever vs Empire State Building 🌊 #comparison",
+   "description": "One tsunami climbed higher than the Empire State Building, and the runner-up happened in 2025. From the biggest wave ever officially surfed to Lituya Bay, every height is drawn to scale. Boat or roof: where would you rather be?\n\nHeights: biggest wave surfed (Guinness record) 26.21 m / 86 ft; Japan 2011 maximum run-up about 40 m; Greenland, Dickson Fjord 2023 about 200 m; Alaska, Tracy Arm 10 August 2025 481 m; Alaska, Lituya Bay 9 July 1958 524 m / 1,720 ft. Empire State Building: 381 m roof, 443 m to the tip.\n\nNote: the tsunami figures are run-up heights, meaning how high the water climbed up the land, not the height of a wave in open water. Published Lituya Bay values range from about 520 to 530 m. A 28.57 m surfed wave claimed in 2024 is not used, because we found no official confirmation.\n\nSources:\n- Guinness World Records: Sebastian Steudtner, largest wave surfed\n- NOAA / NCEI: 2011 Tohoku earthquake and tsunami; Tohoku Earthquake Tsunami Joint Survey Group\n- Svennevig et al., Science (2024): A rockslide-generated tsunami in a Greenland fjord rang Earth for 9 days (USGS, UCL, Oxford)\n- Shugar et al., Science (2026): A 481 m-high landslide-tsunami in a cruise ship-frequented Alaska fjord (USGS, University of Alaska Fairbanks)\n- USGS Professional Paper 354-C: Giant waves in Lituya Bay, Alaska\n- Alaska Earthquake Center; Wikipedia: Lituya Bay (the Ulrichs aboard the Edrie)\n- Empire State Building facts and figures (esbnyc.com); Skyscraper Center\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "tallest tsunami",
+    "biggest wave ever",
+    "megatsunami",
+    "lituya bay",
+    "tracy arm tsunami",
+    "empire state building",
+    "biggest wave surfed",
+    "nazare",
+    "greenland tsunami",
+    "japan tsunami 2011",
+    "size comparison",
+    "comparison",
+    "facts"
+   ],
+   "publishAt": "2026-12-27T19:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  },
+  {
+   "path": "scale-atlas/2026-12-27/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-27/short2.mp4",
+   "title": "If a Virus Was a Tennis Ball, How Big Are You? 🦠 #comparison",
+   "description": "Blow a virus up to the size of a tennis ball, then enlarge everything else by the same 670,000 times. A hair beats the Statue of Liberty, and you end up in space. Which one creeped you out most?\n\nThe math (real size x 670,000): coronavirus 100 nm = 6.7 cm; E. coli 2 micrometers = 1.3 m; red blood cell 7.5 micrometers = 5 m; human hair 75 micrometers = 50 m; dust mite 0.3 mm = 200 m; small ant 3 mm = 2 km; person 1.75 m = 1,170 km. Compared with: Statue of Liberty without pedestal 46 m, football field 100 yards (goal line to goal line), Burj Khalifa 828 m, Space Station orbit about 410 km.\n\nNote: these are typical sizes. Real hairs range from about 17 to 180 micrometers, and viruses, mites and ants vary too.\n\nSources:\n- eLife, SARS-CoV-2 (COVID-19) by the numbers; CDC Emerging Infectious Diseases (virus size)\n- ITF Rules of Tennis: ball diameter 6.54-6.86 cm\n- BioNumbers, Harvard Medical School (E. coli); Cornell University (red blood cell)\n- HHMI BioInteractive Virus Explorer; Science Buddies (human hair)\n- DermNet; Wikipedia: House dust mite\n- Kent Wildlife Trust; Wikipedia: Black garden ant\n- National Park Service: Statue of Liberty statistics\n- NASA and Boeing: International Space Station altitude\n- Guinness World Records: Burj Khalifa\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "virus size comparison",
+    "how small is a virus",
+    "microscopic size comparison",
+    "if a virus was a tennis ball",
+    "bacteria size",
+    "red blood cell",
+    "human hair",
+    "dust mite",
+    "cell size",
+    "to scale",
+    "size comparison",
+    "comparison",
+    "facts"
+   ],
+   "publishAt": "2026-12-27T23:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  }
+ ]
+}
