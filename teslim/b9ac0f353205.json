@@ -1,0 +1,56 @@
+{
+ "jobId": "b9ac0f353205",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "sealed-archive/2026-12-27/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-27/short1.mp4",
+   "title": "Someone Hijacked Live TV and Was Never Caught 📺 #unsolved",
+   "description": "On the night of November 22, 1987, an unidentified person in a Max Headroom mask broke into the signals of two Chicago TV stations. The first intrusion hit WGN-TV's 9 PM newscast during the sports segment, with only buzzing for sound, and ended when engineers changed the frequency of the link to their transmitter. About two hours later it happened again on WTTW, during an episode of Doctor Who, and ran for roughly 90 seconds. Investigators believed the pirate overpowered the stations' links with a stronger microwave signal. Nobody has ever been identified. Who do you think was behind the mask?\n\nThe mask and control room shown are artistic illustrations.\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- Wikipedia, \"Max Headroom signal hijacking\": https://en.wikipedia.org/wiki/Max_Headroom_signal_hijacking\n- WTTW News, \"30 Years Later, Notorious 'Max Headroom Incident' Remains a Mystery\": https://news.wttw.com/2017/11/21/30-years-later-notorious-max-headroom-incident-remains-mystery\n- Chicago Sun-Times (2014): https://chicago.suntimes.com/2014/11/22/18445550/27-years-ago-saturday-chicago-tv-got-hacked-in-the-max-headroom-incident\n- Atlas Obscura: https://atlasobscura.com/articles/the-freakiest-tv-hack-of-the-1980s-max-headroom\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "max headroom incident",
+    "signal hijacking",
+    "broadcast intrusion",
+    "chicago 1987",
+    "wgn",
+    "wttw",
+    "unsolved mystery",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-27T20:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  },
+  {
+   "path": "sealed-archive/2026-12-27/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-27/short2.mp4",
+   "title": "The Cave Your Breath Could Destroy 🔒 #forbiddenplaces",
+   "description": "Lascaux, in the Dordogne region of France, was found by four boys in September 1940. Its walls hold hundreds of animals painted around 17,000 years ago, including a bull about five metres long. The cave opened to the public in 1948, and by 1955 around 1,200 visitors a day were visibly damaging the paintings with carbon dioxide, heat and humidity. France closed it in 1963. A white fungus (Fusarium solani) broke out in 2001, followed by black stains; the exact cause is still debated. Today the original is closed to the public and visitors see replicas instead. If they let you in, would you go?\n\nThe door, cave and paintings shown are simplified artistic illustrations.\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- Wikipedia, \"Lascaux\": https://en.wikipedia.org/wiki/Lascaux\n- French Ministry of Culture, Lascaux: https://archeologie.culture.gouv.fr/lascaux/en/preservation-lascaux-hill\n- French Ministry of Culture, DRAC Nouvelle-Aquitaine: https://www.culture.gouv.fr/regions/drac-nouvelle-aquitaine/actualites/la-grotte-de-lascaux-nous-emerveille-depuis-80-ans\n- OUPblog, Paul G. Bahn (2012): https://blog.oup.com/2012/09/lascaux-ice-age-cave-paleolithic-art-under-threat/\n- World History Encyclopedia, \"Lascaux Cave\": https://www.worldhistory.org/Lascaux_Cave/\n- TIME, \"The Battle to Save the Cave\": https://time.com/archive/6596723/the-battle-to-save-the-cave\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "lascaux",
+    "lascaux cave",
+    "cave paintings",
+    "forbidden places",
+    "ice age art",
+    "france",
+    "prehistoric",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-27T23:45:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  }
+ ]
+}
