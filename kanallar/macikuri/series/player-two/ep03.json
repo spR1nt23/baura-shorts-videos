@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 3 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 3,
+ "total": 12,
+ "hook_svg": "ep03-hook.svg",
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep03-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Grandma whispered, He's not in the GAME anymore."
+  },
+  {
+   "svg_file": "ep03-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Then she told me about Theo. Her son. Christmas Eve, 1994. He was TWELVE."
+  },
+  {
+   "svg_file": "ep03-s3.svg",
+   "move": "left",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "He sat down to play that console. By morning, the game was still running. And the rug was EMPTY."
+  },
+  {
+   "svg_file": "ep03-s4.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "She locked it in the attic, and never spoke his name again. But she wouldn't look at me when she said it."
+  },
+  {
+   "svg_file": "ep03-s5.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "flicker"
+   ],
+   "vo": "That night, I left it unplugged. No power. No cable. At twelve, the TV turned itself ON."
+  },
+  {
+   "svg_file": "ep03-s6.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Player one. Press START."
+  },
+  {
+   "svg_file": "ep03-s7.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "The plug was still in my hand. And the red light was already ON."
+  }
+ ]
+}
