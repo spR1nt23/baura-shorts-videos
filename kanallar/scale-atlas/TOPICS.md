@@ -11,3 +11,5 @@
 - 2026-12-26 short1: $100'lük banknot yığını yüksekliği ($1M 1.09 m, $100M 109 m, $1B 1,092 m, $100B 109 km, $1T 1,092 km, ABD borcu $40.87T = 44,600 km, Dünya'yı sarar) — yükseklik ölçekli
 - 2026-12-26 short2: Roketler (V-2 14, Falcon 9 70, SLS 98, Saturn V 110.6, Starship V3 124.4 m) + Özgürlük Heykeli 93 m — tek ölçek
 - 2026-12-26 long: Ülkelerin gerçek boyutu, 27 ülke (Vatikan → Rusya) + Greenland/Afrika Mercator yanılgısı, kapanış Afrika ≥ Rusya+Çin+Hindistan — eşit alan projeksiyonu, gerçek sınır çizgileri
+- 2026-12-27 short1: En yüksek tsunamiler/dalgalar (sörf rekoru 26.2, Japonya 2011 40, Grönland 2023 ~200, Tracy Arm 2025 481, Lituya Bay 1958 524 m run-up) + Empire State 443 m — yükseklik ölçekli
+- 2026-12-27 short2: "Virüs tenis topu olsaydı" ×670,000 (E. coli 1.3 m, alyuvar 5 m, saç teli 50 m, ev tozu akarı 200 m, karınca 2 km, insan 1,170 km; Özgürlük Heykeli, Burj Khalifa, ISS kıyası) — her sahne kendi ölçeğinde
