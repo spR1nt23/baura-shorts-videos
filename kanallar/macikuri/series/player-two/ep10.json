@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 10 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 10,
+ "total": 12,
+ "hook_svg": "ep10-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep10-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "In 1994, that someone was THEO."
+  },
+  {
+   "svg_file": "ep10-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I asked her if it was true. She sat down beside the tree, and she didn't even DENY it."
+  },
+  {
+   "svg_file": "ep10-s3.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "It never leaves this family, she said. First me. Then my boy. Somebody has to hold the RED one."
+  },
+  {
+   "svg_file": "ep10-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Red is never empty. Theo has held it for thirty-two years. Let him REST."
+  },
+  {
+   "svg_file": "ep10-s5.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "She tore the paper off my present herself. It was still WARM."
+  },
+  {
+   "svg_file": "ep10-s6.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Behind her, the TV came on. The little green sprite was sitting on the floor. He looked so SMALL."
+  },
+  {
+   "svg_file": "ep10-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Grandma put the red controller in my lap. And from the TV, Theo's voice said, Please. I'm so TIRED."
+  }
+ ]
+}
