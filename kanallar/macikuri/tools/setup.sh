@@ -8,7 +8,7 @@ if [ ! -s "$ASSETS/kokoro-v1.0.int8.onnx" ]; then
   SS_ASSETS="$ASSETS" bash /tmp/ss/tools/setup.sh >/dev/null
 fi
 if [ ! -s "$ASSETS/creepster.ttf" ]; then
-  T="$(mktemp -d)"; ( cd "$T" && npm pack -q @fontsource/creepster @fontsource/special-elite >/dev/null 2>&1 && for t in *.tgz; do mkdir -p "${t%.tgz}"; tar xzf "$t" -C "${t%.tgz}"; done )
+  T="$(mktemp -d)"; ( cd "$T" && npm pack -q @fontsource/creepster@5 @fontsource/special-elite@5 >/dev/null 2>&1 && for t in *.tgz; do mkdir -p "${t%.tgz}"; tar xzf "$t" -C "${t%.tgz}"; done )
   python3 -m pip install -q fonttools brotli 2>/dev/null || python3 -m pip install -q --break-system-packages fonttools brotli
   python3 - "$T" "$ASSETS" <<'PY'
 import sys,glob,os
