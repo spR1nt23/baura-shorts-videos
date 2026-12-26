@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 6 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 6,
+ "total": 12,
+ "hook_svg": "ep06-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep06-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "One more room. Behind the WALLPAPER."
+  },
+  {
+   "svg_file": "ep06-s2.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I waited until Grandma was asleep. Then I knocked on the wall. It was HOLLOW."
+  },
+  {
+   "svg_file": "ep06-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I tore the paper down, strip after strip. And there it was. A DOOR."
+  },
+  {
+   "svg_file": "ep06-s4.svg",
+   "move": "right",
+   "fx": [],
+   "vo": "Inside, it was still 1994. His posters. His unmade bed. Thirty-two years of dust."
+  },
+  {
+   "svg_file": "ep06-s5.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "flicker"
+   ],
+   "vo": "And a little TV on the floor. It wasn't plugged in. It was ON."
+  },
+  {
+   "svg_file": "ep06-s6.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "It was the same pixel house. But someone was standing in the hidden room. Not blue. Not red. GREEN."
+  },
+  {
+   "svg_file": "ep06-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "On Theo's TV, the little green sprite had a name tag. It said THEO. And it turned to LOOK at me."
+  }
+ ]
+}

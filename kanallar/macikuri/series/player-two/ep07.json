@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 7 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 7,
+ "total": 12,
+ "hook_svg": "ep07-hook.svg",
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep07-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The green sprite turned, and LOOKED at me."
+  },
+  {
+   "svg_file": "ep07-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "It was Christmas Eve. Thirty-two years to the day. I whispered, Theo? And the little sprite NODDED."
+  },
+  {
+   "svg_file": "ep07-s3.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Then his floor turned into letters. He walked across them, one by one. He was trying to WRITE."
+  },
+  {
+   "svg_file": "ep07-s4.svg",
+   "move": "in",
+   "fx": [
+    "static",
+    "shake"
+   ],
+   "vo": "DON'T. PICK. UP. RED."
+  },
+  {
+   "svg_file": "ep07-s5.svg",
+   "move": "left",
+   "fx": [],
+   "vo": "I ran downstairs to tell Grandma. She was by the tree, wrapping one last gift. She hid it behind her BACK."
+  },
+  {
+   "svg_file": "ep07-s6.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Then she smiled. For the first time all week. Open it tomorrow, dear."
+  },
+  {
+   "svg_file": "ep07-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Grandma's present had my name on it. And it was shaped exactly like a CONTROLLER."
+  }
+ ]
+}

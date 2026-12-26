@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 8 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 8,
+ "total": 12,
+ "hook_svg": "ep08-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep08-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "A present, shaped like a CONTROLLER."
+  },
+  {
+   "svg_file": "ep08-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "I didn't open it. At midnight, the red light came on again. I grabbed BLUE, and I played."
+  },
+  {
+   "svg_file": "ep08-s3.svg",
+   "move": "left",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Theo was out of his room, running down the hallway. And the red one was CHASING him."
+  },
+  {
+   "svg_file": "ep08-s4.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "I stepped between them. The red one stopped. Then it turned, and looked out of the screen. At ME."
+  },
+  {
+   "svg_file": "ep08-s5.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "The picture went black. In the glass, I saw my own face. And something very tall, BENDING over my shoulder."
+  },
+  {
+   "svg_file": "ep08-s6.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Cold fingers slid down my sleeve. My REAL sleeve. I couldn't move."
+  },
+  {
+   "svg_file": "ep08-s7.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "In the dark glass, a long hand closed over mine. And my blue sprite turned RED."
+  }
+ ]
+}

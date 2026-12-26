@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 5 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 5,
+ "total": 12,
+ "hook_svg": "ep05-hook.svg",
+ "next": "TONIGHT",
+ "scenes": [
+  {
+   "svg_file": "ep05-s1.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "Something KNOCKED on my door. Then, silence."
+  },
+  {
+   "svg_file": "ep05-s2.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "I waited for daylight. There were scratches down the wood. Long ones. All of them near the TOP."
+  },
+  {
+   "svg_file": "ep05-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The game was still paused, so I drew a map. Same stairs. Same attic. Same Christmas tree. It was our house, EXACTLY."
+  },
+  {
+   "svg_file": "ep05-s4.svg",
+   "move": "right",
+   "fx": [],
+   "vo": "Except for one thing. I counted the doors in our hallway. SIX."
+  },
+  {
+   "svg_file": "ep05-s5.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "I counted the doors in the game. SEVEN."
+  },
+  {
+   "svg_file": "ep05-s6.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "I asked Grandma what used to be there. She didn't answer. She just kept stirring her tea. Her hand was SHAKING."
+  },
+  {
+   "svg_file": "ep05-s7.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The game had one more room upstairs. Right where our hallway has only WALLPAPER."
+  }
+ ]
+}

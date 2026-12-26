@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Player Two — Part 4 😨 #scarystories #horror",
+ "description": "",
+ "series": "Player Two",
+ "episode": 4,
+ "total": 12,
+ "hook_svg": "ep04-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep04-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The plug was in my hand. The red light was ON."
+  },
+  {
+   "svg_file": "ep04-s2.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Rule one. Never put your controller down. So I dragged it all up to my bedroom, locked the door, and played BLUE."
+  },
+  {
+   "svg_file": "ep04-s3.svg",
+   "move": "left",
+   "fx": [
+    "static"
+   ],
+   "vo": "In the game, the red sprite was upstairs. Walking down the hallway. Straight to MY room."
+  },
+  {
+   "svg_file": "ep04-s4.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Rule two. Never let him reach it. I blocked the door with my blue sprite. He just stood there. WAITING."
+  },
+  {
+   "svg_file": "ep04-s5.svg",
+   "move": "up",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Then I heard footsteps. Not from the TV. From the REAL hallway."
+  },
+  {
+   "svg_file": "ep04-s6.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Five fifty-nine. I hit PAUSE. He was one step away."
+  },
+  {
+   "svg_file": "ep04-s7.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "shake"
+   ],
+   "vo": "In the real hallway, the footsteps stopped outside my door. And something KNOCKED."
+  }
+ ]
+}
