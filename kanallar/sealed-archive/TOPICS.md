@@ -10,3 +10,5 @@
 - 2026-12-21 | short2 23:45 | Ilha da Queimada Grande / Yılan Adası (Brezilya, altın mızrak başlı engerek; sadece Donanma + izinli bilim insanları)
 - 2026-12-26 | short1 20:00 | D. B. Cooper (1971 uçak kaçırma; 1980 Tena Bar parası; 2020 diatom çalışması)
 - 2026-12-26 | short2 23:45 | Qin Shi Huang'ın açılmayan mezarı (Xi'an; cıva ölçümleri, 1974 Terracotta Ordusu)
+- 2026-12-27 | short1 20:00 | Max Headroom sinyal korsanlığı (Chicago, 22 Kasım 1987; WGN + WTTW)
+- 2026-12-27 | short2 23:45 | Lascaux mağarası (Fransa; 1940 keşif, 1963'te halka kapandı, 2001 mantar)
