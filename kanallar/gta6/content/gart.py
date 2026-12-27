@@ -400,7 +400,7 @@ def render(name, prev=False):
         if lt < .16 and i: z = 1 + .10 * (1 - lt / .16); c.translate(540, 960); c.scale(z, z); c.translate(-540, -960)
         getattr(g, S['fn'])(lt, d); c.restore()
         g.grad([(0, (8, 6, 22, .72)), (.7, (8, 6, 22, .45)), (1, (8, 6, 22, 0))], 0, 620); g.grad([(0, (8, 6, 22, 0)), (.35, (8, 6, 22, .62)), (1, (8, 6, 22, .9))], 1330, 1920)
-        g.rect(52, 152, 172, 66, RED, 0, r=12); g.text('SECRET', 138, 186, 52); g.text('VICE CITY DAILY', 248, 186, 40, face='Lilita One', align=0, stroke=3)
+        g.rect(52, 152, 172, 66, RED, 0, r=12); g.text(getattr(C, 'PILL', {}).get(name, 'SECRET'), 138, 186, 52); g.text('VICE CITY DAILY', 248, 186, 40, face='Lilita One', align=0, stroke=3)
         a, b = S['t']; k = 1 if i == 0 else .8 + .2 * back(lt / .22); c.save(); c.translate(540, 390); c.scale(k, k); g.text(a, 0, -70, 158, WHT, 9, maxw=940); g.text(b, 0, 74, 158, A, 9, maxw=940); c.restore()
         cur = [x for x in caps if x[0] <= t + .03]
         if cur:
