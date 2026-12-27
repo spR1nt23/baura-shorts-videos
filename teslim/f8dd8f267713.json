@@ -1,0 +1,58 @@
+{
+ "jobId": "f8dd8f267713",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "sealed-archive/2026-12-28/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-28/short1.mp4",
+   "title": "13 Artworks Gone in 81 Minutes. Never Found 🖼️ #unsolved",
+   "description": "In the early hours of March 18, 1990, two men dressed as Boston police officers were let into the Isabella Stewart Gardner Museum. They tied up the two guards, spent 81 minutes inside and left with 13 works, including Vermeer's \"The Concert\" and Rembrandt's only known seascape, \"Christ in the Storm on the Sea of Galilee\". They also took a bronze eagle finial from the top of a Napoleonic flag. Motion detector records reportedly show no movement during the robbery in the Blue Room, where Manet's \"Chez Tortoni\" disappeared. The museum keeps the empty frames on display and offers a reward of up to $10 million for information leading to the safe return of the works. None have been recovered. Where do you think the paintings are?\n\nThe people, paintings and floor plan shown are simplified artistic illustrations.\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- Isabella Stewart Gardner Museum, theft page: https://www.gardnermuseum.org/about/theft\n- FBI, Stolen Museum Artwork: https://www.fbi.gov/wanted/seeking-info/stolen-museum-artwork\n- Wikipedia, \"Isabella Stewart Gardner Museum theft\": https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft\n- PBS NewsHour / AP: https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum\n- History.com: https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "gardner museum heist",
+    "isabella stewart gardner",
+    "art heist",
+    "stolen paintings",
+    "vermeer the concert",
+    "rembrandt",
+    "boston 1990",
+    "unsolved mystery",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-28T20:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  },
+  {
+   "path": "sealed-archive/2026-12-28/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/sealed-archive/2026-12-28/short2.mp4",
+   "title": "The Secret City Under Greenland's Ice 🧊 #forbiddenplaces",
+   "description": "In 1959 the US Army began building Camp Century, a base of tunnels cut into the Greenland ice sheet with room for up to about 200 people and a portable nuclear reactor. It was publicly presented as an Arctic research center. Behind it was Project Iceworm, a secret plan for up to 600 nuclear missiles in roughly 2,500 miles of tunnels. The shifting ice made the idea unworkable; the project was cancelled and the camp was abandoned by 1967 (sources differ slightly on the exact year). The missile plan came to light in the 1990s through a Danish inquiry. Soil drilled from beneath the ice there in 1966 was later forgotten in a freezer, and in 2019 scientists found fossil twigs and leaves in it. In April 2024 a NASA radar flight imaged the buried base. Dig it up, or leave it sealed?\n\nThe tunnels, map and radar view shown are simplified artistic illustrations.\n\nNarration is AI-generated (synthetic voice); all visuals are original illustrations.\n\nSources:\n- NASA Earth Observatory, \"New View of the City Under the Ice\": https://science.nasa.gov/earth-observatory/new-view-of-the-city-under-the-ice-153616/\n- Wikipedia, \"Project Iceworm\": https://en.wikipedia.org/wiki/Project_Iceworm\n- Wikipedia, \"Camp Century\": https://en.wikipedia.org/wiki/Camp_Century\n- Atomic Heritage Foundation, \"Camp Century\": https://ahf.nuclearmuseum.org/ahf/history/camp-century/\n- History.com: https://www.history.com/articles/project-iceworm-cold-war-nuclear-weapons-greenland\n- University of Vermont (2021): https://www.uvm.edu/news/story/uvm-scientists-stunned-discover-plants-beneath-mile-deep-greenland-ice\n\n#unsolved #mystery #documentary #forbiddenplaces #history",
+   "tags": [
+    "camp century",
+    "project iceworm",
+    "greenland",
+    "secret base",
+    "cold war",
+    "city under the ice",
+    "declassified",
+    "nuclear reactor",
+    "history",
+    "documentary",
+    "sealed archive"
+   ],
+   "publishAt": "2026-12-28T23:45:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticMedia": true
+   }
+  }
+ ]
+}
