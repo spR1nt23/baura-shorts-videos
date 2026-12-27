@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Lost Cat — Part 1 😨 #scarystories #horror",
+ "description": "",
+ "series": "Lost Cat",
+ "episode": 1,
+ "total": 12,
+ "next": "TONIGHT",
+ "hook_svg": "ep01-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep01-s1.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I found a LOST CAT poster. The photo was taken in MY bedroom."
+  },
+  {
+   "svg_file": "ep01-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I deliver newspapers on Marrow Lane. Four in the morning. Nobody else is ever awake."
+  },
+  {
+   "svg_file": "ep01-s3.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Last night, there was a new poster on EVERY pole. An orange cat. One white paw. Answers to Biscuit."
+  },
+  {
+   "svg_file": "ep01-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I put my flashlight on the photo. He was sitting on a striped blanket, under a blue window."
+  },
+  {
+   "svg_file": "ep01-s5.svg",
+   "move": "left",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "That is MY blanket. That is MY window. And I have never owned a cat."
+  },
+  {
+   "svg_file": "ep01-s6.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "flicker"
+   ],
+   "vo": "Then, behind me, a little BELL rang. A streetlight went out. I didn't look back."
+  },
+  {
+   "svg_file": "ep01-s7.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I rode home as fast as I could. Mom works nights. The house should have been dark. But my bedroom light was ON."
+  }
+ ]
+}

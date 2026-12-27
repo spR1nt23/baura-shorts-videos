@@ -12,3 +12,5 @@
 - 2026-12-26 | short2 23:45 | Qin Shi Huang'ın açılmayan mezarı (Xi'an; cıva ölçümleri, 1974 Terracotta Ordusu)
 - 2026-12-27 | short1 20:00 | Max Headroom sinyal korsanlığı (Chicago, 22 Kasım 1987; WGN + WTTW)
 - 2026-12-27 | short2 23:45 | Lascaux mağarası (Fransa; 1940 keşif, 1963'te halka kapandı, 2001 mantar)
+- 2026-12-28 | short1 20:00 | Isabella Stewart Gardner Müzesi soygunu (Boston, 18 Mart 1990; 13 eser, 81 dakika, boş çerçeveler)
+- 2026-12-28 | short2 23:45 | Camp Century / Project Iceworm (Grönland, 1959–1967; buz altı üs, 600 füze planı, 2024 NASA radarı)
