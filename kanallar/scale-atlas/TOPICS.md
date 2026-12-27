@@ -13,3 +13,5 @@
 - 2026-12-26 long: Ülkelerin gerçek boyutu, 27 ülke (Vatikan → Rusya) + Greenland/Afrika Mercator yanılgısı, kapanış Afrika ≥ Rusya+Çin+Hindistan — eşit alan projeksiyonu, gerçek sınır çizgileri
 - 2026-12-27 short1: En yüksek tsunamiler/dalgalar (sörf rekoru 26.2, Japonya 2011 40, Grönland 2023 ~200, Tracy Arm 2025 481, Lituya Bay 1958 524 m run-up) + Empire State 443 m — yükseklik ölçekli
 - 2026-12-27 short2: "Virüs tenis topu olsaydı" ×670,000 (E. coli 1.3 m, alyuvar 5 m, saç teli 50 m, ev tozu akarı 200 m, karınca 2 km, insan 1,170 km; Özgürlük Heykeli, Burj Khalifa, ISS kıyası) — her sahne kendi ölçeğinde
+- 2026-12-28 short1: Times Square yılbaşı topu 1907'den bugüne (5 ft/700 lb, 400 lb, 150 lb, 2000 kristal 6 ft/1,070 lb, 12 ft/11,875 lb, Constellation 12.5 ft/12,350 lb) + erkek fil ve 8 ft tavan kıyası — çap ve ağırlık ölçekli
+- 2026-12-28 short2: Dünya'nın tüm suyu tek top olsa (1,385 km; tatlı sıvı su 273 km; göl+nehir 56 km; Ay, Everest, 8.3 milyar insan ~1 km, Europa'nın suyu ~1,790 km) — çap ölçekli
