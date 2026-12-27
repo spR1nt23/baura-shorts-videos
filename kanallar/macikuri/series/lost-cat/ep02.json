@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Lost Cat — Part 2 😨 #scarystories #horror",
+ "description": "",
+ "series": "Lost Cat",
+ "episode": 2,
+ "total": 12,
+ "hook_svg": "ep02-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep02-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "My bedroom light was ON."
+  },
+  {
+   "svg_file": "ep02-s2.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I opened the door. The cat from the poster was sitting on my BED."
+  },
+  {
+   "svg_file": "ep02-s3.svg",
+   "move": "up",
+   "fx": [],
+   "vo": "He purred like he had always lived there. His tag said Biscuit. But no bell."
+  },
+  {
+   "svg_file": "ep02-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "So I called the number on the poster. Someone picked up."
+  },
+  {
+   "svg_file": "ep02-s5.svg",
+   "move": "in",
+   "fx": [
+    "static"
+   ],
+   "vo": "Nobody spoke. I heard paper rustling. And then, very close to the phone, a little BELL."
+  },
+  {
+   "svg_file": "ep02-s6.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Then I saw the back of the poster. One. NEVER call the number. Two. When you hear the bell, lights off. Three. Never follow the cat past the last streetlight."
+  },
+  {
+   "svg_file": "ep02-s7.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "flicker"
+   ],
+   "vo": "Biscuit stopped purring. The bell rang again. Not on the phone. Right under my WINDOW."
+  }
+ ]
+}
