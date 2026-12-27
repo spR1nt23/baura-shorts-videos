@@ -31,3 +31,7 @@ Gizli mantık (yalnız 9. bölümden sonra söylenir): Kedi kayıp değil; yaln�
 
 Not: 12 bölüm Pzt–Cmt; final 12. bölüm Cmt 23:00 ("THE END"). Pazar 2027-01-03 12:00'de ayrı final yok; Pazar 20:00 sadece "Lost Cat (Full Story)" (ep01–ep12 birleşik, yatay). Her günün 19:00 bölümünde `"next": "TONIGHT"`.
 Viral kuralları: her bölüm cliffhanger ile biter; sonraki bölümün ilk sahnesi (s1) önceki bölümün son karesini ~1 sn tekrar eder; ilk kare = `hook_svg` korku yüzü (parazit + vuruş); açıklamanın sonunda tek kolay soru. Telefon numarası hep kurgusal 555-0142.
+
+## Üretim durumu
+- 12-28: Part 1 + Part 2 → macikuri/2026-12-28/ep01.mp4, ep02.mp4 (sahneler `series/lost-cat/gen.py`; ep02-s1 = yanan yatak odası penceresi yakın çekim; hook_svg ep01 = Owner'ın yüzü, ep02 = penceredeki baş).
+- Süreklilik: Part 2'nin son karesinde (ep02-s7) oda lambası zaten sönük; Part 3'te Kural 2 için anlatıcı telefonunun/fenerinin ışığını kapatır. Part 1'de Owner anlatıcının ARKASINDA seyirciye görünür, anlatıcı onu görmez.
