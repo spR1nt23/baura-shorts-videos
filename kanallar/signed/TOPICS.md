@@ -17,3 +17,6 @@
 - 2026-12-27 short1: Neymar Santos sözleşme uzatma (resmî 21 Ara 2026, 31 Ara 2027'ye kadar; MLS söylentisi, 162 gol, Libertadores)
 - 2026-12-27 short2: Gary Trent Jr. — Bucks maaş tavanı cezası (4 yıl $64M → 1 yıl; $15M ceza, 2 ilk tur hakkı, GM kovuldu), 25 Ara serbest, ESPN'e göre Blazers minimum
 - 2026-12-27 long: "Didier Drogba: From Car Park Kid to Chelsea Legend" (geç profesyonellik, Marseille, 2005 iç savaş çağrısı, 2008 kırmızı kart, 2012 Münih finali)
+- 2026-12-28 short1: Emiliano Buendía Aston Villa uzatması (25 Ara 2026, 30. doğum günü; 2027 → 2029; ACL, Leverkusen kiralık, Europa League finali golü)
+- 2026-12-28 short2: Manchester United Noel'de sonuncu (1936'dan beri ilk; 34 takımdan 4'ü kurtuldu; Pochettino "warriors", Bassey/Branthwaite Sky raporu)
+- 2026-12-28 short3: DeMar DeRozan–Nuggets ayrılık süreci (6 dakika, 23 Ara Lakers maçı; takas ya da serbest bırakma görüşülüyor, sonuç yok)
