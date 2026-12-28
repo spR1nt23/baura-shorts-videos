@@ -35,3 +35,5 @@ Viral kuralları: her bölüm cliffhanger ile biter; sonraki bölümün ilk sahn
 ## Üretim durumu
 - 12-28: Part 1 + Part 2 → macikuri/2026-12-28/ep01.mp4, ep02.mp4 (sahneler `series/lost-cat/gen.py`; ep02-s1 = yanan yatak odası penceresi yakın çekim; hook_svg ep01 = Owner'ın yüzü, ep02 = penceredeki baş).
 - Süreklilik: Part 2'nin son karesinde (ep02-s7) oda lambası zaten sönük; Part 3'te Kural 2 için anlatıcı telefonunun/fenerinin ışığını kapatır. Part 1'de Owner anlatıcının ARKASINDA seyirciye görünür, anlatıcı onu görmez.
+- 12-29: Part 3 + Part 4 → macikuri/2026-12-29/ep03.mp4, ep04.mp4 (sahneler `series/lost-cat/gen_ep03_04.py`; yeni bileşenler: boy_poster, blank_sheet, street_day, poles, alder, cass, flashlight, cat_head).
+- Süreklilik: Part 3'ten beri ilanlarda "LAST SEEN WITH THIS BOY" + ben ve Biscuit'in fotoğrafı var; bunu yalnız ben görüyorum. Part 4 sonunda 04:00, Marrow Lane'deyim, yakın iki lamba yanıyor, arkadakiler sönük; son kare (ep04-s8) = kâğıt palto + parmaklarda zil yakın çekim (Part 5 s1 bunu tekrar etsin). Biscuit evde. Anlatıcı, kurallardaki "Cass" adını Part 4'te tanıdı.
