@@ -15,3 +15,5 @@
 - 2026-12-27 short2: "Virüs tenis topu olsaydı" ×670,000 (E. coli 1.3 m, alyuvar 5 m, saç teli 50 m, ev tozu akarı 200 m, karınca 2 km, insan 1,170 km; Özgürlük Heykeli, Burj Khalifa, ISS kıyası) — her sahne kendi ölçeğinde
 - 2026-12-28 short1: Times Square yılbaşı topu 1907'den bugüne (5 ft/700 lb, 400 lb, 150 lb, 2000 kristal 6 ft/1,070 lb, 12 ft/11,875 lb, Constellation 12.5 ft/12,350 lb) + erkek fil ve 8 ft tavan kıyası — çap ve ağırlık ölçekli
 - 2026-12-28 short2: Dünya'nın tüm suyu tek top olsa (1,385 km; tatlı sıvı su 273 km; göl+nehir 56 km; Ay, Everest, 8.3 milyar insan ~1 km, Europa'nın suyu ~1,790 km) — çap ölçekli
+- 2026-12-29 short1: Havai fişek patlama çapları (9 cm 60 m, 30 cm 300 m, 90 cm ~600 m, 120 cm Katakai 800 m) vs Özgürlük Heykeli, Eiffel, Empire State, Burj Khalifa; dünya rekoru mermi 62 inç / 2,797 lb vs küçük araba — çap ve patlama yüksekliği ölçekli
+- 2026-12-29 short2: Soyu tükenmiş devler vs bugünkü akrabaları (Arthropleura 2.6 m, griffinfly 71 cm, Megatherium 6 m, Titanoboa 12.8 m, megalodon 24.3 m; mavi balina 33.5 m) — uzunluk ölçekli

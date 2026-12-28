@@ -20,3 +20,6 @@
 - 2026-12-28 short1: Emiliano Buendía Aston Villa uzatması (25 Ara 2026, 30. doğum günü; 2027 → 2029; ACL, Leverkusen kiralık, Europa League finali golü)
 - 2026-12-28 short2: Manchester United Noel'de sonuncu (1936'dan beri ilk; 34 takımdan 4'ü kurtuldu; Pochettino "warriors", Bassey/Branthwaite Sky raporu)
 - 2026-12-28 short3: DeMar DeRozan–Nuggets ayrılık süreci (6 dakika, 23 Ara Lakers maçı; takas ya da serbest bırakma görüşülüyor, sonuç yok)
+- 2026-12-29 short1: Mike Penders Chelsea yeni sözleşme (resmî 24 Ara 2026; 2032 → 2033; yedek kaleci, Ekim Save of the Month, Alonso "No")
+- 2026-12-29 short2: Rio Ngumoha–Bayern söylentisi (Plettenberg kişisel şartlar, BILD €120M, Romano Ocak'ta kalıyor; sözleşme 2028; resmî bir şey yok)
+- 2026-12-29 short3: Kings satış listesi LaVine/Sabonis/Monk (4-26, ~$114M maaş, Nets görüşmesi Sabonis sözleşmesinde takıldı, Acuff dokunulmaz)
