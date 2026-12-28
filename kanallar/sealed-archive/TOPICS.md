@@ -14,3 +14,6 @@
 - 2026-12-27 | short2 23:45 | Lascaux mağarası (Fransa; 1940 keşif, 1963'te halka kapandı, 2001 mantar)
 - 2026-12-28 | short1 20:00 | Isabella Stewart Gardner Müzesi soygunu (Boston, 18 Mart 1990; 13 eser, 81 dakika, boş çerçeveler)
 - 2026-12-28 | short2 23:45 | Camp Century / Project Iceworm (Grönland, 1959–1967; buz altı üs, 600 füze planı, 2024 NASA radarı)
+- 2026-12-29 | short1 20:00 | Kryptos / K4 (CIA heykeli, 1990; 97 harf; 2025 Smithsonian'da metin bulundu, arşiv 962.500 $'a satıldı)
+- 2026-12-29 | short2 23:45 | Gruinard Adası (İskoçya; 1942 şarbon denemeleri, 48 yıl yasak, 24 Nisan 1990 temiz ilanı)
+- 2026-12-29 | long 23:00 | Somerton Man / Tamam Shud (Adelaide, 1948; 2022 Carl Webb iddiası, adli makamca onaylanmadı) — sonraki 2 gün bir Short bu vakanın en çarpıcı anı + "Full story on the channel"
