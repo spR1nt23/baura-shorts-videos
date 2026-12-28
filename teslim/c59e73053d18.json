@@ -1,0 +1,49 @@
+{
+ "jobId": "c59e73053d18",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "videos/2026-12-29/vidNEW7_eitc1in5.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/millioner-videos/main/videos/2026-12-29/vidNEW7_eitc1in5.mp4",
+   "title": "1 in 5 Workers Miss This Tax Credit Worth Up to $8,231",
+   "description": "The IRS says about 1 in 5 eligible taxpayers don't claim the Earned Income Tax Credit (EITC). For tax year 2026 the maximum is $664 with no children, $4,427 with one, $7,316 with two and $8,231 with three or more. Income limits and other rules apply. A missed 2023 credit can generally be claimed until April 15, 2027. Check for free with the IRS EITC Assistant. Educational only, not financial advice. #eitc #personalfinance #shorts ",
+   "tags": [
+    "eitc",
+    "personalfinance",
+    "shorts"
+   ],
+   "publishAt": "2026-12-29T20:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "sources": [
+     "https://www.irs.gov/newsroom/irs-joins-national-partners-to-launch-eitc-awareness-day",
+     "https://www.irs.gov/tax-professionals/eitc-central/eitc-participation-rate-by-state",
+     "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+     "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/how-to-claim-the-earned-income-tax-credit-eitc"
+    ]
+   }
+  },
+  {
+   "path": "videos/2026-12-29/vidNEW7_jacuzzi1968.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/millioner-videos/main/videos/2026-12-29/vidNEW7_jacuzzi1968.mp4",
+   "title": "This Luxury Was Invented for a Toddler in Pain",
+   "description": "Seven brothers started a family firm that made airplane propellers, then water pumps. When Candido's young son Ken developed rheumatoid arthritis, he built a portable pump that turned a home bathtub into hydrotherapy. In 1968 Roy, from the family's third generation, built the jets into the tub itself. The family name: Jacuzzi. #jacuzzi #brandhistory #shorts ",
+   "tags": [
+    "jacuzzi",
+    "brandhistory",
+    "shorts"
+   ],
+   "publishAt": "2026-12-30T01:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jacuzzi",
+     "https://www.jacuzzi.com/en-us/THE-HISTORY-OF-HYDROMASSAGE.html",
+     "https://bobvila.com/articles/jacuzzi-history",
+     "https://airandspace.si.edu/collection-objects/propeller-fixed-pitch-jacuzzi-bros-co/nasm_A19711208000",
+     "https://www.upi.com/Archives/1982/03/08/Whirlpools-only-part-of-Jacuzzi-businessNEWLNSeven-brothers-first-made-wooden-airplane-propellers/3034144819640/"
+    ]
+   }
+  }
+ ]
+}
