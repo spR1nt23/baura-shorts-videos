@@ -1,0 +1,46 @@
+# Vice City Daily - 2026-12-29.  scene: (draw fn, title line1, line2, accent, vo) ; çizimler: gart_1229.py ; {ekran|okunuş}
+def S(fn, a, b, acc, vo, hold=0): return {"type": "g", "fn": fn, "t": (a, b), "acc": acc, "vo": vo, "hold": hold}
+SHORTS = {
+ "short1": {"scenes": [
+  S("ship_hook", "GTA 6 HAS A", "GHOST SHIP", "green", "There's a *ghost ship* in GTA 6, and it only shows up at *night*."),
+  S("ship_map", "LITTLE HARDIN", "ISLAND", "yellow", "Go to *Little Hardin* Island, in the far *northeast*."),
+  S("climb", "GO AFTER", "MIDNIGHT", "blue", "Climb the old *lighthouse*, after *midnight*."),
+  S("keepers", "TWO GHOSTS", "START FIGHTING", "green", "At the top, two *ghosts* start *fighting*,"),
+  S("railing", "ONE GOES", "OVER THE RAIL", "pink", "until one goes *over* the railing.", 0.5),
+  S("journal", "THE KEEPER'S", "JOURNAL", "orange", "In the house below, a *journal* mentions a strange *ship*."),
+  S("dive", "DIVE EAST OF", "THE ISLAND", "blue", "So dive *east* of the island. Guides say there's a *cursed knife* down there."),
+  S("lookout", "BACK TO THE TOP", "FACE NORTHEAST", "yellow", "Then climb back up before *sunrise*, and look *northeast*."),
+  S("ship_reveal", "THERE", "IT IS", "green", "And there it *is*.", 1.0),
+  S("ship_gone", "SECONDS LATER", "IT'S GONE", "purple", "A few seconds later, it's *gone*."),
+  S("ship_end", "HAVE YOU", "SEEN IT?", "yellow", "Have you *seen* it yet? Because..."),
+ ]},
+ "short2": {"scenes": [
+  S("scope_hook", "DO NOT AIM", "THIS RIFLE", "yellow", "Do *not* aim this *rifle* at people in GTA 6."),
+  S("tower", "THE RADIO TOWER", "KEY LENTO", "pink", "It's up on the *radio tower*, in Key Lento."),
+  S("lookback", "THEN ONE", "LOOKS BACK", "orange", "Scope enough *people* from up here, and one looks *back* at you."),
+  S("gesture", "AND HE", "DOES THIS", "pink", "Then he does *this*.", 0.8),
+  S("running", "NOW HE'S", "COMING", "orange", "Now he's *running*. Straight at *you*."),
+  S("bullets", "BULLETS DO", "NOTHING", "blue", "You *shoot* him. *Nothing* happens."),
+  S("teleport", "SOME SAY", "HE TELEPORTS", "purple", "Some players say he even *teleports* up the tower."),
+  S("onehit", "ONE HIT", "AND YOU'RE DONE", "pink", "And one *hit* can end you."),
+  S("chute", "ESCAPE 1", "JUMP", "green", "So grab the *parachute* up there, and *jump*."),
+  S("molotov", "ESCAPE 2", "FIRE", "orange", "Or use *fire*. Players say a *Molotov* can stop him."),
+  S("immortal", "THE IMMORTAL", "MAN", "yellow", "They call him the *Immortal Man*. Rockstar hasn't *explained* him."),
+  S("scope_end", "JUMP", "OR FIGHT?", "yellow", "So, would you *jump*, or *fight*?"),
+ ]},
+ "short3": {"scenes": [
+  S("isle_hook", "DON'T GO HERE", "ALONE", "yellow", "*Don't* go to this *island* in GTA 6 alone."),
+  S("isle_map", "HYDE ISLAND", "FAR NORTH", "green", "It's *Hyde Island*, way up north in Lummox County."),
+  S("dart", "WALK IN", "SOLO", "orange", "Walk in *solo*, and you get hit by a *dart*.", 0.2),
+  S("container", "YOU WAKE UP", "IN HERE", "blue", "You wake up in a *container*. Your gear is *gone*."),
+  S("collar", "AND YOU'RE", "WEARING THIS", "pink", "And there's an *explosive collar* on your neck."),
+  S("tv", "THE RULES", "YOU'RE THE PREY", "purple", "A voice on a *TV* explains the rules: you're the *prey*."),
+  S("leave", "TRY TO LEAVE", "AND BOOM", "orange", "Leave the island, and the collar goes *off*."),
+  S("hunter", "MEET", "THE HUNTER", "green", "The *hunter* has a sniper rifle, *night vision*, and a *dog*."),
+  S("huts", "FOLLOW", "THE LIGHTS", "yellow", "*Weapons* are hidden near the *lights*. But there, he can see *you* too."),
+  S("poacher", "BEAT HIM", "TAKE HIS RIFLE", "pink", "*Beat* him, and you keep his rifle: the *Island Poacher*."),
+  S("duo", "BRING A PARTNER?", "NOTHING HAPPENS", "blue", "Go with a *partner*, and guides say *nothing* happens at all."),
+  S("isle_end", "COULD YOU", "SURVIVE?", "yellow", "Could you *survive* it? Just remember..."),
+ ]},
+}
+LONG = {"scenes": []}
