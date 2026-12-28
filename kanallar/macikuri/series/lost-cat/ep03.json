@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Lost Cat — Part 3 😨 #scarystories #horror",
+ "series": "Lost Cat",
+ "episode": 3,
+ "total": 12,
+ "next": "TONIGHT",
+ "hook_svg": "ep03-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep03-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "It was right under my WINDOW."
+  },
+  {
+   "svg_file": "ep03-s2.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Rule two. When you hear the bell, lights OFF. I killed my flashlight, and stopped breathing."
+  },
+  {
+   "svg_file": "ep03-s3.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "I looked through the curtain. It was TALLER than the streetlight."
+  },
+  {
+   "svg_file": "ep03-s4.svg",
+   "move": "down",
+   "fx": [],
+   "vo": "Its coat was made of paper. Old posters. Hundreds of them. All of them LOST."
+  },
+  {
+   "svg_file": "ep03-s5.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Biscuit crawled inside my jacket. He was SHAKING. We stayed like that for hours."
+  },
+  {
+   "svg_file": "ep03-s6.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "At sunrise, it was gone. But every poster on the street had CHANGED."
+  },
+  {
+   "svg_file": "ep03-s7.svg",
+   "move": "in",
+   "fx": [
+    "red",
+    "flicker"
+   ],
+   "vo": "LOST CAT. Last seen with THIS BOY. And the boy in the photo was ME."
+  }
+ ]
+}
