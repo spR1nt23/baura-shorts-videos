@@ -23,3 +23,6 @@
 - 2026-12-29 short1: Mike Penders Chelsea yeni sözleşme (resmî 24 Ara 2026; 2032 → 2033; yedek kaleci, Ekim Save of the Month, Alonso "No")
 - 2026-12-29 short2: Rio Ngumoha–Bayern söylentisi (Plettenberg kişisel şartlar, BILD €120M, Romano Ocak'ta kalıyor; sözleşme 2028; resmî bir şey yok)
 - 2026-12-29 short3: Kings satış listesi LaVine/Sabonis/Monk (4-26, ~$114M maaş, Nets görüşmesi Sabonis sözleşmesinde takıldı, Acuff dokunulmaz)
+- 2026-12-30 short1: Marcus Rashford–Bayern (27 Ara Forest maçında 756 gün sonra ilk United golü; Kane Mart'a kadar yok; Bayern kiralık, United satış istiyor; Pochettino "not on the table"; resmî bir şey yok)
+- 2026-12-30 short2: Roberto Fernández (Espanyol) serbest kalma bedeli 15 Ocak'ta artıyor (rapor: €35M → ~€40M; İngiliz kulüpleri + Barcelona için €5M fazla; Everton ve Tottenham hazır; resmî değil)
+- 2026-12-30 short3: Şampiyon Knicks 16-16 (12-6 başlangıç, sonra 4-10); Leon Rose takas telefonlarında (Windhorst), yıldızlar hariç ilk beş konuşulur, yedek pivot ihtiyacı
