@@ -65,7 +65,7 @@ add(page(tit('NO REVERSE GEAR', 'ORIGINAL MODEL, 1962 TO 1965'), put(peel(), 100
 p = 205; x = 330
 b = put(f150(), x, p)+dimh(x, x+5.885*p, G-1.92*p-24, '19 FT 4 IN')+t(x+5.885*p/2, G+42, 32, 'F-150 CREW CAB')
 add(page(head(2, 'FORD F-150', '19 FT / 5.9 M'), b, p), 'Two. A truck you see every DAY. A Ford F-150 crew cab is 19 feet long.')
-b = put(f150(), x, p, 470)+''.join(put(peel(), x+i*1.42*p, p) for i in range(4))+f'<path d="M{x-40} 470H{x+5.885*p+40}" stroke="{A}" stroke-width="4"/>'
+b = put(f150(), x, p, 505)+''.join(put(peel(), x+i*1.42*p, p) for i in range(4))+f'<path d="M{x-40} 505H{x+5.885*p+40}" stroke="{A}" stroke-width="4"/>'
 add(page('', b+t(x+5.885*p+60, 640, 90, '4 PEELS', Y, 'start')*0, p), "That's FOUR Peels, parked nose to tail. With room to spare.")
 # ---- 3 bus
 pair(3, 'ROUTEMASTER', '27 FT 6 IN / 8.4 M', bus(), 8.38, 4.38, f150(), 5.885, 1.92, 'F-150', "Three. London's classic double-decker, the ROUTEMASTER. 27 and a half feet long, and over 14 feet tall.")
@@ -85,7 +85,7 @@ p = 118; x = 60-9*p+0
 b = put(loader(), 1500-20.16*p, p)+put(person(), 1500-3.05*p, p, G-.25*p)+t(1500-2.7*p, G+42, 32, 'YOU')
 add(page(tit('ONE SCOOP', '53 CUBIC YARDS / 40.5 CUBIC METERS', 1130), b, p), 'You could stand INSIDE that bucket. One scoop holds more than 10,000 gallons of rock.')
 # ---- 7 BelAZ
-pair(7, 'BELAZ 75710', '67 FT 7 IN / 20.6 M', belaz(), 20.6, 8.26, loader(), 20.16, 6.73, 'L-2350', "Seven. The biggest dump truck of them ALL. The BelAZ 75710, from Belarus. 67 and a half feet.")
+pair(7, 'BELAZ 75710', '67 FT 7 IN / 20.6 M', belaz(), 20.6, 8.26, loader(), 20.16, 6.73, 'L-2350', "Seven. The biggest dump truck of them ALL. The Belaz 75710, from Belarus. 67 and a half feet.")
 p = 150; b = put(f'<g transform="translate(2.2 0)">{wheel(0,2.0,"#f0c419")}</g>', 1000, p)+put(person(), 860, p)+t(905, G+42, 32, 'YOU')+dimv(1690, 4.0*p, '13 FT', Y, 56)
 add(page(tit('ONE TIRE', 'IT HAS EIGHT'), b, p), 'Each tire is 13 feet tall. The top of your head would not even reach the AXLE.')
 k = 1.9; b = ''.join(f'<rect x="{130}" y="{y}" width="{v*k:.0f}" height="104" rx="8" fill="{c}"/>'+t(156, y+74, 62, l, '#0b2545', 'start')+t(130+v*k+22, y+72, 62, f'{v} T', W, 'start') for y, v, c, l in ((330,450,Y,'BELAZ PAYLOAD'),(490,412,A,'BOEING 747-400ER')))
@@ -122,7 +122,7 @@ fld = f'<rect x="{x:.0f}" y="{y-48.8*p*.9:.0f}" width="{109.7*p:.0f}" height="{4
 b = fld+put(iss(), 960-54.5*8.2, 8.2, 0, 0)
 p = 8.4; fx = 960-54.86*p
 fld = f'<rect x="{fx:.0f}" y="{500-24.4*p:.0f}" width="{109.7*p:.0f}" height="{48.8*p:.0f}" fill="#2f7a48"/>'+''.join(f'<path d="M{fx+9.14*(1+i)*p:.0f} {500-24.4*p:.0f}v{48.8*p:.0f}" stroke="#fff" stroke-width="3" opacity=".7"/>' for i in range(11))
-add(page(t(960, 120, 70, 'SPACE STATION VS FOOTBALL FIELD', W), fld+put(iss(), 960-54.5*p, p, 500+36.5*p), p, False), 'Lay it over a football FIELD, and it reaches from end to END, end zones included. And it is doing 17,500 miles an hour.')
+add(page(t(960, 158, 62, 'SPACE STATION VS FOOTBALL FIELD', W), fld+put(iss(), 960-54.5*p, p, 500+36.5*p), p, False), 'Lay it over a football FIELD, and it reaches from end to END, end zones included. And it is doing 17,500 miles an hour.')
 # ---- halfway
 its = [(peel(),1.37),(f150(),5.885),(bus(),8.38),(abrams(),9.77),(cat(),15.08),(loader(),20.16),(belaz(),20.6),(crawler(),39.9),(bigboy(),40.5),(gustav(),47.3),(bertha(),99.4),(iss(),109)]
 p = (1650-11*14)/sum(i[1] for i in its); b, xs = line([(s, l, 1, '', 1) for s, l in its], p, 14)
