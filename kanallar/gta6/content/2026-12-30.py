@@ -1,0 +1,48 @@
+# Vice City Daily - 2026-12-30.  scene: (draw fn, title line1, line2, accent, vo) ; çizimler: gart_1230.py
+def S(fn, a, b, acc, vo, hold=0): return {"type": "g", "fn": fn, "t": (a, b), "acc": acc, "vo": vo, "hold": hold}
+SHORTS = {
+ "short1": {"scenes": [
+  S("dream_hook", "A SECRET CODE", "IN YOUR DREAMS", "green", "GTA 6 hides a secret *code* in your *dreams*."),
+  S("abduct", "STEP 1", "GET ABDUCTED", "green", "First, get *abducted*. After *2 a.m.*, near the *Starlet Motel*."),
+  S("alone", "GO THERE", "ALONE", "yellow", "Go *alone*, or guides say it won't *work*."),
+  S("eggs", "THEN SLEEP", "YOU WAKE UP HERE", "blue", "Then go to *sleep*. You wake up on their *ship*."),
+  S("keypad", "COUNT", "THE LIGHTS", "yellow", "Find the *keypad*, and count the *light bars* above it."),
+  S("codes", "YOUR CODE", "NOT MINE", "pink", "That's *your* code. Your friend's can be *different*."),
+  S("airfield", "SOUTH POINT", "AIRFIELD", "orange", "Now go to *South Point Airfield*, and drop in through the *roof*."),
+  S("capsule", "THERE'S AN", "ALIEN IN THERE", "green", "Down there, an *alien* is locked in a *capsule*."),
+  S("milk", "IT NEEDS", "MILK", "blue", "And it needs... *milk*.", 0.4),
+  S("home", "GET IT OUT", "IT GOES HOME", "purple", "Carry it *out*, and the *UFO* picks it up."),
+  S("boost", "YOUR REWARD", "IS PERMANENT", "yellow", "Guides say it *permanently* boosts health, stamina and *Focus*."),
+  S("dream_end", "WOULD YOU", "SAVE IT?", "green", "So, would you *save* it? Remember..."),
+ ]},
+ "short2": {"scenes": [
+  S("snake_hook", "THIS SNAKE ATE", "AN INFLUENCER", "yellow", "This *snake* in GTA 6 just swallowed an *influencer*."),
+  S("nomark", "NO MISSION", "NO MARKER", "pink", "There's no *mission*, and no *marker*."),
+  S("swampmap", "PELICAN RIVER", "MARIANA COUNTY", "green", "It's in the *swamp*, by the *Pelican River*."),
+  S("belly", "LOOK FOR", "THIS BELLY", "orange", "Look for a *huge* snake, with a very *full* belly."),
+  S("stick", "SHE'S STILL", "HOLDING IT", "yellow", "See that *selfie stick*? She's still *holding* it."),
+  S("phone", "NOW CHECK", "THE GRASS", "blue", "Now check the *grass*. That's her *phone*."),
+  S("play", "HER LAST", "VIDEO", "pink", "And you can *play* her last *video*."),
+  S("video1", "SHE'S SO", "HAPPY", "yellow", "She's *happy*. She's showing off the *lake* behind her,"),
+  S("video2", "HER DAD USED TO", "BRING HER HERE", "orange", "and says her *dad* used to bring her there as a *kid*."),
+  S("video3", "AND THEN", "...", "pink", "And then... well, you *know*.", 0.5),
+  S("noloot", "THE REWARD?", "NOTHING", "blue", "Guides list no *reward*. It's just a dark little *story*."),
+  S("snake_end", "WATCH IT", "OR WALK AWAY?", "yellow", "Would you *watch* it, or walk *away*? Careful..."),
+ ]},
+ "short3": {"scenes": [
+  S("plate_hook", "LOOK AT", "THIS PLATE", "yellow", "Look *closely* at this *plate* in GTA 6."),
+  S("butterfly", "LIV", "+ A BUTTERFLY", "purple", "It says *Liv*. With a *butterfly* in the middle."),
+  S("carport", "AN OLD BLISTA", "BY A SHACK", "pink", "It's an old *Blista*, parked next to a *shack*."),
+  S("kelly", "IN THE WOODS", "KELLY COUNTY", "green", "Players found it in the *woods*, around South *Kelly County*."),
+  S("trunkshut", "NOW BREAK OPEN", "THE TRUNK", "orange", "Now break open the *trunk*."),
+  S("guitar", "A WHITE", "GUITAR", "yellow", "There's a white electric *guitar*,"),
+  S("phones", "PURPLE", "HEADPHONES", "purple", "purple *headphones*,"),
+  S("disc", "AND A", "LOOSE CD", "blue", "and a loose *CD*."),
+  S("who", "SO WHO", "IS LIV?", "pink", "So who's *Liv*? Fans say it's *Olivia Rodrigo*."),
+  S("licence", "HER FIRST HIT?", "DRIVERS LICENSE", "yellow", "Her first *hit*? *Drivers License*."),
+  S("radio", "AND SHE'S ON", "THE RADIO", "green", "And *Good 4 U* really is on the GTA 6 *radio*."),
+  S("unconf", "ROCKSTAR", "HASN'T SAID", "orange", "But Rockstar hasn't *confirmed* it."),
+  S("plate_end", "TRIBUTE OR", "COINCIDENCE?", "yellow", "So, *tribute* or *coincidence*? Come on..."),
+ ]},
+}
+LONG = {"scenes": []}
