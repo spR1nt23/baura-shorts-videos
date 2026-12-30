@@ -19,3 +19,5 @@
 - 2026-12-29 | long 23:00 | Somerton Man / Tamam Shud (Adelaide, 1948; 2022 Carl Webb iddiası, adli makamca onaylanmadı) — sonraki 2 gün bir Short bu vakanın en çarpıcı anı + "Full story on the channel"
 - 2026-12-30 | short1 20:00 | Somerton Man'in en çarpıcı anı (Tamam Shud kâğıdı → hemşire ve alçı büst; "Full story on the channel")
 - 2026-12-30 | short2 23:45 | SS Baychimo hayalet gemisi (Alaska, 1931 terk; son bildirilen görülme 1969; enkaz bulunamadı)
+- 2026-12-31 | short1 20:00 | Somerton Man'in bavulu ve KEANE adı (sökülen etiketler, turuncu iplik; Webb'in kız kardeşi bir Keane ile evliydi; "Full story on the channel") — 29 Aralık uzun videosunun 2 günlük kuralı tamamlandı
+- 2026-12-31 | short2 23:45 | Bouvet Adası'ndaki sahipsiz tekne (Nisan 1964, HMS Protector; Slava-9 teorisi 1958, kesinleşmedi)
