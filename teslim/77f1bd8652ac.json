@@ -1,0 +1,64 @@
+{
+ "jobId": "77f1bd8652ac",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "scale-atlas/2026-12-31/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-31/short1.mp4",
+   "title": "How Far You Really Traveled in 2026 🌍 #comparison",
+   "description": "You sat on the couch and still covered billions of miles this year. From your own footsteps to the glow of the Big Bang, here is how far 2026 really took you. Where did it take you?\n\nThe numbers (one year): on foot about 860 miles (4,961 steps a day, the average in a Stanford-led phone study of 717,527 people, at 2.5 ft per step). Earth's spin at the equator 9.1 million miles, equal to 19 round trips to the Moon. Around the Sun 584 million miles. Voyager 1, at 17.0 km/s, 333 million miles. Around the galaxy at about 828,000 km/h, 4.5 billion miles. Relative to the cosmic microwave background, at 370 km/s, 7.3 billion miles. Light: 5.9 trillion miles, about 810 times farther.\n\nNote: these distances are our own calculation, speed x one year. Each one is measured against something different, so they do not add up into one total. Voyager 1's speed and Earth's orbital speed are both relative to the Sun. The background-glow figure is the Sun's motion. Estimates of the Sun's galactic speed vary by about 10%. New York to St. Louis is about 870 miles in a straight line.\n\nSources:\n- Althoff et al., Nature (2017) and NIH: worldwide daily steps\n- Healthline (University of Iowa figure): average step length\n- NASA StarChild: Sun's speed and orbit around the Milky Way\n- Wikipedia: Earth's orbit\n- NASA Science: Voyager 1\n- Planck Collaboration 2018 results: Sun's speed relative to the CMB\n- Map: Natural Earth\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "how far did you travel",
+    "2026",
+    "earth orbit",
+    "speed of earth",
+    "voyager 1",
+    "milky way",
+    "big bang",
+    "cosmic microwave background",
+    "speed of light",
+    "new year",
+    "space facts",
+    "to scale",
+    "comparison",
+    "facts"
+   ],
+   "publishAt": "2026-12-31T19:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  },
+  {
+   "path": "scale-atlas/2026-12-31/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2026-12-31/short2.mp4",
+   "title": "These Two Islands Get 2027 a Day Apart 🎆 #comparison",
+   "description": "Two neighbors in the Pacific, less than 100 miles apart, and one reaches 2027 a full day before the other. Follow midnight on its 26-hour trip around the planet. Would you fly over and party twice?\n\nHours after the first midnight: Kiritimati, Kiribati 0 (UTC+14). Samoa +1. Russia +2 to +12, in 11 time zones. China +6, one official time for about 1.4 billion people. London +14. New York +19. American Samoa +25 (UTC-11). Baker Island +26 (UTC-12), uninhabited.\n\nNotes: Apia to Pago Pago is about 77 miles, measured from coordinates. Niue reaches 2027 at the same moment as American Samoa. Big Diomede and Little Diomede are about 2.4 miles apart and 21 hours apart in winter (20 in summer). Kiritimati to Baker Island is about 1,320 miles. World and Russia maps are simplified to whole countries, states or regions; a few regions that use more than one time zone are shown in a single color. Check real flight schedules before you plan a double party.\n\nSources:\n- timeanddate.com: When Year 2027 Starts Around the World; Country with the most time zones\n- Mental Floss: first and last places to celebrate New Year's 2027\n- National Geographic: New Year map, International Date Line\n- National Bureau of Statistics of China: 2025 communique (1,404.89 million)\n- Wikipedia: Diomede Islands; Time in Russia\n- One Mile at a Time: Samoa and American Samoa New Year\n- Coastlines: Natural Earth\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "new year 2027",
+    "time zones",
+    "first country to celebrate new year",
+    "last place to celebrate new year",
+    "kiritimati",
+    "samoa",
+    "american samoa",
+    "baker island",
+    "diomede islands",
+    "international date line",
+    "times square",
+    "new years eve",
+    "comparison",
+    "facts"
+   ],
+   "publishAt": "2026-12-31T23:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  }
+ ]
+}
