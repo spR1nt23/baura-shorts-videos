@@ -1,0 +1,85 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Lost Cat — Part 7 😨 #scarystories #horror",
+ "series": "Lost Cat",
+ "episode": 7,
+ "total": 12,
+ "next": "TONIGHT",
+ "hook_svg": "ep07-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep07-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "He was never the one who was LOST."
+  },
+  {
+   "svg_file": "ep07-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "New Year's Eve. I put Biscuit outside, and I LOCKED the door."
+  },
+  {
+   "svg_file": "ep07-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "He didn't cry. He just walked away, down the middle of the lane. So I FOLLOWED."
+  },
+  {
+   "svg_file": "ep07-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Under the very last streetlight, he sat down. And he waited for ME."
+  },
+  {
+   "svg_file": "ep07-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Rule three. Never follow the cat past the last STREETLIGHT."
+  },
+  {
+   "svg_file": "ep07-s6.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I took one step. Then the dark behind him LEANED closer. So I ran home."
+  },
+  {
+   "svg_file": "ep07-s7.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "Eleven at night. Something scratched at my DOOR."
+  },
+  {
+   "svg_file": "ep07-s8.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Biscuit was back. And he had dropped something on the mat. An old FLASHLIGHT."
+  },
+  {
+   "svg_file": "ep07-s9.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "There was a name scratched into the metal. CASS."
+  },
+  {
+   "svg_file": "ep07-s10.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "Thirty years in the dark. And the flashlight was still ON."
+  }
+ ]
+}

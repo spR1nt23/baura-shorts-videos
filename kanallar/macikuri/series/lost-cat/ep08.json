@@ -1,0 +1,88 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Lost Cat — Part 8 😨 #scarystories #horror",
+ "series": "Lost Cat",
+ "episode": 8,
+ "total": 12,
+ "hook_svg": "ep08-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep08-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "The flashlight was still ON."
+  },
+  {
+   "svg_file": "ep08-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "One minute to midnight. Biscuit was staring down the lane. His fur stood UP."
+  },
+  {
+   "svg_file": "ep08-s3.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Then the first FIREWORK went off. And in the flash, I saw it. At the far end of the street."
+  },
+  {
+   "svg_file": "ep08-s4.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Then, dark. Even the flashlight DIED."
+  },
+  {
+   "svg_file": "ep08-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Another flash. One pole CLOSER."
+  },
+  {
+   "svg_file": "ep08-s6.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Dark again."
+  },
+  {
+   "svg_file": "ep08-s7.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "Another flash. It was right in FRONT of me."
+  },
+  {
+   "svg_file": "ep08-s8.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "I couldn't move. But Biscuit stepped between us. And he HISSED."
+  },
+  {
+   "svg_file": "ep08-s9.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "And the tall thing STOPPED. Its hands were shaking. It wasn't hunting the cat. It was AFRAID of him."
+  },
+  {
+   "svg_file": "ep08-s10.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "In the last flash, it bent down to my face."
+  },
+  {
+   "svg_file": "ep08-s11.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "And it was wearing a COLLAR."
+  }
+ ]
+}
