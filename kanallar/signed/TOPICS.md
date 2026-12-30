@@ -26,3 +26,6 @@
 - 2026-12-30 short1: Marcus Rashford–Bayern (27 Ara Forest maçında 756 gün sonra ilk United golü; Kane Mart'a kadar yok; Bayern kiralık, United satış istiyor; Pochettino "not on the table"; resmî bir şey yok)
 - 2026-12-30 short2: Roberto Fernández (Espanyol) serbest kalma bedeli 15 Ocak'ta artıyor (rapor: €35M → ~€40M; İngiliz kulüpleri + Barcelona için €5M fazla; Everton ve Tottenham hazır; resmî değil)
 - 2026-12-30 short3: Şampiyon Knicks 16-16 (12-6 başlangıç, sonra 4-10); Leon Rose takas telefonlarında (Windhorst), yıldızlar hariç ilk beş konuşulur, yedek pivot ihtiyacı
+- 2026-12-31 short1: Lamine Yamal–Mendes "impossible to leave Barcelona" (Globe Soccer Awards, Dubai, 28 Ara 2026; €1BN bedel, sözleşme 2031; PSG €250M iddiası/yalanlaması; Marcos López 2028-29 raporu)
+- 2026-12-31 short2: Amad Diallo Man United'dan ayrılabilir (BBC: Ocak satışına açık; 27 Ara'ya kadar 5 maçta 3 dk; PSG/Milan/Atletico sordu, ~£50M raporu; Oca 2025 Southampton hat-trick'i; resmî teklif yok)
+- 2026-12-31 short3: Warriors–Wizards takası (Draymond Green + Porzingis + Moody + korumasız 2032 1. tur ↔ Anthony Davis; ESPN 29 Ara 2026, resmî açıklama henüz yoktu, 3-4 takıma genişleyebilir)

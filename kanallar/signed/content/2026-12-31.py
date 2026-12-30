@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""SIGNED 2026-12-31: 3 Short'un sahneleri + metinleri -> spec json.  usage: 2026-12-31.py <out dir>
+Çizim yardımcıları 2026-12-30.py (ve onun üzerinden 2026-12-29.py) dosyasından gelir."""
+import importlib.util, json, math, os, sys
+sys.dont_write_bytecode = True
+_s = importlib.util.spec_from_file_location('kit30', os.path.join(os.path.dirname(os.path.abspath(__file__)), '2026-12-30.py'))
+kit = importlib.util.module_from_spec(_s); _s.loader.exec_module(kit)
+for _n in 'T R C L P G page shirt vest ball bball man STAND goal stamp cal card bub Y W INK RED GRN SK SK2 arrow rays striker cheer ptag trophy handset'.split(): globals()[_n] = getattr(kit, _n)
+
+BL, BL2, GA = '#23408f', '#0a1230', '#8a1f3d'     # Barça mavi / nar
+MU, MU2 = '#b5121f', '#25040a'
+GS, GS2, GD = '#1b3f9c', '#07153a', '#ffc72c'     # Warriors
+WZ, WZ2 = '#c21f3a', '#0c1f45'                    # Wizards
+SUIT = '#1a1d2b'
+def barca(name, num):    # vertical blue/garnet stripes
+    s = shirt(BL, Y, '', '') + ''.join(R(x, 72, 54, 544, GA, 0) for x in (-160, -54, 52)) 
+    return s + T(0, 215, 100, name, W, mw=350, stroke=INK) + T(0, 530, 330, num, Y, mw=330, stroke=INK)
+def agent(x, y, k, arms=((-110, -110), (-100, -10)), arms2=((130, -170), (190, -270))): return man(x, y, k, SUIT, SUIT, SK, [arms, arms2], STAND[1], sock=SUIT) + G(L([(-32, 0), (-40, 130), (-44, 236)], SUIT, 66) + L([(32, 0), (40, 130), (44, 236)], SUIT, 66) + P('M-22 -228 L0 -120 L22 -228z', W) + P('M-9 -222 h18 l6 90 l-15 22 l-15 -22z', GA), x, y, k)
+def podium(x, y): return P(f'M{x-150} {y} h300 l-34 300 h-232z', '#8a5a2c', INK, 8) + R(x-170, y-34, 340, 44, '#c98a4b', 10) + L([(x+60, y-34), (x+40, y-120)], INK, 10) + C(x+38, y-130, 20, INK)
+def cup(x, y): return L([(x-85, y-90), (x-150, y-60), (x-120, y+40), (x-40, y+70)], '#dfe5f0', 22) + L([(x+85, y-90), (x+150, y-60), (x+120, y+40), (x+40, y+70)], '#dfe5f0', 22) + P(f'M{x-95} {y-130} H{x+95} Q{x+100} {y+60} {x+30} {y+110} V{y+170} H{x+70} V{y+205} H{x-70} V{y+170} H{x-30} V{y+110} Q{x-100} {y+60} {x-95} {y-130}z', '#dfe5f0', '#8893ab', 8)
+def crowd(y): return ''.join(C(40+i*77, y+(i % 2)*26, 44, ['#0d1836', '#142250'][i % 2]) for i in range(14))
+def bar(y, w, col, lab, val, c=INK): return R(130, y, w, 150, col, 16) + T(165, y+105, 90, lab, c, 'start', w-60) + T(130, y-24, 92, val, W, 'start')
+
+S = {}
+S['short1'] = [
+ ("Barcelona will NEVER sell this nineteen-year-old.", page(T(540, 340, 190, 'NEVER FOR SALE', Y) + G(barca('YAMAL', '10'), 540, 440, 1.1) + stamp(560, 1130, 'NOT FOR SALE', RED, .95, -7), BL, BL2, 'rays'), 'in'),
+ ("Says who? His own AGENT.", page(T(540, 340, 150, 'WHO SAID IT?') + bub(480, 420, 480, 280, W, 1) + T(720, 535, 100, 'NEVER', INK) + T(720, 650, 100, 'SELL HIM', INK) + agent(290, 980, 1.0) + T(740, 1130, 170, 'AGENT', Y, mw=360), '#4a1930', '#12060d', 'diag'), 'out'),
+ ("Jorge MENDES, in Dubai, on December 28.", page(T(540, 340, 130, 'GLOBE SOCCER AWARDS') + T(540, 460, 110, 'DUBAI, DECEMBER 28', Y) + P('M690 1230 V760 L730 640 L745 520 L760 640 L800 760 V1230z', '#c9a24a', o=.55) + ''.join(R(x, 1230-h, 90, h, '#c9a24a', 4, o=.35) for x, h in ((560, 260), (830, 340), (950, 220), (80, 300), (190, 200))) + agent(400, 920, .92) + podium(400, 950) + crowd(1215), '#3a2a6a', '#0f0a22', 'none'), 'in'),
+ ("Could Lamine Yamal leave? IMPOSSIBLE, he said.", page(T(540, 340, 130, 'COULD HE LEAVE?') + R(350, 470, 380, 700, '#6d4523', 14, INK, 12) + R(390, 510, 300, 280, '#855630', 8) + R(390, 830, 300, 300, '#855630', 8) + C(690, 820, 20, Y, INK, 5) + L([(290, 560), (790, 1080)], '#c5ccda', 44) + L([(790, 560), (290, 1080)], '#c5ccda', 44) + C(540, 820, 105, Y, INK, 12) + C(540, 800, 24, INK) + R(528, 805, 24, 66, INK, 6) + stamp(540, 1130, 'IMPOSSIBLE', RED, .95, -5), BL, BL2, 'diag'), 'in'),
+ ("Fifteen GOALS in nineteen games tells you why.", page(T(540, 340, 130, '19 GAMES, 2026-27') + T(540, 760, 480, '15', Y) + T(540, 880, 120, 'GOALS') + ''.join(ball(190+(i % 8)*100, 985+(i//8)*110, 42) for i in range(15)), GA, '#1c0610'), 'out'),
+ ("His release clause? One BILLION euros.", page(T(540, 340, 140, 'RELEASE CLAUSE') + T(540, 700, 380, '€1BN', Y) + ''.join(R(150+c*200, 1190-r*50, 180, 44, GRN, 8, '#0c5b33', 6) + C(240+c*200, 1212-r*50, 14, '#0c5b33') for c, n in enumerate((6, 8, 7, 9)) for r in range(n)), '#0f5a3a', '#04201a', 'rays'), 'in'),
+ ("Barca's president says PSG once bid 250 million. PSG DENIED it.", page(T(540, 340, 130, 'THE €250M STORY') + bub(110, 440, 420, 300, GA) + T(320, 550, 84, 'LAPORTA') + T(320, 680, 110, 'THEY BID!', Y, mw=360) + bub(550, 610, 420, 300, '#16336e', -1) + T(760, 720, 84, 'PSG') + T(760, 850, 110, "WE DIDN'T!", Y, mw=360) + agent(300, 1120, .55) + agent(800, 1160, .46), '#33364a', '#0c0d15', 'diag'), 'in'),
+ ("But one Spanish journalist sees a CATCH.", page(T(540, 340, 170, 'THE CATCH', Y) + R(250, 470, 580, 740, '#f3ecd9', 14, INK, 10) + T(540, 590, 100, 'REPORT', INK) + ''.join(R(310, 640+i*50, 460-(i % 3)*70, 18, '#b9ae92', 9) for i in range(10)) + C(640, 900, 150, '#cfe4ff', INK, 22, .85) + L([(750, 1010), (880, 1150)], INK, 46) + T(640, 965, 200, '?', RED), '#5a1530', '#17060d', 'rays'), 'in'),
+ ("By 2028-29, he might want out, without a big RAISE and a shot at Europe.", page(T(540, 340, 120, 'BY 2028-29, HE COULD WANT') + R(130, 450, 390, 560, GRN, 36, W, 8) + T(325, 800, 360, '€', INK) + T(325, 950, 96, 'BIG RAISE', INK, mw=340) + R(560, 450, 390, 560, INK, 36, W, 8) + cup(755, 640) + T(755, 950, 96, 'EUROPE', Y, mw=340) + T(540, 1160, 100, 'JOURNALIST MARCOS LOPEZ', W), BL, BL2, 'diag'), 'out'),
+ ("And fans have heard forever before. MESSI left in 2021.", page(T(540, 340, 130, 'FOREVER, UNTIL 2021') + G(barca('MESSI', '10'), 400, 480, .9) + arrow(690, 960, 760) + T(820, 940, 150, 'PARIS', W, mw=300) + T(540, 1190, 120, 'AUGUST 2021', Y), '#3a3f52', '#0c0e16'), 'in'),
+ ("So, one club for LIFE? Yes, or no?", page(T(540, 340, 170, 'ONE CLUB FOR LIFE?', Y) + G(barca('YAMAL', '10'), 540, 430, .92) + R(120, 1080, 390, 150, GRN, 40, W, 8) + T(315, 1195, 120, 'YES', INK) + R(570, 1080, 390, 150, RED, 40, W, 8) + T(765, 1195, 120, 'NO', W), BL, BL2, 'rays'), 'in'),
+]
+
+def bench(x, y, w=820): return R(x, y, w, 44, '#d8dde8', 12) + R(x, y-160, w, 60, '#aeb8cc', 12) + ''.join(R(a, y+44, 26, 170, '#8893ab', 4) for a in (x+40, x+w-66))
+SIT = ([((-105, -120), (-40, -40)), ((105, -120), (50, -40))], [((-70, 30), (-74, 170)), ((70, 30), (74, 170))])
+def city(x, y, col, n1, n2=''): return C(x, y, 145, col, W, 10) + T(x, y+(34 if not n2 else 0), 100, n1, W, mw=240) + (T(x, y+80, 70, n2, W, mw=220) if n2 else '')
+S['short2'] = [
+ ("Twelve minutes. Three GOALS.", page(T(540, 350, 220, '12 MINUTES', Y) + goal(130, 480, 820, 760) + cheer(400, 960, 1.05) + ''.join(ball(x, y, 62) for x, y in ((700, 700), (830, 900), (690, 1110))), MU, MU2), 'in'),
+ ("Now? THREE minutes, in five games.", page(T(540, 340, 130, 'FIVE UNITED GAMES') + T(540, 720, 420, "3 MIN", RED) + R(130, 850, 820, 130, '#5a6684', 16, W, 6) + R(130, 850, 10, 130, RED, 0) + L([(135, 1000), (135, 1050), (190, 1050)], RED, 10) + T(210, 1080, 96, '3 PLAYED, OUT OF 450', W, 'start', 740) + T(540, 1190, 90, 'GAMES UP TO DECEMBER 27'), '#2a2f45', '#0b0d16', 'diag'), 'out'),
+ ("Man United are reportedly open to selling AMAD Diallo.", page(T(540, 340, 150, 'AMAD DIALLO') + G(shirt('#d81e2e', INK, 'AMAD', '16'), 335, 450, .86) + R(690, 520, 270, 700, '#1a0508', 10, W, 14) + P('M690 520 L800 590 V1290 L690 1220z', '#c98a4b') + R(700, 410, 250, 84, GRN, 12) + T(825, 480, 84, 'EXIT', INK), MU, MU2, 'diag'), 'in'),
+ ("January 2025, against Southampton. He scores all THREE after minute eighty.", page(R(130, 240, 820, 230, INK, 30, Y, 8) + T(540, 335, 84, 'MAN UTD 3 - 1 SOUTHAMPTON', W, mw=740) + T(540, 440, 90, 'JANUARY 16, 2025', Y) + L([(150, 900), (930, 900)], W, 16) + T(180, 1010, 80, "80'", W) + T(910, 1010, 80, "95'", W) + ''.join(ball(x, 900, 56) + L([(x, 830), (x, yy+20)], Y, 8, .8) + T(x, yy, 120, l, Y) for x, yy, l in ((258, 740, "82'"), (670, 740, "90'"), (878, 610, "90+4'"))) + T(540, 1180, 120, 'AMAD, AMAD, AMAD'), MU, MU2), 'out'),
+ ("A week earlier, he'd SIGNED until 2030.", page(T(540, 340, 130, 'NEW CONTRACT') + R(230, 430, 620, 800, W, 20) + T(540, 550, 100, 'AMAD DIALLO', INK) + ''.join(R(300, 600+i*48, 480-(i % 3)*70, 18, '#c3cad8', 9) for i in range(4)) + T(540, 1010, 280, '2030', '#c01a29', mw=520) + L([(330, 1130), (400, 1070), (420, 1150), (500, 1080), (540, 1140), (640, 1100), (740, 1120)], '#12358f', 12) + stamp(660, 780, 'SIGNED', RED, .7, -8), '#d0303c', MU2, 'rays'), 'in'),
+ ("Under Pochettino, he STARTED three of the first four.", page(T(540, 340, 130, "POCHETTINO'S FIRST 4") + T(540, 640, 300, '3 STARTS', GRN) + striker(540, 1040, .85) + ball(790, 1190, 50), MU, MU2), 'out'),
+ ("Then came the BENCH.", page(T(540, 340, 190, 'THE BENCH', Y) + P('M90 720 Q540 580 990 720 L990 760 Q540 620 90 760z', '#8fb4ff', o=.6) + bench(130, 1040) + man(540, 1040, 1.0, '#d81e2e', W, SK2, *SIT, sock=INK), '#2a2f45', '#0b0d16'), 'in'),
+ ("PSG, Milan and Atletico have reportedly ASKED about him.", page(T(540, 340, 130, 'JANUARY ENQUIRIES') + L([(300, 570), (520, 960)], Y, 14, .9, '30 24') + L([(790, 570), (560, 960)], Y, 14, .9, '30 24') + L([(540, 780), (540, 960)], Y, 14, .9, '30 24') + city(270, 570, '#16336e', 'PSG') + city(810, 570, '#a3121f', 'ATLETICO') + city(540, 680, INK, 'MILAN') + G(shirt('#d81e2e', INK, 'AMAD', '16'), 540, 900, .5), '#4a1930', '#12060d', 'diag'), 'in'),
+ ("Milan's coach? Ruben AMORIM. His boss that night.", page(T(540, 340, 130, 'REUNION IN MILAN?') + agent(320, 880, .95) + T(320, 1230, 90, 'AMORIM', Y) + cheer(760, 890, .85) + T(760, 1230, 90, 'AMAD', Y) + C(540, 520, 84, W) + T(540, 560, 120, '3-1', INK, mw=140), '#7a0f1c', '#0a0507', 'diag'), 'out'),
+ ("Reported price? Around 50 MILLION pounds. No confirmed offer yet.", page(T(540, 340, 130, 'REPORTED PRICE') + ptag(540, 640, 1.2, '£50M', Y, -4) + R(200, 900, 680, 260, W, 20) + L([(210, 910), (540, 1060), (870, 910)], '#aeb8cc', 14) + T(540, 1135, 84, 'OFFERS CONFIRMED: 0', '#c01a29', mw=600), MU, MU2, 'rays'), 'in'),
+ ("So, Paris, Milan, Madrid, or STAY?", page(T(540, 340, 170, 'WHERE NEXT?', Y) + ''.join(R(140, y, 800, 170, c, 40, W, 8) + T(540, y+128, 130, n, k) for y, c, n, k in ((430, '#16336e', 'PARIS', W), (630, INK, 'MILAN', W), (830, '#a3121f', 'MADRID', W), (1030, Y, 'STAY', INK))), MU, MU2, 'diag'), 'in'),
+]
+
+def wv(name, num, col=GS, tr=GD): return vest(col, tr, name, num)
+def hooper(x, y, k, top=GS, sk=SK2): return man(x, y, k, top, top, sk, [((-110, -120), (-80, -10)), ((140, -270), (190, -390))], [((-70, 120), (-110, 250)), ((80, 110), (90, 250))], sock=W)
+S['short3'] = [
+ ("Golden State is trading DRAYMOND Green.", page(T(540, 340, 180, 'DRAYMOND, TRADED', Y) + G(wv('GREEN', '23'), 540, 430, 1.08) + stamp(560, 1080, 'TRADED', RED, 1.2, -9), GS, GS2, 'rays'), 'in'),
+ ("For Anthony DAVIS.", page(T(540, 340, 150, 'COMING BACK') + hooper(340, 990, 1.05) + bball(550, 550, 62) + T(770, 760, 170, 'DAVIS', Y, mw=380) + T(770, 890, 100, '10-TIME', W) + T(770, 990, 100, 'ALL-STAR', W), GS, GS2, 'court'), 'out'),
+ ("Porzingis, Moody, and an unprotected 2032 FIRST go too, per ESPN.", page(T(540, 330, 130, 'WARRIORS SEND') + ''.join(G(wv(n, ''), x, 400, .5) + arrow(x-50, x+60, 640, RED, 16) for n, x in (('GREEN', 230), ('PORZINGIS', 540), ('MOODY', 850))) + R(230, 780, 620, 130, Y, 20, INK, 8) + T(540, 875, 92, '2032 FIRST-ROUND PICK', INK, mw=570) + T(540, 1030, 110, 'WARRIORS GET') + R(230, 1070, 620, 150, WZ, 20, W, 8) + T(540, 1185, 120, 'ANTHONY DAVIS', W, mw=560), '#2a2f45', '#0b0d16', 'diag'), 'in'),
+ ("Fifteen seasons. Four TITLES. One team.", page(T(540, 340, 130, 'GREEN IN GOLDEN STATE') + ''.join(trophy(x, 640, .72) + T(x, 890, 96, y, W) for x, y in ((195, '2015'), (425, '2017'), (655, '2018'), (885, '2022'))) + T(540, 1130, 200, '15 SEASONS', Y), GS, GS2, 'rays'), 'out'),
+ ("Why now? The Warriors were sixteen and SEVENTEEN.", page(T(540, 340, 130, 'WHEN THE DEAL BROKE') + T(540, 720, 360, '16-17', Y) + ''.join(C(160+(i % 11)*76, 830+(i//11)*88, 31, GRN if i < 16 else RED, W, 5) for i in range(33)) + T(540, 1190, 100, '11TH IN THE WEST'), '#4a1530', '#13050d', 'diag'), 'in'),
+ ("And Steph Curry is thirty-EIGHT.", page(T(540, 340, 150, 'THE CLOCK') + G(wv('CURRY', '30'), 340, 470, .9) + P('M640 520 H940 L820 790 L940 1060 H640 L760 790z', '#dfe5f0', W, 14) + P('M730 660 H850 L790 780z', GD) + P('M680 1040 Q790 890 900 1040z', GD) + L([(790, 780), (790, 960)], GD, 10) + R(620, 490, 340, 44, '#8a5a2c', 10) + R(620, 1050, 340, 44, '#8a5a2c', 10) + T(540, 1205, 110, '38 YEARS OLD', Y), GS, GS2, 'court'), 'out'),
+ ("Davis brings twenty-four points and eleven REBOUNDS.", page(T(540, 340, 130, 'DAVIS THIS SEASON') + card(310, 460, 390, 420, 'POINTS', '24.2', Y, INK) + card(770, 460, 390, 420, 'REBOUNDS', '11.3', Y, INK) + bball(540, 1060, 130) + T(200, 1080, 100, '27', W) + T(200, 1170, 80, 'GAMES') + T(880, 1080, 100, '1.6', W) + T(880, 1170, 80, 'BLOCKS'), WZ, WZ2, 'diag'), 'in'),
+ ("They wanted him last summer. Washington reportedly said NO.", page(T(540, 340, 130, 'LAST SUMMER') + G(handset(0, 0, .72), 290, 640, 1, -12) + bub(500, 450, 460, 380, W, -1) + T(730, 730, 280, 'NO.', RED) + T(540, 1120, 130, 'WASHINGTON', W) + T(540, 1220, 84, "WASN'T LISTENING TO OFFERS", Y), WZ, WZ2, 'rays'), 'in'),
+ ("LeBron was a target too. He chose PHILADELPHIA.", page(T(540, 340, 150, 'LEBRON LAST SUMMER') + C(230, 800, 140, GS, GD, 12) + T(230, 835, 90, 'WARRIORS', W, mw=230) + L([(400, 740), (680, 740)], '#8893ab', 20, 1, '36 30') + L([(490, 690), (590, 790)], RED, 26) + L([(590, 690), (490, 790)], RED, 26) + C(840, 800, 150, '#1f5fc4', RED, 12) + T(840, 835, 90, 'PHILLY', W, mw=240) + T(840, 1080, 130, 'LEBRON', Y, mw=320), '#33364a', '#0c0d15', 'court'), 'out'),
+ ("The risk? When that pick lands, Curry will be forty-FOUR.", page(T(540, 340, 130, 'THE BILL COMES LATER') + cal(320, 700, .95, 'JUNE', '2032') + arrow(560, 700, 700) + G(wv('CURRY', '30'), 850, 490, .52) + T(850, 930, 110, 'AGE 44', Y, mw=230) + R(200, 1010, 680, 190, INK, 26, RED, 10) + T(540, 1140, 110, 'PICK: UNPROTECTED', RED, mw=620), '#5a1530', '#17060d', 'diag'), 'in'),
+ ("And Green could still be moved AGAIN.", page(T(540, 340, 130, "WHERE DOES GREEN LAND?") + G(wv('GREEN', '?'), 540, 480, .75) + arrow(330, 130, 760, Y, 22) + arrow(750, 950, 760, Y, 22) + ''.join(C(x, 1090, 90, c, W, 8) + T(x, 1130, 120, t, W) for x, c, t in ((250, WZ, 'DC'), (540, '#5a6684', '?'), (830, '#5a6684', '?'))), GS, GS2, 'rays'), 'out'),
+ ("So who won this? Golden State, or WASHINGTON?", page(T(540, 340, 180, 'WHO WON?', Y) + G(wv('DAVIS', ''), 300, 450, .82) + G(vest(WZ, W, 'GREEN', ''), 780, 450, .82) + bball(540, 700, 70) + T(300, 860, 130, 'AD', GD) + T(780, 860, 130, '+3', W) + R(110, 1070, 400, 150, GD, 40, W, 8) + T(310, 1180, 100, 'WARRIORS', INK) + R(570, 1070, 400, 150, WZ, 40, W, 8) + T(770, 1180, 100, 'WIZARDS', W), '#2a2f45', '#0b0d16', 'court'), 'in'),
+]
+if __name__ == '__main__':
+    out = sys.argv[1]; os.makedirs(out, exist_ok=True)
+    for k, sc in S.items():
+        json.dump({'format': 'short', 'style': 'clean', 'accent': '#ffd23f', 'voice': 'am_michael', 'speed': 1.03,
+                   'scenes': [{'svg': s, 'vo': v, 'move': m} for v, s, m in sc]}, open(f'{out}/{k}.json', 'w'), ensure_ascii=False)
+        for i, (v, s, m) in enumerate(sc): open(f'{out}/{k}_{i:02d}.svg', 'w').write(s)
