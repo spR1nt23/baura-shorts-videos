@@ -1,0 +1,82 @@
+{
+ "format": "short",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "title": "Lost Cat — Part 10 😨 #scarystories #horror",
+ "series": "Lost Cat",
+ "episode": 10,
+ "total": 12,
+ "hook_svg": "ep10-hook.svg",
+ "scenes": [
+  {
+   "svg_file": "ep10-s1.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "If found, return to BISCUIT."
+  },
+  {
+   "svg_file": "ep10-s2.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The monster on my street was the missing GIRL."
+  },
+  {
+   "svg_file": "ep10-s3.svg",
+   "move": "in",
+   "fx": [
+    "shake"
+   ],
+   "vo": "She tried to speak. All that came out was a BELL."
+  },
+  {
+   "svg_file": "ep10-s4.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "So she tore a poster off her coat, and WROTE on the back."
+  },
+  {
+   "svg_file": "ep10-s5.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "He isn't lost. He picks someone LONELY."
+  },
+  {
+   "svg_file": "ep10-s6.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "Mom works nights. My house is always EMPTY."
+  },
+  {
+   "svg_file": "ep10-s7.svg",
+   "move": "in",
+   "fx": [
+    "flicker"
+   ],
+   "vo": "You get taller. You forget your name. Then you look for him FOREVER."
+  },
+  {
+   "svg_file": "ep10-s8.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "The posters are a WARNING."
+  },
+  {
+   "svg_file": "ep10-s9.svg",
+   "move": "in",
+   "fx": [],
+   "vo": "I should have run. But Biscuit was already in my arms. Purring. So WARM."
+  },
+  {
+   "svg_file": "ep10-s10.svg",
+   "move": "in",
+   "fx": [
+    "red"
+   ],
+   "vo": "I looked down. The sleeves of my jacket were suddenly too SHORT."
+  }
+ ]
+}
