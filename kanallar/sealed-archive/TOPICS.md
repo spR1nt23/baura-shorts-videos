@@ -21,3 +21,6 @@
 - 2026-12-30 | short2 23:45 | SS Baychimo hayalet gemisi (Alaska, 1931 terk; son bildirilen görülme 1969; enkaz bulunamadı)
 - 2026-12-31 | short1 20:00 | Somerton Man'in bavulu ve KEANE adı (sökülen etiketler, turuncu iplik; Webb'in kız kardeşi bir Keane ile evliydi; "Full story on the channel") — 29 Aralık uzun videosunun 2 günlük kuralı tamamlandı
 - 2026-12-31 | short2 23:45 | Bouvet Adası'ndaki sahipsiz tekne (Nisan 1964, HMS Protector; Slava-9 teorisi 1958, kesinleşmedi)
+- 2027-01-01 | short1 20:00 | Agatha Christie'nin 11 günlük kaybı (Aralık 1926; Newlands Corner, Harrogate, "Neele" kaydı)
+- 2027-01-01 | short2 23:45 | Vela olayı (22 Eylül 1979 çift parlama; 41 önceki test, meteoroid paneli, koyun tiroidlerinde iyot-131)
+- 2027-01-01 | long 23:00 | Carroll A. Deering hayalet gemisi (Diamond Shoals, 1921; sahte şişe notu, 23 Ocak el yazısı, balyoz) — sonraki 2 gün (2–3 Ocak) bir Short bu vakanın en çarpıcı anı + "Full story on the channel"
