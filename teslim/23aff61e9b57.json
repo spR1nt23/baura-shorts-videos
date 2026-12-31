@@ -1,0 +1,64 @@
+{
+ "jobId": "23aff61e9b57",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "scale-atlas/2027-01-01/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2027-01-01/short1.mp4",
+   "title": "What If Jupiter Replaced the Moon? 🪐 #comparison",
+   "description": "What if Jupiter hung where the Moon is? We swapped in Mars, Venus, Neptune, Jupiter, Saturn and even the Sun, all at the Moon's real distance, and drew how wide each one would look in the sky. Which one would you pick?\n\nApparent width at 384,400 km (238,900 miles): Moon 0.52 degrees. Mars 1.0 (about 2 Moons). Venus 1.8 (3.5 Moons). Neptune 7.3 (14 Moons). Jupiter 21 (40 Moons). Saturn's main rings 42 (80 Moons). The Sun's radius is about 695,700 km, larger than the distance to the Moon, so Earth would be inside it.\n\nNotes: these are our own calculations from published radii, measured from Earth's center. The 37-hour lap is our calculation for Earth on a circular orbit around Jupiter at the Moon's distance; Jupiter's real moon Io orbits a little farther out, at about 421,700 km, in 42.5 hours. Saturn's ring tilt is an illustration. Houses are not to scale. Pinky (about 1 degree) and fist (about 10 degrees) at arm's length are rough guides.\n\nSources:\n- NASA/JPL Solar System Dynamics: Planetary Physical Parameters\n- NASA PDS Ring-Moon Systems Node: Saturn's rings\n- NASA Science: Io facts; Nine Planets: Io\n- EarthSky and timeanddate.com: measuring the sky with your hand\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "what if jupiter replaced the moon",
+    "planets instead of the moon",
+    "jupiter",
+    "saturn rings",
+    "moon",
+    "neptune",
+    "venus",
+    "mars",
+    "sun",
+    "night sky",
+    "space facts",
+    "to scale",
+    "size comparison",
+    "facts"
+   ],
+   "publishAt": "2027-01-01T19:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  },
+  {
+   "path": "scale-atlas/2027-01-01/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2027-01-01/short2.mp4",
+   "title": "Biggest Egg Ever: Dinosaur or Bird? 🥚 #comparison",
+   "description": "Who laid the biggest egg ever, a dinosaur or a bird? From a hummingbird egg lighter than a paper clip to one that held as much as about 150 chicken eggs, all drawn to scale. How many friends could you feed with one omelet?\n\nThe numbers (length): vervain hummingbird under 1 cm (0.365 g). Chicken about 5.7 cm (typical). Ostrich about 15 cm. Titanosaur eggs from Auca Mahuevo, Argentina, 12 to 14 cm. Beibeilong, China, up to about 45 cm. Elephant bird, Madagascar, up to 33 cm and 8.5 liters (Guinness World Records).\n\nNotes: \"biggest\" here means volume. Some dinosaur eggs are longer than an elephant bird's, but they are narrow and hold less. The Auca Mahuevo eggs were laid by titanosaurs whose exact species is unknown, not by Patagotitan, and other eggs attributed to titanosaurs are larger (about 16 to 24 cm). Patagotitan length estimates run from about 31 to 37.5 m. Estimates for the elephant bird egg range from about 120 to 180 chicken eggs. Egg colors and spots are illustrative.\n\nSources:\n- Guinness World Records: largest bird egg ever; largest bird ever; smallest bird egg\n- Queensland Museum: What animal laid this enormous egg?\n- Denver Museum of Nature & Science: elephant bird eggs\n- Pu et al., Nature Communications (2017): Beibeilong\n- Paleobiology (2008): titanosaur egg from Auca Mahuevo\n- Natural History Museum, London: Patagotitan\n- Wikipedia: Ostrich egg; Patagotitan\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "biggest egg ever",
+    "elephant bird",
+    "dinosaur eggs",
+    "ostrich egg",
+    "titanosaur",
+    "patagotitan",
+    "beibeilong",
+    "hummingbird egg",
+    "madagascar",
+    "extinct animals",
+    "animal facts",
+    "to scale",
+    "size comparison",
+    "facts"
+   ],
+   "publishAt": "2027-01-01T23:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  }
+ ]
+}
