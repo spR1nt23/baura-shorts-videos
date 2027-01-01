@@ -24,3 +24,5 @@
 - 2027-01-01 | short1 20:00 | Agatha Christie'nin 11 günlük kaybı (Aralık 1926; Newlands Corner, Harrogate, "Neele" kaydı)
 - 2027-01-01 | short2 23:45 | Vela olayı (22 Eylül 1979 çift parlama; 41 önceki test, meteoroid paneli, koyun tiroidlerinde iyot-131)
 - 2027-01-01 | long 23:00 | Carroll A. Deering hayalet gemisi (Diamond Shoals, 1921; sahte şişe notu, 23 Ocak el yazısı, balyoz) — sonraki 2 gün (2–3 Ocak) bir Short bu vakanın en çarpıcı anı + "Full story on the channel"
+- 2027-01-02 | short1 20:00 | Carroll A. Deering'in en çarpıcı anı: haritadaki el yazısı 23 Ocak'tan sonra değişiyor (ocakta yemek, kırık dümen; "Full story on the channel") — 3 Ocak'ta bir Short daha aynı vakadan olmalı (kullanılmayan açı: sahte şişe notu / C. C. Gray)
+- 2027-01-02 | short2 23:45 | Greenbrier sığınağı / Project Greek Island (Batı Virginia; 1959–1992, otelin altında Kongre için gizli sığınak)
