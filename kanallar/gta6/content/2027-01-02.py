@@ -1,0 +1,46 @@
+# Vice City Daily - 2027-01-02.  scene: (draw fn, title line1, line2, accent, vo) ; çizimler: gart_0102.py
+def S(fn, a, b, acc, vo, hold=0): return {"type": "g", "fn": fn, "t": (a, b), "acc": acc, "vo": vo, "hold": hold}
+SHORTS = {
+ "short1": {"scenes": [
+  S("old_hook", "THIS OLD MAN", "SAYS HE'S YOU", "pink", "This *old man* in GTA 6 says he's... *you*."),
+  S("old_gas", "PORT GELLHORN", "EAGER BEAVER GAS", "yellow", "Go to *Port Gellhorn*, by the *Eager Beaver* gas station."),
+  S("old_wait", "SIT IN A CAR", "AND WAIT", "blue", "Players say, get in a *car*, and just *wait*."),
+  S("old_random", "NOTHING?", "COME BACK LATER", "orange", "Nothing? Leave, and come *back*. It's totally *random*."),
+  S("old_drag", "THEN SOMEONE", "DRAGS YOU OUT", "pink", "Then somebody *drags* you out of the car."),
+  S("old_face", "GREY HAIR", "JASON'S FACE", "yellow", "Grey hair, khaki shorts, and *Jason's* face."),
+  S("old_yell", "HE WANTS", "HIS FACE BACK", "pink", "He yells, *you are me*. And he wants his *face* back."),
+  S("old_lucia", "OLD LUCIA", "HAS A KNIFE", "purple", "Playing as *Lucia*? You get an old *Lucia*. With a *knife*."),
+  S("old_reward", "WIN THE FIGHT", "GET ADRENALINE", "green", "Win the fight, and you can grab an *adrenaline* shot."),
+  S("old_clones", "SOME FANS SAY", "CLONES", "blue", "So who *are* they? Some fans say, failed *clones*."),
+  S("old_leak", "OTHERS SAY", "A LEAK JOKE", "orange", "Others think it's a joke about the *2022 leak*."),
+  S("old_end", "CLONE OR JOKE?", "YOU DECIDE", "pink", "Rockstar hasn't said a *word*. So, *clone*, or *joke*? Because..."),
+ ]},
+ "short2": {"scenes": [
+  S("scam_hook", "WHO KEEPS", "CALLING LUCIA?", "pink", "Who keeps *spam calling* Lucia in GTA 6? Players may have *found* them."),
+  S("scam_map", "AMBROSIA", "NEAR LAKE LEONIDA", "blue", "Head to *Ambrosia*, near Lake *Leonida*."),
+  S("scam_door", "LOOKS NORMAL", "WALK RIGHT IN", "yellow", "One office here looks totally *normal*. Until you walk *in*."),
+  S("scam_desks", "DESKS. HEADSETS.", "ZERO PEOPLE", "orange", "Rows of desks. Headsets. And *nobody* there."),
+  S("scam_phones", "DOZENS OF PHONES", "ONE BOT FARM", "green", "Dozens of *phones*, all wired together. It's a *bot farm*."),
+  S("scam_board", "THE WHITEBOARD", "TRACKS THE MONEY", "yellow", "A *whiteboard* tracks how much everyone *earns*."),
+  S("scam_wall", "THEN YOU SEE", "TOP TARGETS", "pink", "Then you see the *wall*. It says, *top targets*."),
+  S("scam_old", "ALMOST ALL", "ARE ELDERLY", "orange", "And almost every face on it is *elderly*."),
+  S("scam_theory", "IS THIS WHO", "CALLS LUCIA?", "purple", "Fans think Lucia's calls come from *here*. Rockstar hasn't *confirmed* it."),
+  S("scam_nomission", "NO MISSION", "NO REVENGE YET", "blue", "And so far, nobody's found a mission to shut it *down*."),
+  S("scam_end", "WHAT WOULD", "YOU DO HERE?", "pink", "So what would *you* do to this place? And seriously..."),
+ ]},
+ "short3": {"scenes": [
+  S("flush_hook", "THIS TOILET", "HIDES A CLONE LAB", "green", "This *toilet* in GTA 6 leads to a secret *clone lab*."),
+  S("flush_map", "CORSAIR KEY", "BY KEY LENTO", "blue", "Go to *Corsair Key*, just northeast of *Key Lento*."),
+  S("flush_poster", "SCAN THE", "DON'T FLUSH POSTER", "yellow", "In the restroom, *scan* the *don't flush* poster with your phone."),
+  S("flush_text", "REPLY", "TRUTH", "pink", "You'll get a text. Reply, *truth*."),
+  S("flush_merle", "MEET DR. MERLE", "AT FRANK'S WAFFLES", "orange", "Now meet *Doctor Merle*, at Frank's *Waffles*."),
+  S("flush_dna", "HE SAYS THEY", "STEAL YOUR DNA", "green", "He says somebody's stealing your *DNA*. Out of the *sewers*."),
+  S("flush_plant", "MAKE THE PANEL", "ALL GREEN", "green", "At the sewage plant, turn every light *green*, and pull the *lever*."),
+  S("flush_chamber", "FLUSH MERLE", "THEN YOURSELF", "pink", "Flush *Merle*. Then climb in, and flush *yourself*."),
+  S("flush_wake", "MORE STAMINA", "FOREVER", "yellow", "You wake up at your safehouse, with more *stamina*. *Forever*."),
+  S("flush_bunker", "FRAMPTON ISLANDS", "CODE 3612", "blue", "Now open the bunker on the *Frampton Islands*. Code, *thirty-six twelve*."),
+  S("flush_bodies", "ONE OF THEM", "LOOKS LIKE YOU", "pink", "Players found *bodies* inside. And one looks just like *you*."),
+  S("flush_end", "SO WHO WOKE UP?", "YOU OR THE CLONE?", "purple", "So who woke *up*? You, or the *clone*? All because..."),
+ ]},
+}
+LONG = {"scenes": []}
