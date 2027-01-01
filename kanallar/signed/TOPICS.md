@@ -32,3 +32,6 @@
 - 2027-01-01 short1: Rayan Cherki Man City'den ayrılmaya açık (L'Équipe, 29 Ara 2026; Maresca ile soğuk ilişki, Newcastle'da 10 dk, Everton'da ~60 dk; 9 gol 6 asist, sözleşme 2030; resmî teklif yok)
 - 2027-01-01 short2: 1 Ocak ön sözleşme günü (Van Dijk £75M → £0, 1 Oca 2018'de katıldı; Alisson, Rüdiger, Ronaldo Al Nassr uzatma raporu)
 - 2027-01-01 short3: Luka Doncic takasına geri bakış (Flagg 39-41-39, 1972'den beri ilk üst üste 35+/15+; %1.8 piyango, Harrison kovuldu; Luka aynı gece 40; Davis Warriors'a raporu)
+- 2027-01-02 short1: JJ Gabriel Real Madrid'e RESMÎ (31 Ara 2026, iki kulüp de duyurdu; 20 Aralık'taki haberin sonucu; bedel çelişkisi €360 bin / yedi haneli + sell-on; rapora göre 3 yıl, akademi; Youth League'de oynayamaz)
+- 2027-01-02 short2: Porzingis (bu sezon 0 maç, Warriors → Wizards takası 31 Ara resmî; ESPN'e göre ~$20M'den vazgeçip buyout'a yakın, henüz kesin değil)
+- 2027-01-02 short3: Draymond Green takası resmî + Warriors 23 numarayı emekli edecek (Lacob), bu sezon geri dönemez, Wizards'tan uzakta; Davis'in ilk maçı 2 Oca Nets (beklenen)
