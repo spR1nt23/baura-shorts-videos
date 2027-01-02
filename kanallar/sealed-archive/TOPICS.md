@@ -26,3 +26,5 @@
 - 2027-01-01 | long 23:00 | Carroll A. Deering hayalet gemisi (Diamond Shoals, 1921; sahte şişe notu, 23 Ocak el yazısı, balyoz) — sonraki 2 gün (2–3 Ocak) bir Short bu vakanın en çarpıcı anı + "Full story on the channel"
 - 2027-01-02 | short1 20:00 | Carroll A. Deering'in en çarpıcı anı: haritadaki el yazısı 23 Ocak'tan sonra değişiyor (ocakta yemek, kırık dümen; "Full story on the channel") — 3 Ocak'ta bir Short daha aynı vakadan olmalı (kullanılmayan açı: sahte şişe notu / C. C. Gray)
 - 2027-01-02 | short2 23:45 | Greenbrier sığınağı / Project Greek Island (Batı Virginia; 1959–1992, otelin altında Kongre için gizli sığınak)
+- 2027-01-03 | short1 20:00 | Carroll A. Deering'in sahte şişe notu (Nisan 1921; "oil-burning boat", el yazısı, Ağustos'ta itiraf; "Full story on the channel") — 1 Ocak uzun videosunun 2 günlük kuralı tamamlandı
+- 2027-01-03 | short2 23:45 | Kola Süper Derin Sondajı (Rusya; 12.262 m, 1970 başlangıç, 180°C, plankton fosilleri, "Well to Hell" aldatmacası)
