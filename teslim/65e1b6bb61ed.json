@@ -1,0 +1,63 @@
+{
+ "jobId": "65e1b6bb61ed",
+ "status": "ready",
+ "videos": [
+  {
+   "path": "scale-atlas/2027-01-03/short1.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2027-01-03/short1.mp4",
+   "title": "How Big the Sun Looks From Every Planet ☀️ #comparison",
+   "description": "In early January, Earth is as close to the Sun as it gets all year. Can't tell? Then see how big the Sun looks from every other planet, all drawn to scale, and from a world where it would look about 70 times wider. Which sky would you pick?\n\nHow wide the Sun looks, in degrees: Earth 0.53. Mercury 1.38. Venus 0.74. Mars 0.35. Jupiter 0.10. Saturn 0.056. Uranus 0.028. Neptune 0.018. Parker Solar Probe at its closest, 11.6. The star KELT-9 seen from planet KELT-9b, about 37 to 39.\n\nNotes: angles are our own calculation from the Sun's radius and each planet's average distance; Mercury's view ranges from about 1.15 to 1.76 degrees during its orbit. Perihelion 2027 was on January 3, about 02:33 UTC, at 91.4 million miles; aphelion is July 5, at 94.5 million miles. Never look directly at the Sun. Parker's 3.8 million miles is measured from the Sun's surface. At Neptune sunlight is about 1/900 as strong as on Earth, still roughly 440 times our full Moon. Landscapes and clouds are illustrations; the giant planets have no solid ground.\n\nSources:\n- EarthSky; timeanddate; The Sun Today: perihelion and aphelion 2027\n- NASA Science: planet sizes and locations; NSSDC planetary fact sheet\n- IMCCE (Paris Observatory); Wikipedia: angular diameter\n- NASA Parker Solar Probe blog (December 2026); Physics Today\n- Scientific American; Discover Magazine: how bright the Sun is from the outer solar system\n- NASA JPL; NASA Exoplanet Archive; Wikipedia: KELT-9b\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "sun",
+    "perihelion",
+    "sun from other planets",
+    "planets",
+    "solar system",
+    "mercury",
+    "neptune",
+    "parker solar probe",
+    "kelt-9b",
+    "exoplanet",
+    "space",
+    "to scale",
+    "size comparison",
+    "facts"
+   ],
+   "publishAt": "2027-01-03T19:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  },
+  {
+   "path": "scale-atlas/2027-01-03/short2.mp4",
+   "url": "https://raw.githubusercontent.com/spR1nt23/baura-shorts-videos/main/scale-atlas/2027-01-03/short2.mp4",
+   "title": "What Could Out-Bite a T. Rex? 🦷 #comparison",
+   "description": "Your bite, a world record bite, a crocodile, a great white, T. rex, megalodon, and one tiny fish that beats them all pound for pound. Every column is drawn to scale. What would you bite first?\n\nPounds of force: average adult, about 160. Richard Hofmann's 1986 record, 975. Saltwater crocodile, 3,689. Great white shark, about 4,000 (model). T. rex, up to about 12,800 (model). Megalodon, 24,000 to 41,000 (model). Black piranha, 72, from a fish of about 2.5 pounds, roughly 30 times its weight.\n\nNotes: the human, crocodile and piranha numbers were measured. Shark and T. rex numbers are computer models made with different methods, so treat them as estimates. T. rex: a 2012 study gives 7,900 to 12,800 pounds, a 2017 study about 8,000, and some older scaling estimates are far higher. Human bite strength varies a lot between people and studies. One car is 4,354 pounds, the average new US vehicle. The 5,400-pound figure is simple multiplication, not biology. Largest known megalodon tooth: 7.48 inches, from Peru. Animal drawings are not to scale with each other, except the person next to megalodon (about 50 feet).\n\nSources:\n- Guinness World Records: strongest human bite; strongest crocodile bite; most powerful bite relative to body size\n- Erickson et al., PLOS ONE (2012); National Geographic: crocodile bite force\n- Wroe et al., Journal of Zoology (2008); EurekAlert; National Geographic: great white and megalodon\n- Bates and Falkingham (2012); Gignac and Erickson, Scientific Reports (2017); NPR: T. rex\n- Grubich et al., Scientific Reports (2012); University of Washington News: piranha\n- BBC Science Focus: average human bite\n- Rodney Fox Shark Expeditions: largest great white tooth\n- EPA Automotive Trends Report (vehicle weight, via Jalopnik)\n\nVoice is AI-generated. Graphics are simplified illustrations.\n\n#comparison #sizecomparison #3dcomparison #dataisbeautiful #facts",
+   "tags": [
+    "strongest bite",
+    "bite force",
+    "t rex",
+    "megalodon",
+    "saltwater crocodile",
+    "great white shark",
+    "piranha",
+    "dinosaurs",
+    "sharks",
+    "animal facts",
+    "to scale",
+    "comparison",
+    "facts"
+   ],
+   "publishAt": "2027-01-03T23:00:00+03:00",
+   "format": "short",
+   "extra": {
+    "language": "en",
+    "madeForKids": false,
+    "syntheticContent": true
+   }
+  }
+ ]
+}
