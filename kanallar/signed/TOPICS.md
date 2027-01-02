@@ -35,3 +35,6 @@
 - 2027-01-02 short1: JJ Gabriel Real Madrid'e RESMÎ (31 Ara 2026, iki kulüp de duyurdu; 20 Aralık'taki haberin sonucu; bedel çelişkisi €360 bin / yedi haneli + sell-on; rapora göre 3 yıl, akademi; Youth League'de oynayamaz)
 - 2027-01-02 short2: Porzingis (bu sezon 0 maç, Warriors → Wizards takası 31 Ara resmî; ESPN'e göre ~$20M'den vazgeçip buyout'a yakın, henüz kesin değil)
 - 2027-01-02 short3: Draymond Green takası resmî + Warriors 23 numarayı emekli edecek (Lacob), bu sezon geri dönemez, Wizards'tan uzakta; Davis'in ilk maçı 2 Oca Nets (beklenen)
+- 2027-01-03 short1: Djylian N'Guessan, Liverpool'un 2027'nin ilk transferi (Saint-Étienne, Eylül'de anlaşıldı, ~€5M raporu; Brest'te 103 dk; The Athletic: kiralık erken bitiyor, rapora göre 5 Ocak, önce U21; Ekitike Achilles; resmî değil)
+- 2027-01-03 short2: DeMar DeRozan serbest (28 Ara'da Nuggets bıraktı, 28 Aralık'taki haberin sonucu; 26.965 sayı, Kings 1 Tem 2027'ye kadar imzalayamaz; Haynes: Spurs/Heat; 2 Ocak itibarıyla imza yok)
+- 2027-01-03 long: "The Rise and Fall of Derrick Rose" (Simeon 25/Ben Wilson, Memphis finali, %1.7 piyango, 2011 MVP, 2012 ACL, 2015 basketi, Utah, 50 sayı, Ocak 2026 forma, 2027 Hall of Fame adaylığı)
