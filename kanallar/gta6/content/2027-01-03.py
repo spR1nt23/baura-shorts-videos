@@ -1,0 +1,47 @@
+# Vice City Daily - 2027-01-03.  scene: (draw fn, title line1, line2, accent, vo) ; çizimler: gart_0103.py
+def S(fn, a, b, acc, vo, hold=0): return {"type": "g", "fn": fn, "t": (a, b), "acc": acc, "vo": vo, "hold": hold}
+SHORTS = {
+ "short1": {"scenes": [
+  S("cam_hook", "SOMEONE IS", "FILMING THEM", "pink", "Somebody is *filming* Jason and Lucia in GTA 6."),
+  S("cam_motel", "STARLET MOTEL", "CHAPTER 2", "yellow", "It's in Chapter *two*, at the *Starlet Motel*."),
+  S("cam_light", "ONE WINDOW", "GLOWS BLUE", "blue", "One player walked past a window, and saw a *blue light*."),
+  S("cam_zoom", "NOT A LAMP", "A CAMERA", "pink", "It wasn't a lamp. It was a *camera*."),
+  S("cam_door", "AIMED RIGHT", "AT THEIR ROOM", "orange", "And it points right at *their* room."),
+  S("cam_zach", "FANS BLAME", "ZACH", "yellow", "Most fans blame *Zach*. The neighbor who listens at *doors*."),
+  S("cam_fate", "BUT ZACH HAS", "A DARK SECRET", "purple", "But Zach has a *dark* secret of his own."),
+  S("cam_stop", "MISSING PERSONS", "DON'T FINISH IT", "orange", "Report three victims in *Missing Persons*. Then, *stop*."),
+  S("cam_call", "CHAPTER 4", "THE TIP LINE CALLS", "green", "In Chapter *four*, the tip line calls you."),
+  S("cam_wheel", "GELLHORN FUN FAIR", "LOWEST CABIN", "blue", "Go to the old *Ferris wheel*. Check the lowest *cabin*."),
+  S("cam_four", "VICTIM NUMBER 4", "IS ZACH", "pink", "It's *Zach*. He's victim number *four*."),
+  S("cam_end", "SO WHOSE CAMERA", "WAS IT?", "yellow", "So was it *his* camera? Rockstar hasn't said. All we know is..."),
+ ]},
+ "short2": {"scenes": [
+  S("hoa_hook", "THIS KAREN", "KILLS NEIGHBORS", "pink", "This *Karen* in GTA 6 *kills* her neighbors, over H-O-A rules."),
+  S("hoa_map", "LAKE BONNER", "AFTER MIDNIGHT", "blue", "Go to *Lake Bonner*, after *midnight*. There's no map marker."),
+  S("hoa_paint", "VICTIM 1", "WRONG PAINT", "yellow", "Victim one used the wrong *paint*. It had to be *chiffon white*."),
+  S("hoa_garden", "VICTIM 2", "GARDEN WASTE", "green", "Victim two broke the *garden* rule."),
+  S("hoa_pool", "VICTIM 3", "POOL RULES", "blue", "Victim three? *Pool* rules."),
+  S("hoa_noise", "VICTIM 4", "TOO LOUD", "orange", "Victim four was too *loud*. Cut this container open with the *cut-off tool*."),
+  S("hoa_notes", "READ ALL", "FOUR NOTES", "yellow", "Read all four *notes*, or her door won't *open*."),
+  S("hoa_house", "HER HOUSE", "USE THE SIDE DOOR", "purple", "Her house is at the *northwest* end. Use the *side* door."),
+  S("hoa_book", "HER RULEBOOK", "PUT IT DOWN...", "orange", "Inside, pick up her *rulebook*. And when you put it *down*..."),
+  S("hoa_attack", "PEPPER SPRAY!", "THEN A KNIFE", "pink", "*Pepper spray*. Then, a *knife*."),
+  S("hoa_bike", "BEAT HER", "TAKE THE DIRT BIKE", "green", "Beat her, and there's a *dirt bike* in the garage."),
+  S("hoa_end", "WHICH RULE", "WOULD YOU BREAK?", "yellow", "So which rule would *you* break first? Careful, because..."),
+ ]},
+ "short3": {"scenes": [
+  S("cop_hook", "GET ARRESTED HERE", "NO JAIL. A CAGE.", "pink", "Get *arrested* in this GTA 6 town, and you wake up in a *cage*."),
+  S("cop_map", "CAPRI", "BEACON CIRCLE", "blue", "It's *Capri*. Go to the pavilion at *Beacon Circle*."),
+  S("cop_stars", "GET 1 OR 2 STARS", "THEN SURRENDER", "yellow", "Guides say, in Chapter *three*, get one or two *stars*, then *surrender*."),
+  S("cop_busted", "NO BUSTED SCREEN?", "IT WORKED", "orange", "If you don't see the *busted* screen, it *worked*."),
+  S("cop_cage", "CROOKED COPS", "SECRET CAGES", "pink", "These cops are *crooked*. They lock up people they don't *want* in town."),
+  S("cop_gold", "LOOK WHO ELSE", "IS IN HERE", "yellow", "Look who else is in here. The gold *street performer*."),
+  S("cop_kick", "KICK THE CAGE", "DROP THE GUARD", "orange", "*Kick* the cage open, and take down the *guard*."),
+  S("cop_trunk", "CHECK THE", "POLICE CAR TRUNK", "blue", "Your gear is in the police car *trunk*."),
+  S("cop_gun", "GRAB THIS", "UNIQUE SHOTGUN", "green", "So is a unique *shotgun*. Don't leave without it."),
+  S("cop_free", "FREE THE OTHER", "TWO PRISONERS", "purple", "Free the other two *prisoners*."),
+  S("cop_boat", "ESCAPE BY CAR", "OR BY BOAT", "blue", "Then get out, by *car*, or by *boat*."),
+  S("cop_end", "CAN YOU SAVE", "THE GOLD ONE?", "yellow", "But can the gold one be *saved*? Guides don't agree. So, would *you* go back, and..."),
+ ]},
+}
+LONG = {"scenes": []}
